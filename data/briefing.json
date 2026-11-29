@@ -1,49 +1,50 @@
 {
- "actualizado": "2026-11-28T14:24:39+00:00",
+ "actualizado": "2026-11-29T14:27:00+00:00",
  "generado_con_ia": true,
  "contenido": {
-  "titular": "Jornada de rebote generalizado en las bolsas con descensos en la volatilidad y el petróleo",
-  "resumen": "Los principales índices bursátiles globales registran avances moderados y fuertes en la sesión, destacando el Nasdaq 100 y el Nikkei 225. Por otro lado, la volatilidad (VIX) experimenta una caída notable del 11.16% y el petróleo Brent retrocede casi un 4%. El mercado cripto mantiene el tono bajista con un índice de miedo extremo.",
+  "titular": "Jornadas de ganancias generalizadas en los mercados de renta variable con notable descenso de la volatilidad",
+  "resumen": "Los principales índices bursátiles cierran con subidas destacadas, liderados por el Nasdaq 100 y el Nikkei 225. El índice de volatilidad VIX sufre una caída superior al 11% en el día. Por su parte, el sector de materias primas muestra divergencias con un fuerte repunte del oro y un retroceso del petróleo Brent.",
   "dia_tranquilo": false,
   "claves": [
    {
-    "titulo": "Rebote bursátil liderado por tecnología y grandes valores",
-    "texto": "Los datos muestran subidas generalizadas en los índices de renta variable. El Nasdaq 100 avanza un 2.61% y el S&P 500 un 1.6%, impulsados por acciones como Amazon (3.96%), Meta (3.13%), Tesla (5.22%) y SpaceX (4.83%). Esto afecta positivamente a los ETF tecnológicos como el Invesco QQQ, que sube un 2.69%, aunque los inversores recuerdan el contexto de caídas acumuladas durante el mes.",
+    "titulo": "Rebote generalizado en la renta variable internacional",
+    "texto": "Los datos muestran avances generalizados en los índices bursátiles. El Nasdaq 100 sube un 2,61% y el S&P 500 avanza un 1,60%, mientras que en Europa el IBEX 35 gana un 1,72% y el Euro Stoxx 50 repunta un 1,24%. En el mercado asiático, el Nikkei 225 registra una subida del 2,11%. Estos movimientos afectan directamente a los principales ETFs de seguimiento de índices como el Invesco QQQ y los fondos indexados al S&P 500.",
     "importancia": 4
    },
    {
-    "titulo": "Fuerte caída de la volatilidad y corrección en el petróleo Brent",
-    "texto": "El índice de volatilidad VIX se desploma un 11.16% hasta los 23.81 puntos, lo que refleja un alivio temporal en la tensión de los mercados tras las recientes fluctuaciones. En las materias primas, el petróleo Brent baja un 3.98% situándose en 90.84 dólares, mientras que el oro registra un comportamiento alcista destacado del 3.75%.",
+    "titulo": "Fuertes ganancias en acciones tecnológicas y de gran capitalización",
+    "texto": "Dentro del grupo de acciones, destacan positivamente compañías como Tesla, que sube un 5,22%, SpaceX con un 4,83% y Amazon con un 3,96%. Meta también registra un avance notable del 3,13%. Estos movimientos alcistas se reflejan también en el rendimiento diario de los fondos y ETFs orientados al sector tecnológico.",
     "importancia": 4
    },
    {
-    "titulo": "Criptomonedas bajo presión con el sentimiento de miedo extremo",
-    "texto": "El mercado de activos digitales continúa mostrando debilidad. Bitcoin cede un 1.12% hasta los 59,196 dólares y Ethereum baja un 0.92%, arrastrados por un mes negativo y un indicador Fear and Greed de criptomonedas situado en 10, lo que denota 'Extreme Fear'. Además, la capitalización total del sector registra caídas en las últimas 24 horas.",
+    "titulo": "Fuerte caída de la volatilidad y comportamiento mixto en materias primas",
+    "texto": "El índice de volatilidad VIX experimenta un descenso del 11,16% en la jornada, situándose en 23,81 puntos. En el mercado de materias primas, el oro registra una subida destacada del 3,75% hasta los 3.668,50 dólares, mientras que el petróleo Brent retrocede un 3,98% situándose en 90,84 dólares. Estos cambios alteran de forma directa el rendimiento de dichos activos en las carteras.",
     "importancia": 3
    },
    {
-    "titulo": "Repunte en el rendimiento de los bonos soberanos",
-    "texto": "El rendimiento del bono estadounidense a 10 años sube un 1.82% hasta el 4.936%, reflejando las variaciones en el mercado de deuda. Este movimiento en la renta fija se produce en un entorno donde la curva de tipos de Estados Unidos (10 años menos 2 años) se sitúa en 0.25 pp.",
+    "titulo": "Cautela en el ecosistema cripto y miedo extremo",
+    "texto": "El mercado de criptomonedas muestra variaciones moderadas en el día, con Bitcoin subiendo un 0,51% hasta los 59.622 dólares y Ethereum un 0,33%. Sin embargo, el indicador de sentimiento 'Fear and Greed' se mantiene en terreno de 'Extreme Fear' con un valor de 11, lo que refleja la tensión acumulada tras las caídas mensuales superiores al 20% en ambos activos.",
     "importancia": 3
    }
   ],
   "vigilar": [
-   "El comportamiento del índice VIX para confirmar si la caída de la volatilidad se sostiene.",
-   "La evolución de los ETF de criptomonedas y el soporte de Bitcoin en torno a los 59,000 dólares.",
-   "El precio del petróleo Brent tras la caída del día."
+   "Evolución del índice de volatilidad VIX tras su fuerte descenso diario",
+   "Comportamiento de los rendimientos de los bonos de Estados Unidos (10 años en 4,94%)",
+   "Nivel de sentimiento del mercado cripto anclado en miedo extremo"
   ],
   "proximos": [
-   "Elecciones y su efecto en los valores señalados en los mercados (según el contexto de las citas recientes)",
-   "Próximos datos de inflación y su impacto en las expectativas de tipos de interés"
+   "Próximas subastas del Tesoro de Letras a 6 y 12 meses anunciadas para el martes",
+   "Publicación de resultados de Salesforce y su impacto en los valores de software y tecnología",
+   "Posibles datos e informes sobre la evolución de la temporada de compras navideñas y el gasto de los consumidores"
   ],
-  "nota_riesgo": "El nivel de riesgo sigue siendo elevado, tal como refleja un VIX por encima de los 23 puntos, el miedo extremo en criptomonedas y las caídas mensuales acumuladas en varios activos tecnológicos y materias primas. Aunque hoy predomina el verde, la prudencia y la diversificación siguen siendo las mejores aliadas."
+  "nota_riesgo": "El nivel de riesgo general sigue reflejando cautela. Aunque la volatilidad (VIX) ha descendido un 11% en el día y se registran rebotes en renta variable, el acumulado mensual muestra caídas importantes en criptomonedas y tecnología, y el índice de miedo cripto continúa en 'Extreme Fear'."
  },
  "posiciones": [
   {
    "symbol": "TKE.F",
    "nombre": "Take-Two Interactive",
    "pl_pct": -6.86,
-   "resumen": "Tu posición registra una rentabilidad del -6,86%. Los titulares recientes debaten el impacto potencial del lanzamiento de GTA VI, comparándolo con el avance de competidores como Roblox y señalando que este título podría ser una fuente clave de ingresos a largo plazo, aunque no detallan una causa concreta para el movimiento reciente de la cotización.",
+   "resumen": "Tu posición registra una rentabilidad del -6,86%. Las noticias del día debaten sobre el impacto de Roblox y la esperada llegada de GTA VI como un gran éxito a largo plazo, aunque no explican de forma directa este movimiento reciente en tu contra.",
    "noticias": [
     {
      "titulo": "Roblox Just Gained 12% in a Week. Is GTA VI Really Only “a Modest Headwind”?",
