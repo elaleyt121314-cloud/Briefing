@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-11-29T14:27:00+00:00",
+ "actualizado": "2026-11-30T17:15:10+00:00",
  "generado_con_ia": true,
  "sentimiento": {
   "vix": {
-   "valor": 23.81,
-   "d1": -11.16
+   "valor": 22.62,
+   "d1": -5.0
   },
   "fear_and_greed_cripto": {
-   "valor": 11,
+   "valor": 19,
    "texto": "Extreme Fear"
   }
  },
@@ -16,30 +16,30 @@
    "symbol": "^GSPC",
    "nombre": "S&P 500",
    "grupo": "Índices",
-   "precio": 7297.49,
+   "precio": 7346.9,
    "moneda": "USD",
-   "d1": 1.6,
-   "m1": -5.77,
-   "y1": 6.55,
+   "d1": 0.68,
+   "m1": -4.84,
+   "y1": 7.84,
    "tecnico": {
-    "pct_desde_max_52s": -6.67,
-    "pct_sobre_min_52s": 15.03,
-    "pct_vs_sma20": -1.41,
-    "pct_vs_sma50": -3.93,
-    "pct_vs_sma200": -0.77,
+    "pct_desde_max_52s": -6.04,
+    "pct_sobre_min_52s": 15.81,
+    "pct_vs_sma20": -0.59,
+    "pct_vs_sma50": -3.2,
+    "pct_vs_sma200": -0.14,
     "tendencia": "mixta"
    },
    "con_veredicto": true,
    "senal": {
     "veredicto": "mantener",
     "confianza": "media",
-    "resumen": "El índice muestra una tendencia mixta con cotización bajo las medias móviles.",
+    "resumen": "El índice muestra una tendencia mixta y cotiza ligeramente por debajo de sus medias clave.",
     "a_favor": [
-     "Variación positiva en el día del 1.6%."
+     "Variación positiva en la última sesión."
     ],
     "en_contra": [
-     "Cotiza por debajo de las medias móviles de 20, 50 y 200 días.",
-     "El VIX elevado en 23.81 sugiere precaución."
+     "Cotiza por debajo de la SMA20 y SMA50.",
+     "Se encuentra a más de un 6% de sus máximos anuales."
     ]
    }
   },
@@ -47,30 +47,30 @@
    "symbol": "^NDX",
    "nombre": "Nasdaq 100",
    "grupo": "Índices",
-   "precio": 26726.389,
+   "precio": 27086.209,
    "moneda": "USD",
-   "d1": 2.61,
-   "m1": -10.35,
-   "y1": 5.08,
+   "d1": 1.35,
+   "m1": -7.88,
+   "y1": 6.88,
    "tecnico": {
-    "pct_desde_max_52s": -14.41,
-    "pct_sobre_min_52s": 16.44,
-    "pct_vs_sma20": -2.0,
-    "pct_vs_sma50": -7.87,
-    "pct_vs_sma200": -4.88,
+    "pct_desde_max_52s": -13.25,
+    "pct_sobre_min_52s": 18.01,
+    "pct_vs_sma20": -0.45,
+    "pct_vs_sma50": -6.47,
+    "pct_vs_sma200": -3.64,
     "tendencia": "mixta"
    },
    "con_veredicto": true,
    "senal": {
     "veredicto": "mantener",
     "confianza": "baja",
-    "resumen": "Presión bajista acumulada con distancia significativa respecto a máximos anuales.",
+    "resumen": "Presión bajista moderada con el índice claramente por debajo de sus medias móviles clave.",
     "a_favor": [
-     "Rebote diario positivo del 2.61%."
+     "Rebote positivo en el día de hoy."
     ],
     "en_contra": [
-     "Tendencia mixta con caídas fuertes frente a la media de 50 días.",
-     "Se encuentra un 14.41% por debajo de sus máximos de 52 semanas."
+     "Distancia considerable respecto a los máximos de 52 semanas.",
+     "Tendencia técnica mixta sin claridad direccional."
     ]
    }
   },
@@ -78,30 +78,31 @@
    "symbol": "^DJI",
    "nombre": "Dow Jones",
    "grupo": "Índices",
-   "precio": 50774.94,
+   "precio": 50872.42,
    "moneda": "USD",
-   "d1": 1.18,
-   "m1": -3.24,
-   "y1": 6.41,
+   "d1": 0.19,
+   "m1": -2.81,
+   "y1": 7.58,
    "tecnico": {
-    "pct_desde_max_52s": -6.58,
-    "pct_sobre_min_52s": 12.42,
-    "pct_vs_sma20": -0.81,
-    "pct_vs_sma50": -1.53,
-    "pct_vs_sma200": -0.0,
-    "tendencia": "mixta"
+    "pct_desde_max_52s": -6.4,
+    "pct_sobre_min_52s": 12.63,
+    "pct_vs_sma20": -0.54,
+    "pct_vs_sma50": -1.31,
+    "pct_vs_sma200": 0.17,
+    "tendencia": "alcista"
    },
    "con_veredicto": true,
    "senal": {
     "veredicto": "mantener",
     "confianza": "media",
-    "resumen": "Comportamiento relativamente estable pero condicionado por la volatilidad general.",
+    "resumen": "Muestra mayor resiliencia que otros índices al mantener su tendencia alcista y cotizar sobre su SMA200.",
     "a_favor": [
-     "Cercanía a la media móvil de 200 días."
+     "Tendencia técnica catalogada como alcista.",
+     "Cotiza por encima de la media de 200 sesiones."
     ],
     "en_contra": [
-     "Tendencia técnica mixta sin impulso alcista claro.",
-     "VIX en niveles de tensión."
+     "Se mantiene ligeramente por debajo de la SMA20 y SMA50.",
+     "El sentimiento de mercado general exige prudencia."
     ]
    }
   },
@@ -109,30 +110,29 @@
    "symbol": "^STOXX50E",
    "nombre": "Euro Stoxx 50",
    "grupo": "Índices",
-   "precio": 6089.2,
+   "precio": 6092.09,
    "moneda": null,
-   "d1": 1.24,
-   "m1": -1.9,
-   "y1": 7.71,
+   "d1": 0.05,
+   "m1": -0.64,
+   "y1": 7.49,
    "tecnico": {
-    "pct_desde_max_52s": -7.05,
-    "pct_sobre_min_52s": 10.69,
-    "pct_vs_sma20": -1.5,
-    "pct_vs_sma50": -1.72,
-    "pct_vs_sma200": -0.65,
+    "pct_desde_max_52s": -7.01,
+    "pct_sobre_min_52s": 10.74,
+    "pct_vs_sma20": -1.38,
+    "pct_vs_sma50": -1.6,
+    "pct_vs_sma200": -0.62,
     "tendencia": "mixta"
    },
    "con_veredicto": true,
    "senal": {
     "veredicto": "mantener",
-    "confianza": "media",
-    "resumen": "Situación técnica neutral con ligeras presiones bajistas a corto plazo.",
+    "confianza": "baja",
+    "resumen": "El índice europeo mantiene una estructura mixta con cotización inferior a sus medias principales.",
     "a_favor": [
-     "Variación positiva en la sesión diaria."
+     "Variación diaria prácticamente plana con ligero sesgo positivo."
     ],
     "en_contra": [
-     "Se mantiene por debajo de sus medias móviles principales.",
-     "Tendencia mixta."
+     "Se sitúa por debajo de las medias móviles de 20, 50 y 200 sesiones."
     ]
    }
   },
@@ -140,31 +140,31 @@
    "symbol": "^GDAXI",
    "nombre": "DAX",
    "grupo": "Índices",
-   "precio": 25441.24,
+   "precio": 25373.68,
    "moneda": "EUR",
-   "d1": 0.9,
-   "m1": -2.3,
-   "y1": 7.04,
+   "d1": -0.27,
+   "m1": -1.72,
+   "y1": 7.56,
    "tecnico": {
-    "pct_desde_max_52s": -4.97,
-    "pct_sobre_min_52s": 14.08,
-    "pct_vs_sma20": -1.69,
-    "pct_vs_sma50": -0.53,
-    "pct_vs_sma200": 1.75,
+    "pct_desde_max_52s": -5.22,
+    "pct_sobre_min_52s": 13.78,
+    "pct_vs_sma20": -1.84,
+    "pct_vs_sma50": -0.78,
+    "pct_vs_sma200": 1.48,
     "tendencia": "alcista"
    },
    "con_veredicto": true,
    "senal": {
-    "veredicto": "comprar",
+    "veredicto": "mantener",
     "confianza": "media",
-    "resumen": "Muestra mejor fortaleza relativa al mantener tendencia alcista y cotizar sobre la media de 200 días.",
+    "resumen": "A pesar de su tendencia alcista, el DAX opera por debajo de sus medias a corto plazo.",
     "a_favor": [
-     "Tendencia alcista confirmada según reglas técnicas.",
-     "Cotiza por encima de la media móvil de 200 días."
+     "Tendencia técnica principal alcista.",
+     "Se mantiene por encima de la SMA200."
     ],
     "en_contra": [
-     "Ligeramente por debajo de las medias de corto plazo.",
-     "Entorno de volatilidad general en el mercado."
+     "Retroceso en la última sesión.",
+     "Distancia negativa frente a la SMA20 y SMA50."
     ]
    }
   },
@@ -172,30 +172,31 @@
    "symbol": "^IBEX",
    "nombre": "IBEX 35",
    "grupo": "Índices",
-   "precio": 19386.6,
+   "precio": 19394.1,
    "moneda": "EUR",
-   "d1": 1.72,
-   "m1": 2.81,
-   "y1": 18.49,
+   "d1": 0.04,
+   "m1": 3.97,
+   "y1": 18.34,
    "tecnico": {
-    "pct_desde_max_52s": -4.09,
-    "pct_sobre_min_52s": 18.49,
-    "pct_vs_sma20": -0.06,
-    "pct_vs_sma50": 0.45,
-    "pct_vs_sma200": 2.93,
+    "pct_desde_max_52s": -4.05,
+    "pct_sobre_min_52s": 18.34,
+    "pct_vs_sma20": -0.13,
+    "pct_vs_sma50": 0.52,
+    "pct_vs_sma200": 2.94,
     "tendencia": "alcista"
    },
    "con_veredicto": true,
    "senal": {
     "veredicto": "comprar",
-    "confianza": "alta",
-    "resumen": "Destaca positivamente frente a otros índices con tendencia alcista y rentabilidad anual sólida.",
+    "confianza": "media",
+    "resumen": "Destaca positivamente frente a otros índices con una sólida tendencia alcista y rentabilidad anual elevada.",
     "a_favor": [
-     "Tendencia alcista consolidada.",
-     "Cotiza por encima de todas sus medias móviles relevantes."
+     "Tendencia técnica alcista confirmada.",
+     "Cotiza por encima de todas sus medias móviles principales."
     ],
     "en_contra": [
-     "Aún se encuentra un 4.09% por debajo de sus máximos de 52 semanas."
+     "Cercanía a los máximos de 52 semanas con posibles resistencias.",
+     "El entorno general del mercado muestra cautela."
     ]
    }
   },
@@ -203,30 +204,30 @@
    "symbol": "^N225",
    "nombre": "Nikkei 225",
    "grupo": "Índices",
-   "precio": 58711.11,
+   "precio": 60070.75,
    "moneda": "JPY",
-   "d1": 2.11,
-   "m1": -7.2,
-   "y1": 17.03,
+   "d1": 4.47,
+   "m1": -5.05,
+   "y1": 21.84,
    "tecnico": {
-    "pct_desde_max_52s": -18.87,
-    "pct_sobre_min_52s": 19.81,
-    "pct_vs_sma20": -2.11,
-    "pct_vs_sma50": -7.5,
-    "pct_vs_sma200": -5.85,
+    "pct_desde_max_52s": -16.99,
+    "pct_sobre_min_52s": 22.59,
+    "pct_vs_sma20": 0.16,
+    "pct_vs_sma50": -5.35,
+    "pct_vs_sma200": -3.67,
     "tendencia": "mixta"
    },
    "con_veredicto": true,
    "senal": {
     "veredicto": "mantener",
     "confianza": "baja",
-    "resumen": "Fuerte corrección desde máximos y medias móviles en contra.",
+    "resumen": "Fuerte volatilidad diaria con estructura técnica mixta y lejanía de sus máximos anuales.",
     "a_favor": [
-     "Rebote diario superior al 2%."
+     "Notable rebote porcentual en la sesión diaria."
     ],
     "en_contra": [
-     "Alejado un 18.87% de sus máximos anuales.",
-     "Tendencia mixta con debilidad frente a la media de 200 días."
+     "Caída significativa del 16.99% desde sus máximos de 52 semanas.",
+     "Se mantiene por debajo de las medias de 50 y 200 sesiones."
     ]
    }
   },
@@ -234,30 +235,29 @@
    "symbol": "SPY",
    "nombre": "SPDR S&P 500",
    "grupo": "ETFs",
-   "precio": 728.32,
+   "precio": 733.14,
    "moneda": "USD",
-   "d1": 1.62,
-   "m1": -5.7,
-   "y1": 6.57,
+   "d1": 0.66,
+   "m1": -4.71,
+   "y1": 7.77,
    "tecnico": {
-    "pct_desde_max_52s": -6.52,
-    "pct_sobre_min_52s": 15.25,
-    "pct_vs_sma20": -1.35,
-    "pct_vs_sma50": -3.81,
-    "pct_vs_sma200": -0.68,
+    "pct_desde_max_52s": -5.9,
+    "pct_sobre_min_52s": 16.01,
+    "pct_vs_sma20": -0.54,
+    "pct_vs_sma50": -3.1,
+    "pct_vs_sma200": -0.06,
     "tendencia": "mixta"
    },
    "con_veredicto": true,
    "senal": {
     "veredicto": "mantener",
     "confianza": "media",
-    "resumen": "Refleja el comportamiento del S&P 500 con un sesgo técnico neutral.",
+    "resumen": "ETF representativo del S&P 500 en fase de consolidación con tendencia mixta.",
     "a_favor": [
-     "Ganancia en la última sesión."
+     "Pequeño avance diario que acompaña al índice."
     ],
     "en_contra": [
-     "Por debajo de la media móvil de 50 días.",
-     "Sentimiento de volatilidad elevado."
+     "Precio por debajo de la SMA20 y SMA50."
     ]
    }
   },
@@ -265,29 +265,29 @@
    "symbol": "VOO",
    "nombre": "Vanguard S&P 500",
    "grupo": "ETFs",
-   "precio": 669.79,
+   "precio": 673.825,
    "moneda": "USD",
-   "d1": 1.66,
-   "m1": -5.65,
-   "y1": 6.58,
+   "d1": 0.6,
+   "m1": -4.74,
+   "y1": 7.72,
    "tecnico": {
-    "pct_desde_max_52s": -6.48,
-    "pct_sobre_min_52s": 15.3,
-    "pct_vs_sma20": -1.32,
-    "pct_vs_sma50": -3.81,
-    "pct_vs_sma200": -0.67,
+    "pct_desde_max_52s": -5.92,
+    "pct_sobre_min_52s": 15.99,
+    "pct_vs_sma20": -0.57,
+    "pct_vs_sma50": -3.15,
+    "pct_vs_sma200": -0.11,
     "tendencia": "mixta"
    },
    "con_veredicto": true,
    "senal": {
     "veredicto": "mantener",
     "confianza": "media",
-    "resumen": "Sigue la pauta general del mercado estadounidense con tendencia mixta.",
+    "resumen": "Comportamiento técnico idéntico al S&P 500, operando con cautela bajo sus medias intermedias.",
     "a_favor": [
-     "Variación diaria positiva."
+     "Sólida revalorización acumulada desde los mínimos del periodo."
     ],
     "en_contra": [
-     "Cotización por debajo de las medias de 20 y 50 días."
+     "Se sitúa por debajo de las referencias móviles de corto y medio plazo."
     ]
    }
   },
@@ -295,30 +295,30 @@
    "symbol": "QQQ",
    "nombre": "Invesco QQQ",
    "grupo": "ETFs",
-   "precio": 650.99,
+   "precio": 659.269,
    "moneda": "USD",
-   "d1": 2.69,
-   "m1": -10.28,
-   "y1": 5.13,
+   "d1": 1.27,
+   "m1": -7.84,
+   "y1": 6.82,
    "tecnico": {
-    "pct_desde_max_52s": -14.31,
-    "pct_sobre_min_52s": 16.61,
-    "pct_vs_sma20": -1.89,
-    "pct_vs_sma50": -7.76,
-    "pct_vs_sma200": -4.78,
+    "pct_desde_max_52s": -13.22,
+    "pct_sobre_min_52s": 18.09,
+    "pct_vs_sma20": -0.41,
+    "pct_vs_sma50": -6.42,
+    "pct_vs_sma200": -3.61,
     "tendencia": "mixta"
    },
    "con_veredicto": true,
    "senal": {
     "veredicto": "mantener",
     "confianza": "baja",
-    "resumen": "Fuerte castigo mensual que mantiene al ETF tecnológico bajo presión.",
+    "resumen": "El ETF tecnológico muestra debilidad relativa al cotizar lejos de sus medias y máximos.",
     "a_favor": [
-     "Rebote técnico en el día de hoy."
+     "Rebote moderado en la última jornada."
     ],
     "en_contra": [
-     "Gran distancia respecto a la media de 50 días.",
-     "Tendencia mixta y caída mensual superior al 10%."
+     "Gran distancia respecto a la SMA50 y SMA200.",
+     "Tendencia mixta con sesgo bajista acumulado en el mes."
     ]
    }
   },
@@ -326,29 +326,29 @@
    "symbol": "VTI",
    "nombre": "Vanguard Total Market",
    "grupo": "ETFs",
-   "precio": 359.4,
+   "precio": 361.43,
    "moneda": "USD",
-   "d1": 1.76,
-   "m1": -5.21,
-   "y1": 6.87,
+   "d1": 0.56,
+   "m1": -4.44,
+   "y1": 8.0,
    "tecnico": {
-    "pct_desde_max_52s": -6.48,
-    "pct_sobre_min_52s": 15.31,
-    "pct_vs_sma20": -1.11,
-    "pct_vs_sma50": -3.44,
-    "pct_vs_sma200": -0.57,
+    "pct_desde_max_52s": -5.95,
+    "pct_sobre_min_52s": 15.96,
+    "pct_vs_sma20": -0.41,
+    "pct_vs_sma50": -2.82,
+    "pct_vs_sma200": -0.05,
     "tendencia": "mixta"
    },
    "con_veredicto": true,
    "senal": {
     "veredicto": "mantener",
     "confianza": "media",
-    "resumen": "Mercado total estadounidense con comportamiento técnico neutral.",
+    "resumen": "Diversificación total del mercado americano que sigue atrapada en una tendencia técnica mixta.",
     "a_favor": [
-     "Sesgo diario alcista."
+     "Cercanía relativa a la media de 200 sesiones."
     ],
     "en_contra": [
-     "Medias móviles de corto plazo superan al precio actual."
+     "Cotización por debajo de las medias de 20 y 50 días."
     ]
    }
   },
@@ -356,30 +356,31 @@
    "symbol": "APC.DE",
    "nombre": "Apple",
    "grupo": "Acciones",
-   "precio": 326.95,
+   "precio": 325.5,
    "moneda": "EUR",
-   "d1": 0.82,
-   "m1": 4.47,
-   "y1": 36.12,
+   "d1": -0.44,
+   "m1": 4.61,
+   "y1": 36.02,
    "tecnico": {
-    "pct_desde_max_52s": 0.0,
-    "pct_sobre_min_52s": 54.99,
-    "pct_vs_sma20": 3.29,
-    "pct_vs_sma50": 6.09,
-    "pct_vs_sma200": 22.38,
+    "pct_desde_max_52s": -0.44,
+    "pct_sobre_min_52s": 54.3,
+    "pct_vs_sma20": 2.49,
+    "pct_vs_sma50": 5.4,
+    "pct_vs_sma200": 21.61,
     "tendencia": "alcista"
    },
    "con_veredicto": true,
    "senal": {
     "veredicto": "comprar",
     "confianza": "alta",
-    "resumen": "Excelente fortaleza técnica al cotizar en máximos anuales y sobre todas sus medias.",
+    "resumen": "Excelente fortaleza técnica con tendencia alcista clara y cotización muy próxima a sus máximos anuales.",
     "a_favor": [
-     "Tendencia alcista en máximos de 52 semanas.",
-     "Gran rendimiento anual positivo."
+     "Tendencia técnica claramente alcista.",
+     "Cotiza holgadamente por encima de todas sus medias móviles."
     ],
     "en_contra": [
-     "El entorno general de mercado muestra cierta cautela."
+     "Ligero retroceso en la sesión de hoy.",
+     "Riesgo de recogida de beneficios al estar cerca de máximos."
     ]
    }
   },
@@ -387,29 +388,30 @@
    "symbol": "MSFT",
    "nombre": "Microsoft",
    "grupo": "Acciones",
-   "precio": 492.85,
+   "precio": 491.68,
    "moneda": "USD",
-   "d1": 0.6,
-   "m1": -7.19,
-   "y1": 0.17,
+   "d1": -0.24,
+   "m1": -7.25,
+   "y1": 1.01,
    "tecnico": {
-    "pct_desde_max_52s": -11.33,
-    "pct_sobre_min_52s": 39.68,
-    "pct_vs_sma20": -4.35,
-    "pct_vs_sma50": -5.12,
-    "pct_vs_sma200": 10.67,
+    "pct_desde_max_52s": -11.54,
+    "pct_sobre_min_52s": 39.35,
+    "pct_vs_sma20": -4.3,
+    "pct_vs_sma50": -5.34,
+    "pct_vs_sma200": 10.3,
     "tendencia": "alcista"
    },
    "con_veredicto": true,
    "senal": {
-    "veredicto": "comprar",
+    "veredicto": "mantener",
     "confianza": "media",
-    "resumen": "Mantiene tendencia alcista a pesar del retroceso mensual.",
+    "resumen": "A pesar de su tendencia alcista de largo plazo, sufre correcciones recientes frente a sus medias de corto plazo.",
     "a_favor": [
-     "Tendencia alcista y cotización sobre la media de 200 días."
+     "Mantiene la tendencia alcista principal y cotiza sobre la SMA200."
     ],
     "en_contra": [
-     "Por debajo de las medias de 20 y 50 días."
+     "Corrección mensual acumulada superior al 7%.",
+     "Cotiza por debajo de la SMA20 y SMA50."
     ]
    }
   },
@@ -417,30 +419,30 @@
    "symbol": "NVDA",
    "nombre": "NVIDIA",
    "grupo": "Acciones",
-   "precio": 150.49,
+   "precio": 151.895,
    "moneda": "USD",
-   "d1": 0.8,
-   "m1": -30.13,
-   "y1": -14.98,
+   "d1": 0.93,
+   "m1": -28.91,
+   "y1": -15.58,
    "tecnico": {
-    "pct_desde_max_52s": -37.1,
-    "pct_sobre_min_52s": 19.88,
-    "pct_vs_sma20": -11.12,
-    "pct_vs_sma50": -25.6,
-    "pct_vs_sma200": -25.75,
+    "pct_desde_max_52s": -36.51,
+    "pct_sobre_min_52s": 21.0,
+    "pct_vs_sma20": -8.87,
+    "pct_vs_sma50": -24.38,
+    "pct_vs_sma200": -24.99,
     "tendencia": "bajista"
    },
    "con_veredicto": true,
    "senal": {
     "veredicto": "vender",
     "confianza": "alta",
-    "resumen": "Fuerte tendencia bajista con deterioro severo en múltiples temporalidades.",
+    "resumen": "Fuerte tendencia bajista con deterioro profundo en todos sus indicadores temporales.",
     "a_favor": [
-     "Ligero rebote diario aislado."
+     "Ligera recuperación en la última sesión."
     ],
     "en_contra": [
-     "Tendencia bajista declarada con gran distancia a la media de 200 días.",
-     "Acumula una caída mensual superior al 30%."
+     "Tendencia técnica netamente bajista.",
+     "Gran caída mensual y cotización muy por debajo de la SMA50 y SMA200."
     ]
    }
   },
@@ -448,30 +450,30 @@
    "symbol": "AMZN",
    "nombre": "Amazon",
    "grupo": "Acciones",
-   "precio": 254.12,
+   "precio": 257.32,
    "moneda": "USD",
-   "d1": 3.96,
-   "m1": -0.19,
-   "y1": 8.96,
+   "d1": 1.26,
+   "m1": 5.55,
+   "y1": 10.02,
    "tecnico": {
-    "pct_desde_max_52s": -10.53,
-    "pct_sobre_min_52s": 27.83,
-    "pct_vs_sma20": -1.39,
-    "pct_vs_sma50": -0.41,
-    "pct_vs_sma200": 3.29,
+    "pct_desde_max_52s": -9.4,
+    "pct_sobre_min_52s": 29.44,
+    "pct_vs_sma20": -0.48,
+    "pct_vs_sma50": 0.81,
+    "pct_vs_sma200": 4.47,
     "tendencia": "alcista"
    },
    "con_veredicto": true,
    "senal": {
     "veredicto": "comprar",
     "confianza": "media",
-    "resumen": "Muestra resistencia técnica favorable con tendencia alcista activa.",
+    "resumen": "Muestra buen tono con tendencia alcista y cotización por encima de sus medias de referencia.",
     "a_favor": [
-     "Tendencia alcista confirmada.",
-     "Precio por encima de la media de 200 días."
+     "Tendencia técnica alcista y rentabilidad mensual positiva.",
+     "Se sitúa por encima de la SMA50 y SMA200."
     ],
     "en_contra": [
-     "Leve distancia negativa frente a la media de 50 días."
+     "Cotiza ligeramente por debajo de la SMA20 en el muy corto plazo."
     ]
    }
   },
@@ -479,30 +481,30 @@
    "symbol": "GOOGL",
    "nombre": "Alphabet",
    "grupo": "Acciones",
-   "precio": 274.96,
+   "precio": 291.366,
    "moneda": "USD",
-   "d1": 0.68,
-   "m1": -15.37,
-   "y1": -14.12,
+   "d1": 5.97,
+   "m1": 2.66,
+   "y1": -7.47,
    "tecnico": {
-    "pct_desde_max_52s": -31.71,
-    "pct_sobre_min_52s": 3.65,
-    "pct_vs_sma20": -2.71,
-    "pct_vs_sma50": -13.21,
-    "pct_vs_sma200": -18.2,
+    "pct_desde_max_52s": -27.63,
+    "pct_sobre_min_52s": 9.83,
+    "pct_vs_sma20": 2.89,
+    "pct_vs_sma50": -7.69,
+    "pct_vs_sma200": -13.3,
     "tendencia": "bajista"
    },
    "con_veredicto": true,
    "senal": {
     "veredicto": "vender",
-    "confianza": "alta",
-    "resumen": "Estructura técnica muy debilitada con tendencia bajista clara.",
+    "confianza": "media",
+    "resumen": "A pesar del fuerte impulso diario, la estructura técnica general sigue siendo bajista.",
     "a_favor": [
-     "Variación positiva menor en el día."
+     "Fuerte subida porcentual en la última sesión."
     ],
     "en_contra": [
-     "Tendencia bajista y gran distancia bajo la media de 200 días.",
-     "Fuerte caída mensual acumulada."
+     "Tendencia técnica bajista consolidada.",
+     "Se mantiene muy por debajo de la SMA50 y SMA200."
     ]
    }
   },
@@ -510,29 +512,30 @@
    "symbol": "META",
    "nombre": "Meta",
    "grupo": "Acciones",
-   "precio": 628.96,
+   "precio": 630.58,
    "moneda": "USD",
-   "d1": 3.13,
-   "m1": 2.69,
-   "y1": -2.93,
+   "d1": 0.26,
+   "m1": 0.97,
+   "y1": -1.61,
    "tecnico": {
-    "pct_desde_max_52s": -19.11,
-    "pct_sobre_min_52s": 19.64,
-    "pct_vs_sma20": 2.19,
-    "pct_vs_sma50": -6.31,
-    "pct_vs_sma200": 0.26,
+    "pct_desde_max_52s": -18.91,
+    "pct_sobre_min_52s": 19.95,
+    "pct_vs_sma20": 2.32,
+    "pct_vs_sma50": -5.97,
+    "pct_vs_sma200": 0.53,
     "tendencia": "alcista"
    },
    "con_veredicto": true,
    "senal": {
-    "veredicto": "comprar",
+    "veredicto": "mantener",
     "confianza": "media",
-    "resumen": "Recupera tracción a corto plazo con tendencia alcista.",
+    "resumen": "Activo con tendencia alcista pero atrapado en una fase de consolidación frente a sus medias intermedias.",
     "a_favor": [
-     "Tendencia alcista con precio sobre la media de 20 días."
+     "Tendencia técnica alcista y precio sobre la SMA200.",
+     "Cotiza por encima de la SMA20."
     ],
     "en_contra": [
-     "Todavía cotiza ligeramente por debajo de la media de 50 días."
+     "Se encuentra por debajo de la media de 50 sesiones."
     ]
    }
   },
@@ -540,29 +543,31 @@
    "symbol": "TSLA",
    "nombre": "Tesla",
    "grupo": "Acciones",
-   "precio": 400.0,
+   "precio": 408.69,
    "moneda": "USD",
-   "d1": 5.22,
-   "m1": -1.04,
-   "y1": -7.01,
+   "d1": 2.17,
+   "m1": 1.34,
+   "y1": -4.99,
    "tecnico": {
-    "pct_desde_max_52s": -18.35,
-    "pct_sobre_min_52s": 34.08,
-    "pct_vs_sma20": 4.72,
-    "pct_vs_sma50": 5.86,
-    "pct_vs_sma200": 4.99,
+    "pct_desde_max_52s": -16.57,
+    "pct_sobre_min_52s": 37.0,
+    "pct_vs_sma20": 6.87,
+    "pct_vs_sma50": 7.91,
+    "pct_vs_sma200": 7.28,
     "tendencia": "mixta"
    },
    "con_veredicto": true,
    "senal": {
-    "veredicto": "mantener",
+    "veredicto": "comprar",
     "confianza": "media",
-    "resumen": "Se sitúa en una fase mixta con buen comportamiento reciente pero lejos de máximos.",
+    "resumen": "Buen comportamiento técnico reciente con precios superando la mayoría de sus medias móviles.",
     "a_favor": [
-     "Fuerte subida en el día de hoy y sobre medias de corto plazo."
+     "Cotiza por encima de las medias de 20, 50 y 200 sesiones.",
+     "Variación positiva en el día."
     ],
     "en_contra": [
-     "Tendencia mixta con caídas acumuladas desde máximos de 52 semanas."
+     "Tendencia general calificada aún como mixta.",
+     "Distancia relevante respecto a sus máximos anuales."
     ]
    }
   },
@@ -570,16 +575,16 @@
    "symbol": "SPCX",
    "nombre": "SpaceX",
    "grupo": "Acciones",
-   "precio": 133.59,
+   "precio": 136.072,
    "moneda": "USD",
-   "d1": 4.83,
-   "m1": -8.01,
+   "d1": 1.86,
+   "m1": -5.43,
    "y1": null,
    "tecnico": {
-    "pct_desde_max_52s": -36.8,
-    "pct_sobre_min_52s": 23.39,
-    "pct_vs_sma20": -1.74,
-    "pct_vs_sma50": -8.61,
+    "pct_desde_max_52s": -35.63,
+    "pct_sobre_min_52s": 25.68,
+    "pct_vs_sma20": 0.03,
+    "pct_vs_sma50": -6.7,
     "pct_vs_sma200": null,
     "tendencia": null
    },
@@ -587,13 +592,13 @@
    "senal": {
     "veredicto": "mantener",
     "confianza": "baja",
-    "resumen": "Faltan datos completos para una valoración profunda, mostrando tendencia indefinida.",
+    "resumen": "Datos incompletos y tendencia no definida que aconsejan prudencia absoluta.",
     "a_favor": [
-     "Rebote positivo en la última sesión."
+     "Variación positiva en la última sesión."
     ],
     "en_contra": [
-     "Ausencia de datos en la media de 200 días y tendencia nula.",
-     "Gran distancia respecto a máximos."
+     "Falta el dato de la media de 200 sesiones y la tendencia es nula.",
+     "Gran caída desde los máximos de 52 semanas."
     ]
    }
   },
@@ -601,30 +606,30 @@
    "symbol": "BTC-USD",
    "nombre": "Bitcoin",
    "grupo": "Criptomonedas",
-   "precio": 59622.22,
+   "precio": 59107.43,
    "moneda": "USD",
-   "d1": 0.51,
-   "m1": -20.06,
-   "y1": -34.37,
+   "d1": -1.42,
+   "m1": -21.42,
+   "y1": -34.61,
    "tecnico": {
-    "pct_desde_max_52s": -38.49,
-    "pct_sobre_min_52s": 1.82,
-    "pct_vs_sma20": -6.26,
-    "pct_vs_sma50": -18.67,
-    "pct_vs_sma200": -16.74,
+    "pct_desde_max_52s": -39.02,
+    "pct_sobre_min_52s": 0.94,
+    "pct_vs_sma20": -6.01,
+    "pct_vs_sma50": -18.84,
+    "pct_vs_sma200": -17.33,
     "tendencia": "mixta"
    },
    "con_veredicto": true,
    "senal": {
-    "veredicto": "mantener",
-    "confianza": "baja",
-    "resumen": "El sentimiento de miedo extremo contrasta con la necesidad de prudencia técnica.",
+    "veredicto": "vender",
+    "confianza": "alta",
+    "resumen": "El extremo miedo en el mercado cripto coincide con un fuerte castigo técnico y precios bajo las medias.",
     "a_favor": [
-     "Estabilización temporal en el día."
+     "Ningún argumento técnico sólido al alza en este momento."
     ],
     "en_contra": [
-     "Fear & Greed en zona de 'Extreme Fear' (11).",
-     "Tendencia mixta con fuertes pérdidas mensuales."
+     "Sentimiento de mercado en 'Extreme Fear' (valor 19).",
+     "Cotiza muy por debajo de la SMA50 y SMA200 con caídas mensuales superiores al 21%."
     ]
    }
   },
@@ -632,30 +637,30 @@
    "symbol": "ETH-USD",
    "nombre": "Ethereum",
    "grupo": "Criptomonedas",
-   "precio": 1651.5,
+   "precio": 1642.26,
    "moneda": "USD",
-   "d1": 0.33,
-   "m1": -22.14,
-   "y1": -44.8,
+   "d1": -0.75,
+   "m1": -22.95,
+   "y1": -45.11,
    "tecnico": {
-    "pct_desde_max_52s": -50.77,
-    "pct_sobre_min_52s": 5.54,
-    "pct_vs_sma20": -7.15,
-    "pct_vs_sma50": -21.99,
-    "pct_vs_sma200": -21.36,
+    "pct_desde_max_52s": -51.05,
+    "pct_sobre_min_52s": 4.95,
+    "pct_vs_sma20": -6.61,
+    "pct_vs_sma50": -21.77,
+    "pct_vs_sma200": -21.68,
     "tendencia": "mixta"
    },
    "con_veredicto": true,
    "senal": {
-    "veredicto": "mantener",
-    "confianza": "baja",
-    "resumen": "Fuerte castigo técnico y sentimiento de mercado muy deprimido.",
+    "veredicto": "vender",
+    "confianza": "alta",
+    "resumen": "Fuerte debilidad en criptomonedas con caídas drásticas y gran distancia respecto a sus referencias.",
     "a_favor": [
-     "Variación diaria ligeramente positiva."
+     "Ninguno destacable según los indicadores actuales."
     ],
     "en_contra": [
-     "Cotización a mitad de camino desde mínimos pero muy lejos de máximos.",
-     "Miedo extremo en criptomonedas."
+     "Desplome de más del 50% desde sus máximos de 52 semanas.",
+     "Sentimiento de 'Extreme Fear' generalizado en el sector."
     ]
    }
   },
@@ -663,30 +668,30 @@
    "symbol": "SOL-USD",
    "nombre": "Solana",
    "grupo": "Criptomonedas",
-   "precio": 71.64,
+   "precio": 71.16,
    "moneda": "USD",
-   "d1": 1.68,
-   "m1": -16.93,
-   "y1": -47.36,
+   "d1": -0.26,
+   "m1": -17.78,
+   "y1": -46.72,
    "tecnico": {
-    "pct_desde_max_52s": -51.18,
-    "pct_sobre_min_52s": 15.2,
-    "pct_vs_sma20": -2.44,
-    "pct_vs_sma50": -19.49,
-    "pct_vs_sma200": -18.16,
+    "pct_desde_max_52s": -51.51,
+    "pct_sobre_min_52s": 14.42,
+    "pct_vs_sma20": -2.27,
+    "pct_vs_sma50": -19.29,
+    "pct_vs_sma200": -18.61,
     "tendencia": "mixta"
    },
    "con_veredicto": true,
    "senal": {
-    "veredicto": "mantener",
-    "confianza": "baja",
-    "resumen": "Indicadores técnicos débiles bajo un contexto de pánico en activos digitales.",
+    "veredicto": "vender",
+    "confianza": "alta",
+    "resumen": "Estructura técnica muy deteriorada en un contexto de pánico extremo para los activos digitales.",
     "a_favor": [
-     "Pequeño repunte en el día."
+     "Estabilización testimonial en la última sesión."
     ],
     "en_contra": [
-     "Más del 50% de caída desde máximos anuales.",
-     "Sentimiento de mercado en 'Extreme Fear'."
+     "Cotización a más del 50% de sus máximos anuales.",
+     "Indicadores de sentimiento y medias móviles totalmente bajistas."
     ]
    }
   },
@@ -694,29 +699,30 @@
    "symbol": "GC=F",
    "nombre": "Oro",
    "grupo": "Materias primas",
-   "precio": 3668.5,
+   "precio": 3658.3,
    "moneda": "USD",
-   "d1": 3.75,
-   "m1": -9.46,
-   "y1": -14.18,
+   "d1": 0.51,
+   "m1": -9.25,
+   "y1": -14.42,
    "tecnico": {
-    "pct_desde_max_52s": -31.02,
-    "pct_sobre_min_52s": 4.36,
-    "pct_vs_sma20": -4.79,
-    "pct_vs_sma50": -9.41,
-    "pct_vs_sma200": -16.92,
+    "pct_desde_max_52s": -31.21,
+    "pct_sobre_min_52s": 4.06,
+    "pct_vs_sma20": -4.73,
+    "pct_vs_sma50": -9.31,
+    "pct_vs_sma200": -17.03,
     "tendencia": "bajista"
    },
    "con_veredicto": true,
    "senal": {
     "veredicto": "vender",
     "confianza": "media",
-    "resumen": "Tendencia bajista consolidada a pesar de la subida puntual diaria.",
+    "resumen": "El oro muestra una clara tendencia bajista y se aleja peligrosamente de sus medias de medio y largo plazo.",
     "a_favor": [
-     "Rebote alcista destacado en la última sesión."
+     "Pequeño repunte en el último día."
     ],
     "en_contra": [
-     "Tendencia bajista y cotización por debajo de todas las medias móviles."
+     "Tendencia técnica bajista declarada.",
+     "Cotiza muy por debajo de la SMA50 y SMA200."
     ]
    }
   },
@@ -724,30 +730,30 @@
    "symbol": "BZ=F",
    "nombre": "Petróleo Brent",
    "grupo": "Materias primas",
-   "precio": 90.84,
+   "precio": 89.02,
    "moneda": "USD",
-   "d1": -3.98,
-   "m1": -21.23,
-   "y1": 43.8,
+   "d1": -6.73,
+   "m1": -22.51,
+   "y1": 40.92,
    "tecnico": {
-    "pct_desde_max_52s": -23.24,
-    "pct_sobre_min_52s": 54.18,
-    "pct_vs_sma20": -5.08,
-    "pct_vs_sma50": -11.09,
-    "pct_vs_sma200": -4.43,
+    "pct_desde_max_52s": -24.78,
+    "pct_sobre_min_52s": 51.09,
+    "pct_vs_sma20": -5.8,
+    "pct_vs_sma50": -12.7,
+    "pct_vs_sma200": -6.48,
     "tendencia": "mixta"
    },
    "con_veredicto": true,
    "senal": {
     "veredicto": "mantener",
-    "confianza": "media",
-    "resumen": "Comportamiento mixto con correcciones recientes y volatilidad.",
+    "confianza": "baja",
+    "resumen": "Fuerte corrección diaria en el petróleo Brent dentro de un contexto técnico mixto.",
     "a_favor": [
-     "Buen rendimiento anual acumulado."
+     "Rentabilidad anual acumulada todavía positiva."
     ],
     "en_contra": [
-     "Descenso importante en el día y tendencia mixta.",
-     "Por debajo de la media de 200 días."
+     "Fuerte caída del 6.73% en la última sesión.",
+     "Posicionamiento claramente por debajo de todas las medias móviles."
     ]
    }
   },
@@ -755,30 +761,31 @@
    "symbol": "CL=F",
    "nombre": "Petróleo WTI",
    "grupo": "Materias primas",
-   "precio": 83.08,
+   "precio": 83.79,
    "moneda": "USD",
-   "d1": -0.72,
-   "m1": -19.17,
-   "y1": 40.05,
+   "d1": 0.85,
+   "m1": -17.85,
+   "y1": 41.25,
    "tecnico": {
-    "pct_desde_max_52s": -26.45,
-    "pct_sobre_min_52s": 50.32,
-    "pct_vs_sma20": -5.27,
-    "pct_vs_sma50": -10.18,
-    "pct_vs_sma200": -6.29,
+    "pct_desde_max_52s": -25.82,
+    "pct_sobre_min_52s": 51.6,
+    "pct_vs_sma20": -3.34,
+    "pct_vs_sma50": -9.09,
+    "pct_vs_sma200": -5.6,
     "tendencia": "mixta"
    },
    "con_veredicto": true,
    "senal": {
     "veredicto": "mantener",
     "confianza": "media",
-    "resumen": "Estructura técnica neutral y sesgo mixto en el corto plazo.",
+    "resumen": "Comportamiento mixto con rebote diario pero presionado por medias móviles bajistas.",
     "a_favor": [
-     "Sólida revalorización interanual."
+     "Variación positiva en la sesión diaria.",
+     "Sólido rendimiento acumulado en el año."
     ],
     "en_contra": [
-     "Medias móviles superan al precio actual.",
-     "Tendencia mixta."
+     "Cotiza por debajo de la SMA20, SMA50 y SMA200.",
+     "Fuerte corrección en el último mes."
     ]
    }
   },
@@ -786,17 +793,17 @@
    "symbol": "EURUSD=X",
    "nombre": "EUR/USD",
    "grupo": "Divisas",
-   "precio": 1.0939,
+   "precio": 1.0875,
    "moneda": "USD",
-   "d1": -0.28,
-   "m1": -1.94,
-   "y1": -5.72,
+   "d1": -0.89,
+   "m1": -2.75,
+   "y1": -6.26,
    "tecnico": {
-    "pct_desde_max_52s": -8.98,
-    "pct_sobre_min_52s": 0.28,
-    "pct_vs_sma20": -1.2,
-    "pct_vs_sma50": -2.22,
-    "pct_vs_sma200": -4.75,
+    "pct_desde_max_52s": -9.51,
+    "pct_sobre_min_52s": 0.0,
+    "pct_vs_sma20": -1.66,
+    "pct_vs_sma50": -2.69,
+    "pct_vs_sma200": -5.27,
     "tendencia": "bajista"
    },
    "con_veredicto": false,
@@ -806,17 +813,17 @@
    "symbol": "^TNX",
    "nombre": "Bono USA 10 años (rendimiento)",
    "grupo": "Bonos y riesgo",
-   "precio": 4.936,
+   "precio": 4.968,
    "moneda": "USD",
-   "d1": 1.82,
-   "m1": -2.16,
-   "y1": 22.88,
+   "d1": 0.65,
+   "m1": -0.42,
+   "y1": 21.29,
    "tecnico": {
-    "pct_desde_max_52s": -7.06,
-    "pct_sobre_min_52s": 24.58,
-    "pct_vs_sma20": -0.61,
-    "pct_vs_sma50": -2.66,
-    "pct_vs_sma200": 6.9,
+    "pct_desde_max_52s": -6.46,
+    "pct_sobre_min_52s": 25.39,
+    "pct_vs_sma20": -0.01,
+    "pct_vs_sma50": -2.01,
+    "pct_vs_sma200": 7.49,
     "tendencia": "alcista"
    },
    "con_veredicto": false,
@@ -826,17 +833,17 @@
    "symbol": "^VIX",
    "nombre": "VIX (volatilidad)",
    "grupo": "Bonos y riesgo",
-   "precio": 23.81,
+   "precio": 22.62,
    "moneda": "USD",
-   "d1": -11.16,
-   "m1": 38.43,
-   "y1": 45.63,
+   "d1": -5.0,
+   "m1": 16.48,
+   "y1": 31.21,
    "tecnico": {
-    "pct_desde_max_52s": -33.66,
-    "pct_sobre_min_52s": 76.76,
-    "pct_vs_sma20": -0.05,
-    "pct_vs_sma50": 22.56,
-    "pct_vs_sma200": 26.43,
+    "pct_desde_max_52s": -36.97,
+    "pct_sobre_min_52s": 67.93,
+    "pct_vs_sma20": -5.33,
+    "pct_vs_sma50": 15.51,
+    "pct_vs_sma200": 20.01,
     "tendencia": "alcista"
    },
    "con_veredicto": false,
