@@ -1,85 +1,90 @@
 {
- "actualizado": "2026-11-30T17:15:10+00:00",
+ "actualizado": "2026-12-02T00:07:11+00:00",
  "generado_con_ia": true,
  "contenido": {
-  "titular": "Jornada de avances moderados en las bolsas y marcada caída del petróleo Brent",
-  "resumen": "Los principales índices bursátiles registraron subidas moderadas encabezadas por el Nasdaq y el Nikkei, mientras que el petróleo Brent sufrió un retroceso superior al 6%. El mercado cripto sigue mostrando miedo extremo y la volatilidad (VIX) descendió un 5%.",
+  "titular": "Jornada de avances bursátiles globales, fuerte volatilidad en crudo y luto en la comunidad inversora por el fallecimiento de Warren Buffett",
+  "resumen": "Los principales índices bursátiles cierran con signo positivo, destacando el repunte del Nikkei 225 y avances moderados en EE.UU. y Europa. En el plano corporativo y macroeconómico, los mercados procesan la caída del índice de volatilidad VIX, movimientos dispares en el petróleo y el fallecimiento a los 96 años del inversor Warren Buffett. Por su parte, el sector cripto se mantiene en niveles de miedo extremo según el indicador Fear & Greed.",
   "dia_tranquilo": false,
   "claves": [
    {
-    "titulo": "Fuerte descenso del petróleo Brent",
-    "texto": "Los datos muestran que el petróleo Brent experimentó una caída del 6,73% en la jornada, situándose en 89,02 dólares. Esto contrasta con el comportamiento más estable del WTI (que subió un 0,85%). Este movimiento afecta directamente al sector energético y a las materias primas, aunque los datos disponibles no detallan una causa concreta detrás de esta divergencia.",
+    "titulo": "Fallecimiento de Warren Buffett",
+    "texto": "El icónico inversor conocido como el 'Oráculo de Omaha' y antiguo presidente de Berkshire Hathaway ha fallecido a los 96 años. Su figura ha sido una referencia fundamental tanto para Wall Street como para Main Street a lo largo de décadas por su enfoque práctico y su agudeza financiera. Su pérdida deja un vacío histórico en la comunidad inversora global.",
+    "importancia": 5
+   },
+   {
+    "titulo": "Comportamiento mixto y destacado en materias primas",
+    "texto": "El mercado petrolero registra movimientos intensos y divergentes: mientras el Petróleo Brent cae un 4.06% situándose en 91.78 dólares, el Petróleo WTI sube un 4.58% hasta los 86.17 dólares. Por otro lado, el precio del oro retrocede un 1.21% para colocarse en los 3621.4 dólares por onza. Estos cambios afectan directamente al sector energético y a los activos de refugio tradicional.",
     "importancia": 4
    },
    {
-    "titulo": "Impulso notable en Alphabet y el sector tecnológico",
-    "texto": "Las acciones de Alphabet destacaron con una subida del 5,97%, impulsando al índice Nasdaq 100 a ganar un 1,35%. El S&P 500 también acompañó con un avance del 0,68%. Estos movimientos reflejan el comportamiento positivo de ciertos valores tecnológicos en la sesión, en un mes que acumula descensos mensuales para el sector.",
+    "titulo": "Avances generalizados en los índices bursátiles",
+    "texto": "Los datos muestran una sesión positiva para la renta variable global, liderada por el Nikkei 225 japonés con un incremento del 2.80%. En Estados Unidos, el S&P 500 sube un 0.81% y el Nasdaq 100 avanza un 1.69%, impulsado por valores tecnológicos como NVIDIA (2.70%) y Meta (2.29%), a pesar de descensos puntuales en Microsoft (-2.41%) y Apple (-1.15%).",
+    "importancia": 4
+   },
+   {
+    "titulo": "Aumento de la rentabilidad de los bonos y caída de la volatilidad",
+    "texto": "El rendimiento del bono estadounidense a 10 años repunta un 2.66% hasta alcanzar el 5.054%. En paralelo, el índice de volatilidad VIX experimenta un desplome del 12.30% situándose en 19.26 puntos, lo que refleja una menor percepción de riesgo inmediato en los mercados financieros tradicionales durante la jornada.",
     "importancia": 3
    },
    {
-    "titulo": "Fuerte repunte del Nikkei 225",
-    "texto": "El índice japonés Nikkei 225 registró la mayor subida porcentual de la sesión entre los grandes índices con un 4,47%, situándose en 60.070,75 puntos. Los datos reflejan este fuerte avance diario, aunque se mantiene con un balance negativo del 5,05% en el cómputo mensual.",
-    "importancia": 3
-   },
-   {
-    "titulo": "Miedo extremo y caídas en criptomonedas",
-    "texto": "El indicador de sentimiento Fear & Greed para criptomonedas se mantiene en terreno de 'Miedo Extremo' con un valor de 19. Bitcoin cotiza en 59.107 dólares tras caer un 1,42% en el día, acumulando un descenso mensual superior al 21%. Esto afecta a todo el ecosistema de activos digitales y refleja la aversión al riesgo en este mercado.",
+    "titulo": "Situación de máxima tensión en el mercado de criptomonedas",
+    "texto": "El mercado de activos digitales muestra tranquilidad en precio pero un sentimiento de 'Extreme Fear' con una puntuación de 12 en el índice Fear & Greed cripto. Bitcoin registra una ligera variación del 0.18% cotizando a 59,642.94 dólares, mientras que Ethereum cede un leve 0.15% hasta los 1,660.58 dólares.",
     "importancia": 3
    }
   ],
   "vigilar": [
-   "Evolución del precio del petróleo Brent tras la fuerte caída de hoy",
-   "Nivel del índice de volatilidad VIX (actualmente en 22,62)",
-   "Comportamiento del Bitcoin y el índice de miedo extremo en criptomonedas"
+   "Evolución de los precios del petróleo Brent y WTI tras sus movimientos divergentes",
+   "Rendimiento del bono estadounidense a 10 años situado en el 5.054%",
+   "El índice Fear & Greed de criptomonedas anclado en 12 (Extreme Fear)"
   ],
   "proximos": [
-   "Incremento del tope de precios de la energía en enero mencionado por la cancillería",
-   "Posibles medidas de los responsables políticos y empresas ante las alertas de reajuste de mercado para 2027"
+   "Evolución y confirmación final de las elecciones y nombramientos en la SEC en el Senado de EE.UU.",
+   "Nuevas declaraciones o comparecencias relacionadas con las investigaciones sobre exportaciones de chips y tecnología a China"
   ],
-  "nota_riesgo": "El nivel de riesgo general muestra señales mixtas: por un lado, la volatilidad (VIX) se reduce un 5% y las bolsas registran compras, pero por otro, el mercado de criptomonedas sufre un miedo extremo persistente y el rendimiento del bono a 10 años se mantiene elevado cerca del 4,97%, exigiendo cautela."
+  "nota_riesgo": "Los indicadores muestran una dualidad: por un lado, una caída importante de la volatilidad (VIX) y subidas en la renta variable que reflejan calma operativa; por otro, rendimientos de bonos elevados en el 5% y un sector cripto sumido en el miedo extremo, lo que sugiere prudencia y selectividad."
  },
  "posiciones": [
   {
    "symbol": "TKE.F",
    "nombre": "Take-Two Interactive",
-   "pl_pct": -4.46,
-   "resumen": "Tu posición registra una rentabilidad del -4,46%. Los titulares de hoy debaten sobre si la esperada llegada de GTA VI será un gran motor de ingresos para la próxima década y señalan el interés de los analistas de Wall Street, aunque también mencionan comparaciones con competidores como Roblox y dudas sobre el perfil de riesgo de la acción.",
+   "pl_pct": -3.3,
+   "resumen": "Tus acciones registran una rentabilidad negativa del 3.3%. Los titulares de hoy comentan sobre las perspectivas del sector y de GTA VI, incluyendo menciones de Elon Musk y actualizaciones y opiniones de analistas tras el lanzamiento, aunque estos reportes no explican de forma directa el movimiento reciente de tu posición.",
    "noticias": [
     {
-     "titulo": "Roblox Survived the GTA VI Launch. Now Comes Its AI Glow-Up.",
+     "titulo": "Musk Says Tesla’s FSD Is “GTA IRL.” Take-Two Sells the Real Thing",
      "fuente": "Yahoo Finanzas",
-     "url": "https://finance.yahoo.com/m/90988743-c933-3b92-95df-010d61b59761/roblox-survived-the-gta-vi.html?.tsrc=rss",
-     "fecha": "2026-11-30T16:09:00+00:00"
+     "url": "https://www.tikr.com/blog/musk-says-teslas-fsd-is-gta-irl-take-two-just-shipped-the-real-thing?ref=yahoofinance&tlnk=yf-261201-qjhg5834&.tsrc=rss",
+     "fecha": "2026-12-01T21:10:39+00:00"
     },
     {
-     "titulo": "Wall Street Analysts Think Take-Two (TTWO) Is a Good Investment: Is It?",
+     "titulo": "These Are The Top 5 S&P 500 Stocks From An Erratic November",
      "fuente": "Yahoo Finanzas",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-think-two-133002618.html?.tsrc=rss",
-     "fecha": "2026-11-30T13:30:02+00:00"
+     "url": "https://finance.yahoo.com/m/229df7d3-a9c3-351a-9bad-44d516374fce/these-are-the-top-5-s%26p-500.html?.tsrc=rss",
+     "fecha": "2026-12-01T17:18:10+00:00"
     },
     {
-     "titulo": "Roblox Just Gained 12% in a Week. Is GTA VI Really Only “a Modest Headwind”?",
+     "titulo": "Analysts Send Clear Message on TTWO Stock After GTA VI Launch",
      "fuente": "Yahoo Finanzas",
-     "url": "https://www.tikr.com/blog/roblox-just-gained-12-in-a-week-is-gta-vi-really-only-a-modest-headwind?ref=yahoofinance&tlnk=yf-261128-m3vg55vx&.tsrc=rss",
-     "fecha": "2026-11-28T11:34:08+00:00"
+     "url": "https://www.barchart.com/story/news/9081205/analysts-send-clear-message-on-ttwo-stock-after-gta-vi-launch?.tsrc=rss",
+     "fecha": "2026-12-01T16:04:28+00:00"
     },
     {
-     "titulo": "Anthropic Gets a Blockbuster IPO; Take-Two Gets a Blockbuster GTA VI Release",
+     "titulo": "5 Stocks to Buy Now, According to Wall Street Experts",
      "fuente": "Yahoo Finanzas",
-     "url": "https://www.fool.com/investing/2026/11/27/anthropic-gets-a-blockbuster-ipo-take-two-gets-a-blockbuster-gta-vi-release/?.tsrc=rss",
-     "fecha": "2026-11-27T19:19:02+00:00"
+     "url": "https://www.kiplinger.com/investing/wall-street-experts-top-stocks-to-buy-now?.tsrc=rss",
+     "fecha": "2026-12-01T13:30:00+00:00"
     },
     {
-     "titulo": "Is Take-Two Stock a Good Fit For Your Portfolio Risk?",
+     "titulo": "Take-Two Gets Double Analyst Upgrade -- GTA 6 Could Deliver Another Big Win in 2027",
      "fuente": "Yahoo Finanzas",
-     "url": "https://www.trefis.com/stock/ttwo/articles/629334/is-take-two-stock-a-good-fit-for-your-portfolio-risk/2026-11-27?.tsrc=rss",
-     "fecha": "2026-11-27T12:09:42+00:00"
+     "url": "https://finance.yahoo.com/markets/stocks/articles/two-gets-double-analyst-upgrade-115953006.html?.tsrc=rss",
+     "fecha": "2026-12-01T11:59:53+00:00"
     },
     {
-     "titulo": "Take-Two’s (TTWO) GTA 6 Could Be a Cash Cow for the Next Decade",
+     "titulo": "Take-Two Interactive and gaming stocks outlook amid GTA VI",
      "fuente": "Yahoo Finanzas",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/two-ttwo-gta-6-could-213300568.html?.tsrc=rss",
-     "fecha": "2026-11-26T21:33:00+00:00"
+     "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-gaming-stocks-outlook-204130758.html?.tsrc=rss",
+     "fecha": "2026-11-30T20:41:30+00:00"
     }
    ]
   }
