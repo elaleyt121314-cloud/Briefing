@@ -1,50 +1,56 @@
 {
- "actualizado": "2026-12-03T05:24:03+00:00",
+ "actualizado": "2026-12-04T06:11:19+00:00",
  "generado_con_ia": true,
  "contenido": {
-  "titular": "Sesión mixta en los mercados con correcciones en criptomonedas y tecnología, mientras persiste el recuerdo a Warren Buffett",
-  "resumen": "Los principales índices bursátiles cerraron con resultados dispares, destacando caídas en valores tecnológicos como NVIDIA y Alphabet, y un descenso generalizado en el mercado cripto. Los datos muestran un clima de cautela reflejado en el índice de miedo y codicia en criptomonedas, situado en zona de miedo extremo. Por su parte, los mercados europeos y asiáticos registraron avances moderados, mientras el bono estadounidense a 10 años muestra un rendimiento al alza.",
+  "titular": "Fuerte corrección en criptomonedas y descensos en materias primas en una jornada de tensiones sectoriales",
+  "resumen": "Los mercados de criptomonedas han sufrido caídas severas, lideradas por Bitcoin con un desplome superior al 12% en un contexto de temores sobre encriptación y ciberseguridad. En paralelo, se registraron descensos destacados en materias primas como el oro y el petróleo Brent, mientras que los índices bursátiles principales mantuvieron un comportamiento mixto con leves variaciones.",
   "dia_tranquilo": false,
   "claves": [
    {
-    "titulo": "Descensos destacados en el sector tecnológico y criptomonedas",
-    "texto": "Los datos muestran caídas notables en activos tecnológicos como NVIDIA (-3,16%) y Alphabet (-2,78%). En el ámbito de las criptomonedas, Bitcoin cayó un 2,9% y Solana un 4,13%, acompañados por un indicador de miedo y codicia (Fear & Greed) en 13, lo que indica 'Extreme Fear'. Esto podría reflejar una toma de beneficios o un repliegue temporal del apetito por el riesgo en estos sectores tras semanas previas de mayor dinamismo.",
+    "titulo": "Desplome generalizado en el mercado de criptomonedas",
+    "texto": "Bitcoin ha registrado una caída del 12,29% arrastrado por noticias y advertencias sobre riesgos de seguridad y encriptación de la NSA, situándose en los 51.630 dólares. El índice de miedo y codicila cripto se desploma hasta el nivel de 6, reflejando un estado de 'Extreme Fear'. Esta caída también ha afectado notablemente a Ethereum (-5,73%) y Solana (-4,99%), reduciendo la capitalización global del sector un 8,46%.",
+    "importancia": 5
+   },
+   {
+    "titulo": "Caídas en materias primas: Oro y Petróleo Brent",
+    "texto": "El oro ha retrocedido un 2,74% hasta los 3.667,70 dólares, mientras que el petróleo Brent ha bajado un 3,56% situándose en 89,63 dólares por barril. Estos movimientos representan variaciones diarias superiores al 2% en activos clave de refugio y energía. Afectan directamente a la valoración de los inversores en materias primas y reflejan un ajuste en la asignación de carteras ante el contexto macroeconómico.",
     "importancia": 4
    },
    {
-    "titulo": "Homenaje a Warren Buffett y rotación hacia el valor",
-    "texto": "Los titulares recientes reflejan el fallecimiento esta semana del inversor Warren Buffett a los 96 años. Las noticias y análisis del mercado apuntan a un sorpasso histórico de las inversiones 'value' frente a las de crecimiento, rindiendo homenaje al legado del 'Oráculo de Omaha'. Este acontecimiento cultural y financiero marca las conversaciones de los inversores sobre estrategias a largo plazo.",
-    "importancia": 3
+    "titulo": "Tensiones en el sector tecnológico y caídas en acciones concretas",
+    "texto": "El sector tecnológico ha experimentado descensos notables en títulos específicos como Meta (-2,91%) y Microsoft (-1,98%). Además, el consejero delegado de Nvidia, Jensen Huang, ha protagonizado una comparecencia tensa en el Senado y el mercado monitoriza la alta exposición del S&P 500 al desarrollo de la inteligencia artificial. Estos movimientos impactan de manera directa en la volatilidad de los índices orientados al crecimiento.",
+    "importancia": 4
    },
    {
-    "titulo": "Comportamiento mixto en índices globales y avance en Europa",
-    "texto": "Mientras el Nasdaq 100 cedía un 0,57% y el S&P 500 se mantenía plano (-0,04%), los índices europeos registraron ganancias moderadas, como el Euro Stoxx 50 (+1,19%), el DAX (+0,95%) y el IBEX 35 (+0,91%). En Asia, el Nikkei 225 avanzó un 1,76%. Estos movimientos dispares muestran una desconexión temporal entre los parqués estadounidenses y los europeos en la sesión.",
-    "importancia": 3
-   },
-   {
-    "titulo": "Caída del petróleo Brent y repunte de la rentabilidad del bono a 10 años",
-    "texto": "El petróleo Brent registró una bajada del 3,12% situándose en 92,36 dólares, afectando a las materias primas. Paralelamente, el rendimiento del bono de Estados Unidos a 10 años subió un 0,44% hasta alcanzar el 5,076%. Esto podría indicar movimientos en los mercados de deuda y energía que los inversores de renta fija deben seguir de cerca.",
+    "titulo": "Política monetaria internacional y tipos de interés",
+    "texto": "El banco central de India ha incrementado sus tipos de interés en 50 puntos básicos, superando las expectativas debido a una inflación minorista del 6,09% en octubre. Por otro lado, en Estados Unidos la curva de tipos de los bonos se sitúa con el título a 10 años en el 5,08% y el de 2 años en el 4,86%, mientras los mercados anticipan los próximos movimientos de la Reserva Federal.",
     "importancia": 3
    }
   ],
   "vigilar": [
-   "Evolución del sector cripto y el índice de miedo y codicia (actualmente en 13)",
-   "Rendimiento del bono estadounidense a 10 años tras alcanzar el 5,07%",
-   "Comportamiento de las acciones de NVIDIA ante la atención regulatoria y las comparecencias públicas de sus directivos"
+   "Evolución del precio de Bitcoin y el índice de miedo en criptomonedas tras las alertas de seguridad",
+   "Comportamiento de la volatilidad (VIX) y los rendimientos de los bonos estadounidenses a 10 años",
+   "Cotización del petróleo Brent y el oro ante la persistencia de los descensos recientes"
   ],
   "proximos": [
-   "Comparecencia pública en directo del jefe de NVIDIA, Jensen Huang, ante legisladores estadounidenses",
-   "Próximas decisiones y reuniones del Banco Central Europeo (BCE) tras las declaraciones de su economista jefe sobre posibles subidas de tipos"
+   "Próxima reunión de la Reserva Federal (Fed) de EE. UU. para la decisión sobre tipos de interés",
+   "Evolución de la inflación en India y su mantenimiento proyectado hasta 2027"
   ],
-  "nota_riesgo": "El nivel de riesgo general muestra señales mixtas: por un lado, la volatilidad (VIX) ha descendido un 4,57% y los índices europeos muestran fortaleza; por otro, el mercado cripto sufre un miedo extremo y activos como NVIDIA o el petróleo Brent registran descensos superiores al 3%. Esto sugiere prudencia y selectividad en las carteras."
+  "nota_riesgo": "Los datos muestran un nivel de riesgo elevado y focalizado en los activos digitales y materias primas, donde el pánico criptográfico contrasta con una renta variable internacional que se mantiene relativamente estable pero atenta a los riesgos regulatorios y tecnológicos."
  },
  "posiciones": [
   {
    "symbol": "TKE.F",
    "nombre": "Take-Two Interactive",
-   "pl_pct": -1.87,
-   "resumen": "Tu posición registra una rentabilidad negativa del 1.87%. Los titulares destacan que GTA 6 ha marcado el mayor lanzamiento físico de un juego en EE. UU. desde 2023 y mencionan la participación del CEO Strauss Zelnick en un evento clave, aunque las noticias también divagan sobre competidores como Roblox y comparaciones con Tesla que no explican directamente este movimiento bursátil.",
+   "pl_pct": -1.24,
+   "resumen": "Tu posición registra una rentabilidad levemente negativa del -1.24%. Entre los titulares del día destacan las buenas perspectivas para GTA 6, posicionado como un gran lanzamiento físico en EE.UU. y apuntando a que la compañía podría cotizar con prima, aunque las noticias también mencionan menciones generales a Roblox y declaraciones de Elon Musk que no explican de forma directa este pequeño movimiento reciente.",
    "noticias": [
+    {
+     "titulo": "Take Two Interactive Software (TTWO) Stock Could Trade At A Premium Following GTA 6 Spending News",
+     "fuente": "Yahoo Finanzas",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-software-ttwo-stock-080956288.html?.tsrc=rss",
+     "fecha": "2026-12-03T08:09:56+00:00"
+    },
     {
      "titulo": "GTA 6 Marks Biggest US Physical Game Launch Since 2023 In Unit Sales And Revenue, Says Veteran Gaming Industry Analyst Mat Piscatella",
      "fuente": "Yahoo Finanzas",
@@ -74,12 +80,6 @@
      "fuente": "Yahoo Finanzas",
      "url": "https://www.tikr.com/blog/musk-says-teslas-fsd-is-gta-irl-take-two-just-shipped-the-real-thing?ref=yahoofinance&tlnk=yf-261201-qjhg5834&.tsrc=rss",
      "fecha": "2026-12-01T21:10:39+00:00"
-    },
-    {
-     "titulo": "These Are The Top 5 S&P 500 Stocks From An Erratic November",
-     "fuente": "Yahoo Finanzas",
-     "url": "https://finance.yahoo.com/m/229df7d3-a9c3-351a-9bad-44d516374fce/these-are-the-top-5-s%26p-500.html?.tsrc=rss",
-     "fecha": "2026-12-01T17:18:10+00:00"
     }
    ]
   }
