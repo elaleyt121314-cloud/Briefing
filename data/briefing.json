@@ -1,50 +1,57 @@
 {
- "actualizado": "2026-12-04T06:11:19+00:00",
+ "actualizado": "2026-12-05T14:35:55+00:00",
  "generado_con_ia": true,
  "contenido": {
-  "titular": "Fuerte corrección en criptomonedas y descensos en materias primas en una jornada de tensiones sectoriales",
-  "resumen": "Los mercados de criptomonedas han sufrido caídas severas, lideradas por Bitcoin con un desplome superior al 12% en un contexto de temores sobre encriptación y ciberseguridad. En paralelo, se registraron descensos destacados en materias primas como el oro y el petróleo Brent, mientras que los índices bursátiles principales mantuvieron un comportamiento mixto con leves variaciones.",
+  "titular": "Jornada de corrección generalizada en los mercados con fuertes caídas en tecnología y criptomonedas",
+  "resumen": "Los principales índices bursátiles registran descensos significativos, liderados por el Nasdaq 100 (-2.59%) y el Nikkei 225 (-2.7%), en un contexto de repunte de la volatilidad medida por el VIX, que sube un 17.39%. El sector tecnológico y los criptoactivos sufren los retrocesos más acusados de la sesión, destacando las caídas en NVIDIA y Ethereum.",
   "dia_tranquilo": false,
   "claves": [
    {
-    "titulo": "Desplome generalizado en el mercado de criptomonedas",
-    "texto": "Bitcoin ha registrado una caída del 12,29% arrastrado por noticias y advertencias sobre riesgos de seguridad y encriptación de la NSA, situándose en los 51.630 dólares. El índice de miedo y codicila cripto se desploma hasta el nivel de 6, reflejando un estado de 'Extreme Fear'. Esta caída también ha afectado notablemente a Ethereum (-5,73%) y Solana (-4,99%), reduciendo la capitalización global del sector un 8,46%.",
+    "titulo": "Fuerte corrección en el sector tecnológico y grandes valores",
+    "texto": "Los datos muestran descensos notables en valores tecnológicos clave como NVIDIA, que cede un 7.81%, y Microsoft, que cae un 3.66%. Esto arrastra al Nasdaq 100 a una bajada del 2.59% y al S&P 500 a un -1.47%. Estos movimientos reflejan una presión vendedora concentrada en los activos que mejor rendimiento acumulaban previamente.",
     "importancia": 5
    },
    {
-    "titulo": "Caídas en materias primas: Oro y Petróleo Brent",
-    "texto": "El oro ha retrocedido un 2,74% hasta los 3.667,70 dólares, mientras que el petróleo Brent ha bajado un 3,56% situándose en 89,63 dólares por barril. Estos movimientos representan variaciones diarias superiores al 2% en activos clave de refugio y energía. Afectan directamente a la valoración de los inversores en materias primas y reflejan un ajuste en la asignación de carteras ante el contexto macroeconómico.",
-    "importancia": 4
+    "titulo": "Desplome generalizado en el mercado cripto",
+    "texto": "El mercado de criptomonedas registra caídas intensas con Bitcoin cediendo un 4.52% hasta los 43,309 dólares y Ethereum perdiendo un 5.83%. El indicador de miedo y avaricia (Fear and Greed) se sitúa en un nivel de 9 ('Extreme Fear'), acompañado de una variación negativa en la capitalización total del mercado del 15.35% en 24 horas.",
+    "importancia": 5
    },
    {
-    "titulo": "Tensiones en el sector tecnológico y caídas en acciones concretas",
-    "texto": "El sector tecnológico ha experimentado descensos notables en títulos específicos como Meta (-2,91%) y Microsoft (-1,98%). Además, el consejero delegado de Nvidia, Jensen Huang, ha protagonizado una comparecencia tensa en el Senado y el mercado monitoriza la alta exposición del S&P 500 al desarrollo de la inteligencia artificial. Estos movimientos impactan de manera directa en la volatilidad de los índices orientados al crecimiento.",
+    "titulo": "Repunte destacado de la volatilidad global",
+    "texto": "El índice de volatilidad VIX experimenta un incremento del 17.39%, situándose en 21.67 puntos. Este aumento en el indicador de riesgo coincide con las caídas generalizadas en los mercados de renta variable de EE. UU., Europa y Asia, como el Nikkei 225 (-2.7%).",
     "importancia": 4
-   },
-   {
-    "titulo": "Política monetaria internacional y tipos de interés",
-    "texto": "El banco central de India ha incrementado sus tipos de interés en 50 puntos básicos, superando las expectativas debido a una inflación minorista del 6,09% en octubre. Por otro lado, en Estados Unidos la curva de tipos de los bonos se sitúa con el título a 10 años en el 5,08% y el de 2 años en el 4,86%, mientras los mercados anticipan los próximos movimientos de la Reserva Federal.",
-    "importancia": 3
    }
   ],
   "vigilar": [
-   "Evolución del precio de Bitcoin y el índice de miedo en criptomonedas tras las alertas de seguridad",
-   "Comportamiento de la volatilidad (VIX) y los rendimientos de los bonos estadounidenses a 10 años",
-   "Cotización del petróleo Brent y el oro ante la persistencia de los descensos recientes"
+   "Evolución del índice de volatilidad VIX tras el repunte del 17.39%",
+   "Comportamiento de los soportes clave en el S&P 500 y el Nasdaq 100",
+   "Estabilización del mercado de criptomonedas ante el índice de miedo extremo en 9"
   ],
   "proximos": [
-   "Próxima reunión de la Reserva Federal (Fed) de EE. UU. para la decisión sobre tipos de interés",
-   "Evolución de la inflación en India y su mantenimiento proyectado hasta 2027"
+   "Plazo límite de inscripción de planes privados de Medicare en EE. UU. (lunes)",
+   "Próximas publicaciones macroeconómicas y evolución de los tipos de los bonos del Tesoro"
   ],
-  "nota_riesgo": "Los datos muestran un nivel de riesgo elevado y focalizado en los activos digitales y materias primas, donde el pánico criptográfico contrasta con una renta variable internacional que se mantiene relativamente estable pero atenta a los riesgos regulatorios y tecnológicos."
+  "nota_riesgo": "El nivel de riesgo general se eleva debido al repunte del VIX por encima de 21 puntos y a las correcciones superiores al 2% en índices tecnológicos y criptoactivos. Los datos reflejan un claro episodio de aversión al riesgo a corto plazo."
  },
  "posiciones": [
   {
    "symbol": "TKE.F",
    "nombre": "Take-Two Interactive",
-   "pl_pct": -1.24,
-   "resumen": "Tu posición registra una rentabilidad levemente negativa del -1.24%. Entre los titulares del día destacan las buenas perspectivas para GTA 6, posicionado como un gran lanzamiento físico en EE.UU. y apuntando a que la compañía podría cotizar con prima, aunque las noticias también mencionan menciones generales a Roblox y declaraciones de Elon Musk que no explican de forma directa este pequeño movimiento reciente.",
+   "pl_pct": -5.88,
+   "resumen": "Tu posición registra una rentabilidad del -5,88%. Los titulares señalan que las acciones podrían recuperar sus máximos anteriores o cotizar con prima gracias al gasto y al lanzamiento de GTA 6, el cual ha marcado el mayor estreno físico en EE. UU. desde 2023, aunque estas noticias sobre el éxito del juego y las valoraciones no explican por sí solas tu variación negativa actual.",
    "noticias": [
+    {
+     "titulo": "Opinion: Take-Two Stock Can Retake Its $258 High at 24x Earnings. Its 5-Year Average Is 40x",
+     "fuente": "Yahoo Finanzas",
+     "url": "https://www.tikr.com/blog/opinion-take-two-stock-can-retake-its-258-high-at-24x-earnings-its-5-year-average-is-40x?ref=yahoofinance&tlnk=yf-261204-f5hr9jhr&.tsrc=rss",
+     "fecha": "2026-12-04T17:47:04+00:00"
+    },
+    {
+     "titulo": "Take-Two Turned $1,000 Into $4,829 Over a Decade With No New Grand Theft Auto. Now GTA VI Is Out",
+     "fuente": "Yahoo Finanzas",
+     "url": "https://www.tikr.com/blog/take-two-turned-1000-into-4829-over-a-decade-with-no-new-grand-theft-auto-now-gta-vi-is-out?ref=yahoofinance&tlnk=yf-261204-h39qff5w&.tsrc=rss",
+     "fecha": "2026-12-04T17:35:09+00:00"
+    },
     {
      "titulo": "Take Two Interactive Software (TTWO) Stock Could Trade At A Premium Following GTA 6 Spending News",
      "fuente": "Yahoo Finanzas",
@@ -68,18 +75,6 @@
      "fuente": "Yahoo Finanzas",
      "url": "https://finance.yahoo.com/technology/articles/c-space-keynote-feature-strauss-140500055.html?.tsrc=rss",
      "fecha": "2026-12-02T14:05:00+00:00"
-    },
-    {
-     "titulo": "Roblox Is Up 43% in 3 Months and Now Trades Above Wall Street’s $51 Average Target. Time to Take Profits?",
-     "fuente": "Yahoo Finanzas",
-     "url": "https://www.tikr.com/blog/roblox-is-up-43-in-3-months-and-now-trades-above-wall-streets-51-average-target-time-to-take-profits?ref=yahoofinance&tlnk=yf-261202-9g5cfh8m&.tsrc=rss",
-     "fecha": "2026-12-02T11:36:21+00:00"
-    },
-    {
-     "titulo": "Musk Says Tesla’s FSD Is “GTA IRL.” Take-Two Sells the Real Thing",
-     "fuente": "Yahoo Finanzas",
-     "url": "https://www.tikr.com/blog/musk-says-teslas-fsd-is-gta-irl-take-two-just-shipped-the-real-thing?ref=yahoofinance&tlnk=yf-261201-qjhg5834&.tsrc=rss",
-     "fecha": "2026-12-01T21:10:39+00:00"
     }
    ]
   }
