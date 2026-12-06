@@ -1,44 +1,50 @@
 {
- "actualizado": "2026-12-05T14:35:55+00:00",
+ "actualizado": "2026-12-06T14:35:29+00:00",
  "generado_con_ia": true,
  "contenido": {
-  "titular": "Jornada de corrección generalizada en los mercados con fuertes caídas en tecnología y criptomonedas",
-  "resumen": "Los principales índices bursátiles registran descensos significativos, liderados por el Nasdaq 100 (-2.59%) y el Nikkei 225 (-2.7%), en un contexto de repunte de la volatilidad medida por el VIX, que sube un 17.39%. El sector tecnológico y los criptoactivos sufren los retrocesos más acusados de la sesión, destacando las caídas en NVIDIA y Ethereum.",
+  "titular": "Sesión de caídas en renta variable y fuerte repunte de la volatilidad, con rebote simultáneo en criptomonedas",
+  "resumen": "Los mercados de renta variable globales han registrado descensos generalizados, liderados por tecnológicas y semiconductores en medio de dudas sobre la inteligencia artificial y las decisiones de tipos de la Fed. El índice de volatilidad VIX se ha disparado con fuerza, mientras que los activos digitales han experimentado rebotes notables a pesar del sentimiento de miedo extremo en el sector.",
   "dia_tranquilo": false,
   "claves": [
    {
-    "titulo": "Fuerte corrección en el sector tecnológico y grandes valores",
-    "texto": "Los datos muestran descensos notables en valores tecnológicos clave como NVIDIA, que cede un 7.81%, y Microsoft, que cae un 3.66%. Esto arrastra al Nasdaq 100 a una bajada del 2.59% y al S&P 500 a un -1.47%. Estos movimientos reflejan una presión vendedora concentrada en los activos que mejor rendimiento acumulaban previamente.",
-    "importancia": 5
-   },
-   {
-    "titulo": "Desplome generalizado en el mercado cripto",
-    "texto": "El mercado de criptomonedas registra caídas intensas con Bitcoin cediendo un 4.52% hasta los 43,309 dólares y Ethereum perdiendo un 5.83%. El indicador de miedo y avaricia (Fear and Greed) se sitúa en un nivel de 9 ('Extreme Fear'), acompañado de una variación negativa en la capitalización total del mercado del 15.35% en 24 horas.",
-    "importancia": 5
-   },
-   {
-    "titulo": "Repunte destacado de la volatilidad global",
-    "texto": "El índice de volatilidad VIX experimenta un incremento del 17.39%, situándose en 21.67 puntos. Este aumento en el indicador de riesgo coincide con las caídas generalizadas en los mercados de renta variable de EE. UU., Europa y Asia, como el Nikkei 225 (-2.7%).",
+    "titulo": "Corrección bursátil y caídas en tecnológicas",
+    "texto": "Los datos muestran descensos destacados en los principales índices, con el Nasdaq 100 cayendo un 2.59% y el S&P 500 un 1.47%. Entre las acciones individuales, grandes nombres como Microsoft (-3.66%), Tesla (-3.32%) y especialmente NVIDIA (-7.81%) han sufrido recortes significativos. Esto podría indicar un periodo de recogida de beneficios o un aumento de la cautela inversora ante las dudas sobre el sector tecnológico y la inteligencia artificial.",
     "importancia": 4
+   },
+   {
+    "titulo": "Disparo de la volatilidad (VIX)",
+    "texto": "El índice de volatilidad VIX ha experimentado un repunte diario muy marcado del 17.39%, situándose en los 21.67 puntos. Los datos reflejan un incremento repentino de la tensión en los mercados globales. Esto sugiere que los inversores están elevando la protección de sus carteras frente a posibles movimientos bruscos adicionales a corto plazo.",
+    "importancia": 4
+   },
+   {
+    "titulo": "Fuerte rebote en criptomonedas pese al miedo extremo",
+    "texto": "A contracorriente de la renta variable, los principales activos digitales han registrado subidas importantes en el día, destacando Bitcoin (+7.88%), Ethereum (+8.24%) y Solana (+8.27%). Sin embargo, los datos del indicador de sentimiento muestran un valor de 8, clasificado como 'Extreme Fear'. Esto podría indicar un comportamiento de rebote técnico o compras de oportunidad tras fuertes caídas previas semanales y mensuales.",
+    "importancia": 3
+   },
+   {
+    "titulo": "Presión en renta fija y contexto macroeconómico",
+    "texto": "El rendimiento del bono estadounidense a 10 años se sitúa en el 5.022% tras una ligera caída diaria, manteniendo niveles elevados que siguen de cerca los inversores. Las noticias recientes señalan que el mercado vigila de cerca los próximos movimientos de la Reserva Federal y los informes clave de inflación. Esto afecta directamente a la valoración de los activos de riesgo y al coste de financiación global.",
+    "importancia": 3
    }
   ],
   "vigilar": [
-   "Evolución del índice de volatilidad VIX tras el repunte del 17.39%",
-   "Comportamiento de los soportes clave en el S&P 500 y el Nasdaq 100",
-   "Estabilización del mercado de criptomonedas ante el índice de miedo extremo en 9"
+   "Evolución del índice VIX para comprobar si la volatilidad se mantiene o remite",
+   "Comportamiento de las acciones del sector tecnológico y de semiconductores tras las recientes caídas",
+   "Niveles de cotización de Bitcoin y criptomonedas principales ante el indicador de miedo extremo"
   ],
   "proximos": [
-   "Plazo límite de inscripción de planes privados de Medicare en EE. UU. (lunes)",
-   "Próximas publicaciones macroeconómicas y evolución de los tipos de los bonos del Tesoro"
+   "Próxima decisión de tipos de interés de la Reserva Federal",
+   "Publicación de resultados empresariales de Adobe y Broadcom esta semana",
+   "Próximas subastas de deuda del Tesoro Público español esta semana"
   ],
-  "nota_riesgo": "El nivel de riesgo general se eleva debido al repunte del VIX por encima de 21 puntos y a las correcciones superiores al 2% en índices tecnológicos y criptoactivos. Los datos reflejan un claro episodio de aversión al riesgo a corto plazo."
+  "nota_riesgo": "El nivel de riesgo general se eleva de forma moderada-alta debido al fuerte repunte de la volatilidad (VIX sobre los 21 puntos) y las correcciones en la renta variable. No obstante, los datos muestran comportamientos divergentes, como el rebote en criptomonedas, lo que aconseja mantener la calma y una gestión prudente del riesgo sin caer en reacciones precipitadas."
  },
  "posiciones": [
   {
    "symbol": "TKE.F",
    "nombre": "Take-Two Interactive",
    "pl_pct": -5.88,
-   "resumen": "Tu posición registra una rentabilidad del -5,88%. Los titulares señalan que las acciones podrían recuperar sus máximos anteriores o cotizar con prima gracias al gasto y al lanzamiento de GTA 6, el cual ha marcado el mayor estreno físico en EE. UU. desde 2023, aunque estas noticias sobre el éxito del juego y las valoraciones no explican por sí solas tu variación negativa actual.",
+   "resumen": "Tu posición registra una rentabilidad del -5,88%. Los titulares recientes destacan el reciente lanzamiento de GTA VI con buenos datos de ventas y análisis sobre el potencial de cotización de la acción y su valoración histórica, aunque las noticias no explican de forma directa el motivo exacto de la caída actual.",
    "noticias": [
     {
      "titulo": "Opinion: Take-Two Stock Can Retake Its $258 High at 24x Earnings. Its 5-Year Average Is 40x",
