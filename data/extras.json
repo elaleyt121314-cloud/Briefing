@@ -1,28 +1,28 @@
 {
- "actualizado": "2026-12-07T17:22:53+00:00",
+ "actualizado": "2026-12-08T16:58:56+00:00",
  "cripto_global": {
-  "dominancia_btc": 54.3,
-  "cap_total_usd": 1751187754985,
-  "variacion_cap_24h": -0.75
+  "dominancia_btc": 54.0,
+  "cap_total_usd": 1721124517173,
+  "variacion_cap_24h": -5.13
  },
  "fear_and_greed": {
-  "valor": 6,
+  "valor": 7,
   "texto": "Extreme Fear"
  },
  "macro": [
   {
    "serie": "US2Y",
    "nombre": "Bono USA 2 años",
-   "valor": 4.86,
-   "fecha": "2026-12-03",
+   "valor": 4.79,
+   "fecha": "2026-12-07",
    "unidad": "%",
    "fuente": "Tesoro EE. UU."
   },
   {
    "serie": "US10Y",
    "nombre": "Bono USA 10 años",
-   "valor": 5.08,
-   "fecha": "2026-12-03",
+   "valor": 5.01,
+   "fecha": "2026-12-07",
    "unidad": "%",
    "fuente": "Tesoro EE. UU."
   },
@@ -30,7 +30,7 @@
    "serie": "US10Y2Y",
    "nombre": "Curva de tipos USA (10a - 2a)",
    "valor": 0.22,
-   "fecha": "2026-12-03",
+   "fecha": "2026-12-07",
    "unidad": " pp",
    "fuente": "Tesoro EE. UU."
   }
