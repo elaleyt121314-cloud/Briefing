@@ -1,50 +1,56 @@
 {
- "actualizado": "2026-12-11T22:12:59+00:00",
+ "actualizado": "2026-12-12T20:56:00+00:00",
  "generado_con_ia": true,
  "contenido": {
-  "titular": "Fuerte caída del petróleo y volatilidad a la baja en una sesión mixta para los índices",
-  "resumen": "Los precios del petróleo registraron descensos muy acusados superiores al 6%, mientras que el índice de volatilidad VIX retrocedió de forma notable. En los mercados de renta variable se observó un comportamiento dispar, destacando las ganancias en tecnológicas como Meta y descensos pronunciados en el Nikkei 225. Por su parte, el sentimiento en el mercado criptográfico permanece en zona de miedo extremo.",
+  "titular": "Fuerte caída del petróleo y desplome de la volatilidad en una jornada de descensos bursátiles globales",
+  "resumen": "Los mercados internacionales han cerrado con tono negativo, destacando el desplome superior al 7% en el petróleo Brent y caídas notables en índices como el Nikkei 225. Por otro lado, la volatilidad (VIX) se ha reducido drásticamente en más de un 11%, mientras las criptomonedas muestran un sentimiento de miedo extremo según el índice Fear and Greed.",
   "dia_tranquilo": false,
   "claves": [
    {
-    "titulo": "Plácido descenso del crudo",
-    "texto": "El petróleo Brent sufrió una caída del 8,25% y el WTI retrocedió un 6,06% durante la jornada. Los datos reflejan este fuerte movimiento bajista, aunque las cifras proporcionadas no detallan causas concretas detrás de esta contracción. Este comportamiento afecta directamente a los activos del sector energético y materias primas.",
+    "titulo": "Desplome acusado en los precios del petróleo",
+    "texto": "El petróleo Brent ha registrado una fuerte caída del 7,92%, situándose en los 83,04 dólares, mientras que el WTI ha retrocedido un 5,75% hasta los 77,20 dólares. Este movimiento bajista impacta de manera directa en el sector energético y contrasta con la presión inflacionaria previa derivada del conflicto con Irán señalada en las noticias recientes. Los datos objetivos muestran un abaratamiento notable de la materia prima en una sola sesión.",
     "importancia": 5
    },
    {
-    "titulo": "Disminución notable de la volatilidad",
-    "texto": "El índice de volatilidad VIX experimentó un descenso del 11,36%, situándose en 23,25 puntos. Este movimiento muestra una reducción temporal en la tensión percibida por el mercado tras semanas de presión, aunque en el balance mensual el indicador sigue registrando subidas acumuladas.",
+    "titulo": "Retroceso generalizado en índices bursátiles internacionales",
+    "texto": "Los principales selectivos han cerrado en rojo, encabezados por el Nikkei 225 japonés con un descenso del 3,76%. En Europa, el DAX alemán ha bajado un 1,13% y el IBEX 35 un 1,04%, reflejando una tendencia bajista semanal más amplia que también afecta a los índices norteamericanos a mes vista, donde el S&P 500 acumula un retroceso mensual del 7,26%.",
     "importancia": 4
    },
    {
-    "titulo": "Comportamiento dispar en renta variable y avance de Meta",
-    "texto": "Los principales índices bursátiles mostraron diferencias significativas: el Nikkei 225 cayó un 3,02%, mientras que el Nasdaq 100 subió un 1,28% y el S&P 500 avanzó un 0.28%. Dentro del sector de acciones, destacó el fuerte rendimiento positivo de Meta con una subida del 5,85% en el día.",
-    "importancia": 4
+    "titulo": "Fuerte caída de la volatilidad (VIX)",
+    "texto": "El índice de volatilidad VIX ha experimentado un descenso diario del 11,36% para situarse en 23,25 puntos. Aunque los datos mensuales reflejan un incremento general de la volatilidad en el periodo, la sesión de hoy muestra un alivio puntual en la tensión percibida en los mercados de opciones estadounidenses.",
+    "importancia": 3
    },
    {
-    "titulo": "Persistencia de miedo extremo en criptomonedas",
-    "texto": "El indicador Fear and Greed de criptomonedas se mantiene en un valor de 5, reflejando una situación de 'Extreme Fear'. La capitalización total del mercado criptográfico muestra una variación negativa del 3,99% en 24 horas, afectando a activos como Bitcoin, Ethereum y Solana.",
+    "titulo": "Comportamiento dispar en el sector tecnológico y grandes valores",
+    "texto": "Mientras el Nasdaq 100 ha subido un 1,28% impulsado por avances concretos como Meta (que ha repuntado un 5,85%), otras grandes tecnológicas como Apple y Alphabet han registrado caídas del 1,40% y 1,15% respectivamente. Nvidia, por su parte, ha ganado un 1,56% en el día a pesar de arrastrar una pérdida superior al 8% en la última semana.",
     "importancia": 3
    }
   ],
   "vigilar": [
-   "Evolución de los precios del petróleo Brent y WTI",
-   "Niveles del índice VIX y la estabilidad en renta variable",
-   "Indicadores de sentimiento en el mercado de criptomonedas"
+   "Evolución de los precios del petróleo Brent y WTI tras la fuerte caída diaria",
+   "Comportamiento de la volatilidad (VIX) y su estabilidad tras el descenso de hoy",
+   "Niveles de los índices globales como el S&P 500 y el Nikkei 225 frente a sus soportes semanales"
   ],
   "proximos": [
-   "Audiencia o investigaciones en torno a la gobernadora de la Fed Lisa Cook",
-   "Debates y votaciones en el Congreso de EE. UU. sobre el presupuesto para evitar el cierre de gobierno"
+   "Posibles decisiones o discursos de la Reserva Federal relacionados con los tipos de interés y la inflación",
+   "Evolución y consecuencias económicas del conflicto con Irán y su impacto en las cadenas de suministro energético"
   ],
-  "nota_riesgo": "Los indicadores muestran señales mixtas con alta presión bajista en materias primas como el petróleo y un sentimiento de miedo extremo en criptomonedas, contrarrestado puntualmente por una relajación en el índice de volatilidad VIX. Conviene mantener la prudencia ante movimientos sectoriales tan acusados."
+  "nota_riesgo": "El nivel de riesgo se mantiene elevado, condicionado por caídas mensuales acumuladas en la renta variable, tensiones geopolíticas vinculadas al sector energético y un sentimiento de miedo extremo en el mercado criptográfico (valor 7 en Fear and Greed)."
  },
  "posiciones": [
   {
    "symbol": "TKE.F",
    "nombre": "Take-Two Interactive",
    "pl_pct": -3.03,
-   "resumen": "Tu posición registra una rentabilidad del -3.03%. Los titulares señalan que las acciones se han visto presionadas por el nerviosismo del mercado ante el lanzamiento de GTA VI y el aumento de precios en consolas debido a la IA, mientras los analistas debaten si el gran éxito esperado ya está completamente descontado en su precio.",
+   "resumen": "Tu posición registra una rentabilidad del -3,03%. Los titulares señalan que, a pesar del revuelo en torno a GTA VI, el valor se ha visto presionado por la cautela en el mercado ante dicho lanzamiento y por el impacto generalizado de los precios altos en consolas para los compradores navideños.",
    "noticias": [
+    {
+     "titulo": "HIMS Stock Drops 13% This Week On Price Target Cuts: JPMorgan Says It Favors Internet Companies With ‘Strong Fundamental Execution’",
+     "fuente": "Yahoo Finanzas",
+     "url": "https://stocktwits.com/news-articles/markets/equity/hims-stock-drops-13-this-week-on-price-target-cuts-jp-morgan-says-it-favors-internet-companies-with-strong-fundamental-execution/cN5883gR9zb?.tsrc=rss",
+     "fecha": "2026-12-11T22:11:05+00:00"
+    },
     {
      "titulo": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
      "fuente": "Yahoo Finanzas",
@@ -74,12 +80,6 @@
      "fuente": "Yahoo Finanzas",
      "url": "https://www.trefis.com/stock/ttwo/articles/634268/what-explains-the-move-in-take-two-stock/2026-12-11?.tsrc=rss",
      "fecha": "2026-12-11T13:49:33+00:00"
-    },
-    {
-     "titulo": "Take-Two Interactive near-term technical setup",
-     "fuente": "Yahoo Finanzas",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-near-term-technical-132156794.html?.tsrc=rss",
-     "fecha": "2026-12-11T13:21:56+00:00"
     }
    ]
   }
