@@ -1,50 +1,56 @@
 {
- "actualizado": "2026-12-12T20:56:00+00:00",
+ "actualizado": "2026-12-13T20:09:44+00:00",
  "generado_con_ia": true,
  "contenido": {
-  "titular": "Fuerte caída del petróleo y desplome de la volatilidad en una jornada de descensos bursátiles globales",
-  "resumen": "Los mercados internacionales han cerrado con tono negativo, destacando el desplome superior al 7% en el petróleo Brent y caídas notables en índices como el Nikkei 225. Por otro lado, la volatilidad (VIX) se ha reducido drásticamente en más de un 11%, mientras las criptomonedas muestran un sentimiento de miedo extremo según el índice Fear and Greed.",
+  "titular": "Fuerte caída del petróleo y desplome de la volatilidad en una sesión de marcados contrastes",
+  "resumen": "Los datos muestran un fuerte abaratamiento del petróleo Brent y WTI, acompañado de una notable reducción de la volatilidad medida por el VIX. Mientras los índices bursátiles globales muestran caídas generalizadas lideradas por el Nikkei y bolsas europeas, activos como Meta y SpaceX registran ganancias destacadas. Los datos no explican las causas concretas de estos movimientos, pero reflejan una sesión de alta dispersión en los mercados.",
   "dia_tranquilo": false,
   "claves": [
    {
-    "titulo": "Desplome acusado en los precios del petróleo",
-    "texto": "El petróleo Brent ha registrado una fuerte caída del 7,92%, situándose en los 83,04 dólares, mientras que el WTI ha retrocedido un 5,75% hasta los 77,20 dólares. Este movimiento bajista impacta de manera directa en el sector energético y contrasta con la presión inflacionaria previa derivada del conflicto con Irán señalada en las noticias recientes. Los datos objetivos muestran un abaratamiento notable de la materia prima en una sola sesión.",
-    "importancia": 5
-   },
-   {
-    "titulo": "Retroceso generalizado en índices bursátiles internacionales",
-    "texto": "Los principales selectivos han cerrado en rojo, encabezados por el Nikkei 225 japonés con un descenso del 3,76%. En Europa, el DAX alemán ha bajado un 1,13% y el IBEX 35 un 1,04%, reflejando una tendencia bajista semanal más amplia que también afecta a los índices norteamericanos a mes vista, donde el S&P 500 acumula un retroceso mensual del 7,26%.",
+    "titulo": "Fuerte descenso en los precios del petróleo",
+    "texto": "Los datos de la sesión reflejan una caída muy acusada del Petróleo Brent (-7.92%) y del Petróleo WTI (-5.75%). Esta bajada sitúa al Brent en 83.04 dólares y al WTI en 77.20 dólares. Los datos disponibles no aportan información sobre las causas de este movimiento, que afecta directamente al sector energético y materias primas.",
     "importancia": 4
    },
    {
-    "titulo": "Fuerte caída de la volatilidad (VIX)",
-    "texto": "El índice de volatilidad VIX ha experimentado un descenso diario del 11,36% para situarse en 23,25 puntos. Aunque los datos mensuales reflejan un incremento general de la volatilidad en el periodo, la sesión de hoy muestra un alivio puntual en la tensión percibida en los mercados de opciones estadounidenses.",
+    "titulo": "Desplome de la volatilidad y comportamiento mixto en renta variable",
+    "texto": "El índice de volatilidad VIX ha registrado un descenso del 11.36% hasta los 23.25 puntos. En los mercados de renta variable, el Nikkei 225 cayó un 3.76% y los índices europeos como el DAX e IBEX sufrieron pérdidas superiores al 1%. Por el contrario, el Nasdaq 100 avanzó un 1.28% y el S&P 500 subió un 0.28%, reflejando comportamientos divergentes entre regiones y activos.",
+    "importancia": 4
+   },
+   {
+    "titulo": "Ganancias notables en valores tecnológicos concretos",
+    "texto": "Dentro del sector de acciones, destacan las subidas de Meta (5.85%) y SpaceX (3.98%). Estos movimientos contrastan con el tono general bajista de otras grandes tecnológicas o índices europeos. Los datos objetivos muestran estas variaciones porcentuales diarias, sin especificar factores corporativos adicionales.",
     "importancia": 3
    },
    {
-    "titulo": "Comportamiento dispar en el sector tecnológico y grandes valores",
-    "texto": "Mientras el Nasdaq 100 ha subido un 1,28% impulsado por avances concretos como Meta (que ha repuntado un 5,85%), otras grandes tecnológicas como Apple y Alphabet han registrado caídas del 1,40% y 1,15% respectivamente. Nvidia, por su parte, ha ganado un 1,56% en el día a pesar de arrastrar una pérdida superior al 8% en la última semana.",
+    "titulo": "Contexto en criptomonedas y temor extremo",
+    "texto": "El mercado de criptomonedas muestra variaciones moderadas en el día, con Bitcoin subiendo un 0.58% (hasta 47,876.83 dólares) y Ethereum un 1.09%. Sin embargo, el indicador 'Fear and Greed' para criptomonedas se sitúa en un valor de 7, categorizado como 'Extreme Fear', lo que refleja un pesimismo persistente en el sector a pesar de los rebotes puntuales.",
     "importancia": 3
    }
   ],
   "vigilar": [
-   "Evolución de los precios del petróleo Brent y WTI tras la fuerte caída diaria",
-   "Comportamiento de la volatilidad (VIX) y su estabilidad tras el descenso de hoy",
-   "Niveles de los índices globales como el S&P 500 y el Nikkei 225 frente a sus soportes semanales"
+   "Evolución de los precios del petróleo Brent y WTI tras la fuerte caída",
+   "Comportamiento del índice de volatilidad VIX",
+   "Indicadores de sentimiento en criptomonedas (Fear and Greed en nivel 7)"
   ],
   "proximos": [
-   "Posibles decisiones o discursos de la Reserva Federal relacionados con los tipos de interés y la inflación",
-   "Evolución y consecuencias económicas del conflicto con Irán y su impacto en las cadenas de suministro energético"
+   "Resultados trimestrales de Micron previstos para el jueves",
+   "Publicaciones y declaraciones relacionadas con la política de tipos de la Reserva Federal"
   ],
-  "nota_riesgo": "El nivel de riesgo se mantiene elevado, condicionado por caídas mensuales acumuladas en la renta variable, tensiones geopolíticas vinculadas al sector energético y un sentimiento de miedo extremo en el mercado criptográfico (valor 7 en Fear and Greed)."
+  "nota_riesgo": "Los indicadores muestran señales de tensión económica y volatilidad elevada en los mercados (con un VIX en 23.25 y un temor extremo en criptomonedas), combinados con caídas drásticas en materias primas energéticas. Esto podría indicar un entorno de cautela para los inversores, donde conviene mantener la disciplina y el horizonte temporal a largo plazo."
  },
  "posiciones": [
   {
    "symbol": "TKE.F",
    "nombre": "Take-Two Interactive",
    "pl_pct": -3.03,
-   "resumen": "Tu posición registra una rentabilidad del -3,03%. Los titulares señalan que, a pesar del revuelo en torno a GTA VI, el valor se ha visto presionado por la cautela en el mercado ante dicho lanzamiento y por el impacto generalizado de los precios altos en consolas para los compradores navideños.",
+   "resumen": "Tu posición registra una rentabilidad del -3.03%. Los titulares señalan que el entusiasmo por el inminente lanzamiento de GTA VI genera expectativas y debate sobre si ya está fully priced, mientras que simultáneamente aparecen tensiones en el mercado por la presión de este gran estreno y el impacto de los precios elevados en consolas para los compradores.",
    "noticias": [
+    {
+     "titulo": "Reed Hastings: Netflix Loses to Fortnite “More Than HBO.” GTA VI Just Raised the Stakes",
+     "fuente": "Yahoo Finanzas",
+     "url": "https://www.tikr.com/blog/reed-hastings-netflix-loses-to-fortnite-more-than-hbo-gta-vi-just-raised-the-stakes?ref=yahoofinance&tlnk=yf-261213-vw64rr8r&.tsrc=rss",
+     "fecha": "2026-12-11T22:20:19+00:00"
+    },
     {
      "titulo": "HIMS Stock Drops 13% This Week On Price Target Cuts: JPMorgan Says It Favors Internet Companies With ‘Strong Fundamental Execution’",
      "fuente": "Yahoo Finanzas",
@@ -74,12 +80,6 @@
      "fuente": "Yahoo Finanzas",
      "url": "https://finance.yahoo.com/markets/stocks/articles/market-jitters-ahead-gta-vi-175331714.html?.tsrc=rss",
      "fecha": "2026-12-11T17:53:31+00:00"
-    },
-    {
-     "titulo": "What Explains The Move In Take-Two Stock?",
-     "fuente": "Yahoo Finanzas",
-     "url": "https://www.trefis.com/stock/ttwo/articles/634268/what-explains-the-move-in-take-two-stock/2026-12-11?.tsrc=rss",
-     "fecha": "2026-12-11T13:49:33+00:00"
     }
    ]
   }
