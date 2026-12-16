@@ -1,50 +1,56 @@
 {
- "actualizado": "2026-12-16T01:25:58+00:00",
+ "actualizado": "2026-12-16T16:11:35+00:00",
  "generado_con_ia": true,
  "contenido": {
-  "titular": "Jornada de caídas generalizadas en las bolsas globales con presión intensa sobre el sector tecnológico",
-  "resumen": "Los principales índices bursátiles mundiales cierran con descensos destacados, liderados por caídas notables en el sector tecnológico y de semiconductores, en un contexto de cautela y de aversión al riesgo donde el VIX sube con fuerza. Por su parte, el BCE se prepara para una próxima subida de tipos de interés y los datos macroeconómicos muestran menor dinamismo en Japón.",
+  "titular": "Corrección generalizada en criptomonedas y materias primas con los mercados atentos a los bancos centrales",
+  "resumen": "Los principales índices y activos sufrieron descensos moderados en una jornada marcada por caídas significativas en criptomonedas y metales preciosos como el oro. Mientras tanto, la atención global se centra en las expectativas de subidas de tipos de interés por parte de varios bancos centrales esta semana y en la evolución macroeconómica de cierre de año.",
   "dia_tranquilo": false,
   "claves": [
    {
-    "titulo": "Fuerte corrección en la tecnología y en NVIDIA",
-    "texto": "Los activos tecnológicos han sufrido descensos acusados, con NVIDIA retrocediendo un 6.52% y acumulando una caída importante en el último mes, mientras Microsoft y Apple también cierran en rojo (-4.01% y -2.75% respectivamente). Esta presión bajista se ve acompañada por caídas generalizadas en los principales índices como el S&P 500 (-1.3%) y el Nasdaq 100 (-0.86%). Estos movimientos reflejan un entorno de menor apetito por el riesgo en la renta variable.",
+    "titulo": "Fuerte presión bajista en el mercado cripto",
+    "texto": "El mercado de criptomonedas registró caídas notables con Bitcoin retrocediendo un 3.35%, Ethereum un 4.74% y Solana un 2.37%. La capitalización total de mercado descendió un 6.44% y el indicador Fear & Greed se situó en un nivel de 6, reflejando una situación de 'Extreme Fear'. Esto afecta directamente a la confianza en los activos digitales y a su volatilidad a corto plazo.",
     "importancia": 5
    },
    {
-    "titulo": "Aumento de la volatilidad y tono cauto en los mercados",
-    "texto": "El índice de volatilidad VIX ha repuntado un 3.21% hasta los 25.4 puntos, acompañando a una sesión donde los grandes índices de referencia y los ETF vinculados al S&P 500 registran bajadas superiores al 2%. La aversión al riesgo también se refleja en el mercado de criptomonedas, donde Bitcoin cede un 2.62% y el indicador de sentimiento Fear & Greed cripto se sitúa en niveles de miedo extremo (6).",
+    "titulo": "Descenso destacado en el oro y divergencia en el petróleo",
+    "texto": "El oro experimentó una corrección del 2.73%, situando su precio en 3636.2 dólares. En contraste, el sector energético mostró ganancias con el petróleo WTI subiendo un 2.35% y el Brent un 0.87%. Estos movimientos en materias primas reflejan ajustes de cartera y dinámicas de oferta y demanda muy diferenciadas entre metales preciosos y energía.",
     "importancia": 4
    },
    {
-    "titulo": "Próxima decisión del Banco Central Europeo",
-    "texto": "Las informaciones apuntan a que el BCE subirá mañana los tipos de interés al 2.75%, situando el precio del dinero en una fase restrictiva con un incremento de 25 puntos básicos. Esta medida busca contener la economía y se produce en un escenario donde los inversores vigilan de cerca los signos de desaceleración global y el comportamiento de la curva de tipos en Estados Unidos.",
+    "titulo": "Expectativa de subidas de tipos globales",
+    "texto": "Los datos y noticias recientes señalan que los bancos centrales mundiales, incluidos el Banco Central Europeo, el Banco de Inglaterra y el Banco de Japón, se preparan para una ola sincronizada de subida de tipos de interés. Esta perspectiva de endurecimiento monetario influye directamente en las rentabilidades de los bonos y en los mercados de renta variable global.",
     "importancia": 4
    },
    {
-    "titulo": "Datos de exportación en Japón e impacto en el Nikkei",
-    "texto": "Las exportaciones de Japón en noviembre crecieron a su ritmo más lento desde febrero (11.5%), situándose por debajo de las estimaciones del mercado. Este dato macroeconómico desfavorable ha coincidido con un descenso del 2.67% en el índice Nikkei 225, mostrando el impacto de la debilidad comercial en la renta variable asiática.",
+    "titulo": "Corrección moderada en renta variable y tecnológicas",
+    "texto": "Los índices bursátiles cerraron mayoritariamente en negativo, destacando las caídas en Europa como el DAX (-1.22%) y el IBEX 35 (-1.30%), así como descensos en acciones tecnológicas específicas como Amazon (-2.05%). Estos movimientos se producen en un contexto donde las encuestas de ejecutivos muestran un ánimo empresarial más cauto de cara al cierre del año 2026.",
     "importancia": 3
    }
   ],
   "vigilar": [
-   "Evolución del índice de volatilidad VIX y su mantenimiento por encima de los 25 puntos",
-   "Comportamiento de las acciones tecnológicas (en especial NVIDIA y Microsoft) tras las recientes caídas",
-   "Decisión sobre tipos de interés del Banco Central Europeo prevista para mañana"
+   "Evolución del índice de volatilidad VIX y su comportamiento tras las últimas variaciones",
+   "Nivel de soporte de Bitcoin y el indicador de miedo extremo en criptomonedas",
+   "Próximos movimientos y anuncios de los bancos centrales sobre tipos de interés"
   ],
   "proximos": [
-   "Decisión de tipos del Banco Central Europeo y su subida prevista al 2.75%",
-   "Posible evolución de las negociaciones y salvaguardas para la inteligencia artificial entre Estados Unidos y China"
+   "Anuncios de política monetaria y posibles subidas de tipos del Banco Central Europeo, Banco de Inglaterra y Banco de Japón",
+   "Comparecencia y testimonios del secretario de Comercio de EE. UU., Howard Lutnick, ante el Comité Bancario del Senado"
   ],
-  "nota_riesgo": "El nivel de riesgo general es elevado, tal como reflejan el repunte del VIX hasta los 25.4 puntos, las ventas generalizadas en la renta variable global y el estado de miedo extremo en los activos digitales. Conviene mantener la prudencia y una perspectiva a largo plazo ante la inminencia de movimientos restrictivos por parte de los bancos centrales."
+  "nota_riesgo": "El nivel de riesgo general se mantiene elevado, impulsado por el miedo extremo en criptomonedas, la corrección en materias primas y la incertidumbre ante la política monetaria global. Conviene mantener la prudencia y una correcta diversificación en las carteras."
  },
  "posiciones": [
   {
    "symbol": "TKE.F",
    "nombre": "Take-Two Interactive",
-   "pl_pct": -11.1,
-   "resumen": "Tu posición acumula una rentabilidad del -11,1% y recientemente ha registrado nuevas caídas, incluyendo un descenso diario del 1,18%. Aunque los titulares discuten la fuerte caída de la acción este año a pesar de un gran lanzamiento, un sólido pipeline de juegos y analizan si es momento de recortar o ampliar posiciones, los textos no aclaran de forma concluyente el motivo exacto de la bajada reciente.",
+   "pl_pct": -16.5,
+   "resumen": "Tu posición acumula una rentabilidad negativa del 16,5% y recientemente ha registrado un descenso del 1,18%, situándose todavía un 19% abajo en 2026 a pesar de su gran lanzamiento. Aunque los titulares destacan un pipeline de juegos fuerte y la sitúan entre las favoritas de los analistas, también reflejan dudas sobre su caja y buscan explicar por qué el valor cayó con fuerza el lunes.",
    "noticias": [
+    {
+     "titulo": "Analysts' Top S&P 500 Stocks to Buy Now",
+     "fuente": "Yahoo Finanzas",
+     "url": "https://www.kiplinger.com/investing/analysts-top-sandp-500-stocks-to-buy-now?.tsrc=rss",
+     "fecha": "2026-12-16T13:31:10+00:00"
+    },
     {
      "titulo": "Take-Two Interactive (TTWO) Stock Moves -1.18%: What You Should Know",
      "fuente": "Yahoo Finanzas",
@@ -74,12 +80,6 @@
      "fuente": "Yahoo Finanzas",
      "url": "https://www.trefis.com/stock/ttwo/articles/635000/why-did-take-two-stock-fall-so-hard-on-monday/2026-12-15?.tsrc=rss",
      "fecha": "2026-12-15T14:07:11+00:00"
-    },
-    {
-     "titulo": "Should You Trim Or Add To Your Take-Two Position?",
-     "fuente": "Yahoo Finanzas",
-     "url": "https://www.trefis.com/stock/ttwo/articles/634898/should-you-trim-or-add-to-your-take-two-position/2026-12-15?.tsrc=rss",
-     "fecha": "2026-12-15T14:03:00+00:00"
     }
    ]
   }
