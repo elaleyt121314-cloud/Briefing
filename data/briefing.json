@@ -1,85 +1,80 @@
 {
- "actualizado": "2026-12-16T16:11:35+00:00",
+ "actualizado": "2026-12-17T11:49:53+00:00",
  "generado_con_ia": true,
  "contenido": {
-  "titular": "Corrección generalizada en criptomonedas y materias primas con los mercados atentos a los bancos centrales",
-  "resumen": "Los principales índices y activos sufrieron descensos moderados en una jornada marcada por caídas significativas en criptomonedas y metales preciosos como el oro. Mientras tanto, la atención global se centra en las expectativas de subidas de tipos de interés por parte de varios bancos centrales esta semana y en la evolución macroeconómica de cierre de año.",
+  "titular": "Rebote generalizado en los mercados internacionales con descensos en la volatilidad",
+  "resumen": "Los principales índices bursátiles, encabezados por el Nasdaq 100 y el Nikkei 225, han registrado avances notables en una jornada con descensos significativos en el indicador de volatilidad VIX. El mercado de criptomonedas también muestra rebotes diarios importantes como en el caso de Ethereum y Bitcoin, a pesar de que este último acumula caídas mensuales pronunciadas. Los datos muestran un comportamiento alcista generalizado en renta variable y materias primas como el oro y el petróleo WTI.",
   "dia_tranquilo": false,
   "claves": [
    {
-    "titulo": "Fuerte presión bajista en el mercado cripto",
-    "texto": "El mercado de criptomonedas registró caídas notables con Bitcoin retrocediendo un 3.35%, Ethereum un 4.74% y Solana un 2.37%. La capitalización total de mercado descendió un 6.44% y el indicador Fear & Greed se situó en un nivel de 6, reflejando una situación de 'Extreme Fear'. Esto afecta directamente a la confianza en los activos digitales y a su volatilidad a corto plazo.",
-    "importancia": 5
-   },
-   {
-    "titulo": "Descenso destacado en el oro y divergencia en el petróleo",
-    "texto": "El oro experimentó una corrección del 2.73%, situando su precio en 3636.2 dólares. En contraste, el sector energético mostró ganancias con el petróleo WTI subiendo un 2.35% y el Brent un 0.87%. Estos movimientos en materias primas reflejan ajustes de cartera y dinámicas de oferta y demanda muy diferenciadas entre metales preciosos y energía.",
+    "titulo": "Recuperación notable en índices tecnológicos y globales",
+    "texto": "Los datos muestran subidas destacadas en los índices bursátiles durante la sesión, con el Nasdaq 100 avanzando un 2.04% y el Nikkei 225 un 2.99%. Este comportamiento se extiende al S&P 500 y a los mercados europeos como el Euro Stoxx 50 y el DAX. Esto podría indicar un alivio temporal tras las caídas semanales y mensuales acumuladas en estos activos.",
     "importancia": 4
    },
    {
-    "titulo": "Expectativa de subidas de tipos globales",
-    "texto": "Los datos y noticias recientes señalan que los bancos centrales mundiales, incluidos el Banco Central Europeo, el Banco de Inglaterra y el Banco de Japón, se preparan para una ola sincronizada de subida de tipos de interés. Esta perspectiva de endurecimiento monetario influye directamente en las rentabilidades de los bonos y en los mercados de renta variable global.",
+    "titulo": "Fuerte descenso de la volatilidad y rebote en criptomonedas",
+    "texto": "El índice de volatilidad VIX ha retrocedido un 6.86% situándose en 22.14 puntos. Paralelamente, activos digitales como Ethereum, Solana y Bitcoin registran repuntes diarios superiores al 3% y al 5%. No obstante, los datos de sentimiento de mercado para criptomonedas siguen reflejando 'Extreme Fear' con un valor de 8.",
     "importancia": 4
    },
    {
-    "titulo": "Corrección moderada en renta variable y tecnológicas",
-    "texto": "Los índices bursátiles cerraron mayoritariamente en negativo, destacando las caídas en Europa como el DAX (-1.22%) y el IBEX 35 (-1.30%), así como descensos en acciones tecnológicas específicas como Amazon (-2.05%). Estos movimientos se producen en un contexto donde las encuestas de ejecutivos muestran un ánimo empresarial más cauto de cara al cierre del año 2026.",
+    "titulo": "Avances en renta variable y materias primas",
+    "texto": "Dentro de las acciones individuales, destacan las subidas de NVIDIA (3.41%) y Meta (3.07%). En el segmento de materias primas, el oro avanza un 1.58% hasta los 3696.30 dólares y el petróleo WTI sube un 2.0%. Los rendimientos de los bonos estadounidenses muestran ligeros ascensos, con el bono a 10 años en el 4.895%.",
     "importancia": 3
    }
   ],
   "vigilar": [
-   "Evolución del índice de volatilidad VIX y su comportamiento tras las últimas variaciones",
-   "Nivel de soporte de Bitcoin y el indicador de miedo extremo en criptomonedas",
-   "Próximos movimientos y anuncios de los bancos centrales sobre tipos de interés"
+   "Evolución del precio de Bitcoin ante la persistencia de caídas mensuales a pesar del rebote diario",
+   "Comportamiento del índice de volatilidad VIX tras la fuerte bajada de hoy",
+   "Rendimiento de los bonos estadounidenses y su diferencial"
   ],
   "proximos": [
-   "Anuncios de política monetaria y posibles subidas de tipos del Banco Central Europeo, Banco de Inglaterra y Banco de Japón",
-   "Comparecencia y testimonios del secretario de Comercio de EE. UU., Howard Lutnick, ante el Comité Bancario del Senado"
+   "Comparecencia del secretario de Comercio Howard Lutnick ante el Senado sobre Nvidia y ventas de tecnología a China",
+   "Votación del Consejo de la Ciudad de Nueva York sobre las entregas de Amazon"
   ],
-  "nota_riesgo": "El nivel de riesgo general se mantiene elevado, impulsado por el miedo extremo en criptomonedas, la corrección en materias primas y la incertidumbre ante la política monetaria global. Conviene mantener la prudencia y una correcta diversificación en las carteras."
+  "nota_rango": "El nivel de riesgo general sigue reflejando cautela: aunque el VIX ha disminuido y los índices rebotan, el indicador de miedo extremo en criptomonedas y las caídas acumuladas en varios plazos sugieren un entorno todavía frágil."
  },
  "posiciones": [
   {
    "symbol": "TKE.F",
    "nombre": "Take-Two Interactive",
-   "pl_pct": -16.5,
-   "resumen": "Tu posición acumula una rentabilidad negativa del 16,5% y recientemente ha registrado un descenso del 1,18%, situándose todavía un 19% abajo en 2026 a pesar de su gran lanzamiento. Aunque los titulares destacan un pipeline de juegos fuerte y la sitúan entre las favoritas de los analistas, también reflejan dudas sobre su caja y buscan explicar por qué el valor cayó con fuerza el lunes.",
+   "pl_pct": -15.96,
+   "resumen": "Tu posición acumula una rentabilidad negativa del 15,96% y recientemente ha registrado descensos mientras el mercado general avanza. Los titulares señalan que la acción podría estar cerca de su valor razonable ante la expansión de BioShock, pero los inversores siguen enfrentando preocupaciones en torno a GTA VI y la atención que captan otras plataformas de entretenimiento.",
    "noticias": [
+    {
+     "titulo": "Take Two Interactive Software (TTWO) Stock May Be Near Fair Value As BioShock Plans Expand",
+     "fuente": "Yahoo Finanzas",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-software-ttwo-stock-090914534.html?.tsrc=rss",
+     "fecha": "2026-12-17T09:09:14+00:00"
+    },
+    {
+     "titulo": "Take-Two Interactive (TTWO) Stock Dips While Market Gains: Key Facts",
+     "fuente": "Yahoo Finanzas",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-ttwo-stock-dips-214506097.html?.tsrc=rss",
+     "fecha": "2026-12-16T21:45:06+00:00"
+    },
+    {
+     "titulo": "BMO’s top 10 internet sector themes to watch in 2027",
+     "fuente": "Yahoo Finanzas",
+     "url": "https://finance.yahoo.com/technology/articles/bmo-top-10-internet-sector-205724339.html?.tsrc=rss",
+     "fecha": "2026-12-16T20:57:24+00:00"
+    },
+    {
+     "titulo": "TTWO Stock Has a GTA VI Problem Investors Can’t Ignore",
+     "fuente": "Yahoo Finanzas",
+     "url": "https://www.barchart.com/story/news/9316578/ttwo-stock-has-a-gta-vi-problem-investors-cant-ignore?.tsrc=rss",
+     "fecha": "2026-12-16T19:47:58+00:00"
+    },
+    {
+     "titulo": "The “Existential” Threat to Netflix and Disney Is Clawing Viewers Back From GTA VI, per Julia Alexander",
+     "fuente": "Yahoo Finanzas",
+     "url": "https://www.tikr.com/blog/the-existential-threat-to-netflix-and-disney-is-clawing-viewers-back-from-gta-vi-per-julia-alexander?ref=yahoofinance&tlnk=yf-261216-rqhvpjr7&.tsrc=rss",
+     "fecha": "2026-12-16T16:32:52+00:00"
+    },
     {
      "titulo": "Analysts' Top S&P 500 Stocks to Buy Now",
      "fuente": "Yahoo Finanzas",
      "url": "https://www.kiplinger.com/investing/analysts-top-sandp-500-stocks-to-buy-now?.tsrc=rss",
      "fecha": "2026-12-16T13:31:10+00:00"
-    },
-    {
-     "titulo": "Take-Two Interactive (TTWO) Stock Moves -1.18%: What You Should Know",
-     "fuente": "Yahoo Finanzas",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-ttwo-stock-moves-215006914.html?.tsrc=rss",
-     "fecha": "2026-12-15T21:50:06+00:00"
-    },
-    {
-     "titulo": "Take-Two Is Still Down 19% in 2026 After the “Biggest Entertainment Launch in History.” Time to Buy?",
-     "fuente": "Yahoo Finanzas",
-     "url": "https://www.tikr.com/blog/take-two-is-still-down-6-in-2026-after-the-biggest-entertainment-launch-in-history-time-to-buy?ref=yahoofinance&tlnk=yf-261215-7456hjf5&.tsrc=rss",
-     "fecha": "2026-12-15T17:37:33+00:00"
-    },
-    {
-     "titulo": "Take-Two's Game Pipeline Looks Strong: Can It Drive Revenue Growth?",
-     "fuente": "Yahoo Finanzas",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/twos-game-pipeline-looks-strong-152900585.html?.tsrc=rss",
-     "fecha": "2026-12-15T15:29:00+00:00"
-    },
-    {
-     "titulo": "Five Years Of Sales Left Take-Two No Cash Over",
-     "fuente": "Yahoo Finanzas",
-     "url": "https://www.trefis.com/stock/ttwo/articles/634921/take-two-s-26-billion-in-sales-left-no-cash-over/2026-12-15?.tsrc=rss",
-     "fecha": "2026-12-15T15:28:30+00:00"
-    },
-    {
-     "titulo": "Why Did Take-Two Stock Fall So Hard On Monday?",
-     "fuente": "Yahoo Finanzas",
-     "url": "https://www.trefis.com/stock/ttwo/articles/635000/why-did-take-two-stock-fall-so-hard-on-monday/2026-12-15?.tsrc=rss",
-     "fecha": "2026-12-15T14:07:11+00:00"
     }
    ]
   }
