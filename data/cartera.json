@@ -4,11 +4,11 @@
  "moneda_base": "EUR",
  "totales": {
   "coste": 41.92,
-  "valor": 35.23,
-  "pl": -6.69,
-  "pl_pct": -15.96,
-  "sp500_valor_equivalente": 46.18,
-  "sp500_pl_pct": 10.16
+  "valor": 35.92,
+  "pl": -6.0,
+  "pl_pct": -14.31,
+  "sp500_valor_equivalente": 47.6,
+  "sp500_pl_pct": 13.55
  },
  "posiciones": [
   {
@@ -19,29 +19,29 @@
    "fecha_compra": "2025-10-28",
    "participaciones": 0.187,
    "moneda": "EUR",
-   "precio_actual": 188.4,
+   "precio_actual": 192.1,
    "coste": 41.92,
-   "valor": 35.23,
-   "pl": -6.69,
-   "pl_pct": -15.96,
-   "sp500_pct_mismo_periodo": 10.17,
+   "valor": 35.92,
+   "pl": -6.0,
+   "pl_pct": -14.31,
+   "sp500_pct_mismo_periodo": 13.55,
    "peso_pct": 100.0
   }
  ],
  "por_sector": [
   {
    "nombre": "Videojuegos",
-   "valor": 35.23,
+   "valor": 35.92,
    "pct": 100.0
   }
  ],
  "por_geografia": [
   {
    "nombre": "EE. UU.",
-   "valor": 35.23,
+   "valor": 35.92,
    "pct": 100.0
   }
  ],
  "omitidas": [],
- "actualizado": "2026-12-17T11:49:53+00:00"
+ "actualizado": "2026-12-18T11:30:13+00:00"
 }
