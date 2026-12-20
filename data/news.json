@@ -1,6 +1,132 @@
 {
- "actualizado": "2026-12-19T10:54:59+00:00",
+ "actualizado": "2026-12-20T10:59:13+00:00",
  "items": [
+  {
+   "titulo": "Do My Colleagues Want to Ruin My Health?",
+   "resumen": "Plus: Surprise days off and a co-worker who throws herself a party.",
+   "fuente": "NYT Negocios",
+   "url": "https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html",
+   "fecha": "2026-12-20T10:01:43+00:00"
+  },
+  {
+   "titulo": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
+   "resumen": "As benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.",
+   "fuente": "NYT Negocios",
+   "url": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
+   "fecha": "2026-12-20T10:01:38+00:00"
+  },
+  {
+   "titulo": "Forced to Take Early Retirement, and Taking a Hit to Their Savings",
+   "resumen": "Some people over 55 who lose their jobs can have difficulty finding a new role, and are sometimes forced to quit working. Their retirement savings can take a big hit.",
+   "fuente": "NYT Negocios",
+   "url": "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
+   "fecha": "2026-12-20T10:00:45+00:00"
+  },
+  {
+   "titulo": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+   "resumen": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
+   "fuente": "NYT Negocios",
+   "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+   "fecha": "2026-12-20T10:00:38+00:00"
+  },
+  {
+   "titulo": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
+   "resumen": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
+   "fuente": "NYT Negocios",
+   "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+   "fecha": "2026-12-20T10:00:19+00:00"
+  },
+  {
+   "titulo": "Iran bans sale of GTA 6 over violence and nudity",
+   "resumen": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+   "fuente": "BBC Negocios",
+   "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-20T09:37:08+00:00"
+  },
+  {
+   "titulo": "I asked an AI bot to make my phone calls. Here's what happened",
+   "resumen": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+   "fuente": "BBC Negocios",
+   "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-20T00:40:33+00:00"
+  },
+  {
+   "titulo": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+   "resumen": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+   "fuente": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+   "fecha": "2026-12-19T23:00:00+00:00"
+  },
+  {
+   "titulo": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+   "resumen": "“He’s promised to pay me back in full by the end of March.”",
+   "fuente": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+   "fecha": "2026-12-19T22:00:00+00:00"
+  },
+  {
+   "titulo": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "resumen": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+   "fuente": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "fecha": "2026-12-19T22:00:00+00:00"
+  },
+  {
+   "titulo": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
+   "resumen": "The Marvel movie was on pace to collect $380 million in North America. “Dune: Part Three” was headed for a blockbuster $80 million debut of its own.",
+   "fuente": "NYT Negocios",
+   "url": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
+   "fecha": "2026-12-19T21:38:35+00:00"
+  },
+  {
+   "titulo": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "resumen": "“I’m referring to banks and other institutions being cyber attacked.”",
+   "fuente": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "fecha": "2026-12-19T21:30:00+00:00"
+  },
+  {
+   "titulo": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "resumen": "“I cannot get my head around spending.”",
+   "fuente": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "fecha": "2026-12-19T20:15:00+00:00"
+  },
+  {
+   "titulo": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
+   "resumen": "‘I left the jewelry box at my father’s house for personal reasons’",
+   "fuente": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "fecha": "2026-12-19T20:00:00+00:00"
+  },
+  {
+   "titulo": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+   "resumen": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
+   "fuente": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+   "fecha": "2026-12-19T19:31:00+00:00"
+  },
+  {
+   "titulo": "El atractivo de la renta fija regresa en 2027",
+   "resumen": "Los principales bonos soberanos han alcanzado este año niveles no vistos desde hace décadas. Los expertos creen que los bonos volverán a desempeñar su función de refugio.&nbsp;<a href=\"https://www.expansion.com/mercados/renta-fija/2026/12/19/atractivo-renta-fija-regresa-2027.html\">Leer</a><img alt=\"\" src=\"http://secure-uk.imrworldwide.com/cgi-bin/m?cid=es-widgetueditorial&amp;cg=rss-expansion&amp;",
+   "fuente": "Expansión Mercados",
+   "url": "https://www.expansion.com/mercados/renta-fija/2026/12/19/atractivo-renta-fija-regresa-2027.html",
+   "fecha": "2026-12-19T16:06:01+00:00"
+  },
+  {
+   "titulo": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.",
+   "resumen": "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here’s why we’re returning to retro devices and analog everything.",
+   "fuente": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
+   "fecha": "2026-12-19T15:13:00+00:00"
+  },
+  {
+   "titulo": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
+   "resumen": "The effects of the climate pattern will continue rippling through the economy well into the new year.",
+   "fuente": "NYT Negocios",
+   "url": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
+   "fecha": "2026-12-19T13:00:05+00:00"
+  },
   {
    "titulo": "‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings",
    "resumen": "Screenings were selling out for the simultaneous release of two blockbusters, “Avengers: Doomsday” and “Dune: Part Three.”",
@@ -9,67 +135,11 @@
    "fecha": "2026-12-19T10:02:02+00:00"
   },
   {
-   "titulo": "Holiday Catalogs Don’t Have Prices. Why?",
-   "resumen": "Retailers like Amazon and Target are printing QR codes rather than prices, making it difficult for shoppers to know whether they are getting a bargain.",
-   "fuente": "NYT Negocios",
-   "url": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
-   "fecha": "2026-12-19T10:01:35+00:00"
-  },
-  {
-   "titulo": "How Chinese 3-D Printers Helped Propel a Utah Couple’s Toy Company",
-   "resumen": "The figurines, called Wigglitz, were named collectible of the year. The company that makes them leads a long-awaited rise in low-cost 3-D print farms in the United States.",
-   "fuente": "NYT Negocios",
-   "url": "https://www.nytimes.com/2026/12/19/business/toys-3-d-printers-wigglitz.html",
-   "fecha": "2026-12-19T10:01:34+00:00"
-  },
-  {
-   "titulo": "Victoria’s Secret Is Moving Forward by Looking Back. Are Shoppers Buying It?",
-   "resumen": "Under Hillary Super, the lingerie brand is attempting a gymnastic feat: returning to its roots while disavowing them.",
-   "fuente": "NYT Negocios",
-   "url": "https://www.nytimes.com/2026/12/19/business/victorias-secret-hillary-super-business-model.html",
-   "fecha": "2026-12-19T10:00:11+00:00"
-  },
-  {
-   "titulo": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
-   "resumen": "In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use human controllers only by “exception” in the oversight of high-altitude aircraft.",
-   "fuente": "NYT Negocios",
-   "url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
-   "fecha": "2026-12-19T03:21:01+00:00"
-  },
-  {
-   "titulo": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "resumen": "“I cannot get my head around spending.”",
-   "fuente": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "fecha": "2026-12-19T00:15:00+00:00"
-  },
-  {
    "titulo": "U.S. Adds Dozens of Companies to Trade Blacklist",
    "resumen": "The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm involved in the Nvidia scandal.",
    "fuente": "NYT Economía",
    "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
-   "fecha": "2026-12-18T23:48:00+00:00"
-  },
-  {
-   "titulo": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-   "resumen": "“He’s promised to pay me back in full by the end of March.”",
-   "fuente": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-   "fecha": "2026-12-18T23:45:00+00:00"
-  },
-  {
-   "titulo": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "resumen": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
-   "fuente": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "fecha": "2026-12-18T23:32:00+00:00"
-  },
-  {
-   "titulo": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
-   "resumen": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
-   "fuente": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
-   "fecha": "2026-12-18T23:12:00+00:00"
+   "fecha": "2026-12-18T23:48:01+00:00"
   },
   {
    "titulo": "Las criptos, ante el reto de una fuerte escalada en 2027",
@@ -77,13 +147,6 @@
    "fuente": "Expansión Mercados",
    "url": "https://www.expansion.com/mercados/criptomonedas/2026/12/18/criptos-reto-fuerte-escalada-2027.html",
    "fecha": "2026-12-18T22:02:27+00:00"
-  },
-  {
-   "titulo": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-   "resumen": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
-   "fuente": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-   "fecha": "2026-12-18T22:01:00+00:00"
   },
   {
    "titulo": "El póker de la IA: los cuatro líderes que marcarán el rumbo",
@@ -100,46 +163,11 @@
    "fecha": "2026-12-18T21:52:17+00:00"
   },
   {
-   "titulo": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
-   "resumen": "Nvidia’s stock performance ranks second-to-last in a major chip index for the year.",
-   "fuente": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
-   "fecha": "2026-12-18T21:47:00+00:00"
-  },
-  {
-   "titulo": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
-   "resumen": "One cannabis ETF finished down by 25% on Friday following the DEA judge’s recommendation.",
-   "fuente": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
-   "fecha": "2026-12-18T21:37:00+00:00"
-  },
-  {
-   "titulo": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
-   "resumen": "You’ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker.",
-   "fuente": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
-   "fecha": "2026-12-18T20:47:00+00:00"
-  },
-  {
    "titulo": "Este fin de semana, gratis con EXPANSIÓN, Guía de Fondos 2027",
    "resumen": "Acertar en la selección de fondos para rentabilizar el ahorro. EXPANSIÓN ofrece un manual para aprovechar las oportunidades de inversión.&nbsp;<a href=\"https://www.expansion.com/mercados/2026/12/18/semana-gratis-expansion-guia-fondos-2027.html\">Leer</a><img alt=\"\" src=\"http://secure-uk.imrworldwide.com/cgi-bin/m?cid=es-widgetueditorial&amp;cg=rss-expansion&amp;ci=es-widgetueditorial&amp;si=https:/",
    "fuente": "Expansión Mercados",
    "url": "https://www.expansion.com/mercados/2026/12/18/semana-gratis-expansion-guia-fondos-2027.html",
    "fecha": "2026-12-18T20:38:11+00:00"
-  },
-  {
-   "titulo": "What to Know About ‘Dunesday,’ the Parallel Releases of ‘Dune’ and ‘Avengers’",
-   "resumen": "The simultaneous release of two megawatt films, “Avengers: Doomsday” and “Dune: Part Three,” has rivaled the fever of “Barbenheimer” — and will likely out-earn it.",
-   "fuente": "NYT Negocios",
-   "url": "https://www.nytimes.com/2026/12/18/movies/avengers-doomsday-dune-part-three-dunesday-release.html",
-   "fecha": "2026-12-18T20:36:27+00:00"
-  },
-  {
-   "titulo": "Two Years After Brian Thompson’s Killing, UnitedHealthcare Remains a Target of Consumer Outrage",
-   "resumen": "Rising health care costs and delays in coverage for medical care have kept a spotlight on the insurance conglomerate.",
-   "fuente": "NYT Negocios",
-   "url": "https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html",
-   "fecha": "2026-12-18T18:13:57+00:00"
   },
   {
    "titulo": "We have never seen this many cyber-attacks. This is why they're happening",
@@ -163,13 +191,6 @@
    "fecha": "2026-12-18T12:20:42+00:00"
   },
   {
-   "titulo": "¿Invertir por inercia o poner el foco en la volatilidad y los fundamentos?",
-   "resumen": "&nbsp;<a href=\"https://www.expansion.com/economia/financial-times/2026/12/18/invertir-inercia-poner-foco-volatilidad-fundamentos.html\">Leer</a><img alt=\"\" src=\"http://secure-uk.imrworldwide.com/cgi-bin/m?cid=es-widgetueditorial&amp;cg=rss-expansion&amp;ci=es-widgetueditorial&amp;si=https://www.expansion.com/rss/mercados.xml\" />",
-   "fuente": "Expansión Mercados",
-   "url": "https://www.expansion.com/economia/financial-times/2026/12/18/invertir-inercia-poner-foco-volatilidad-fundamentos.html",
-   "fecha": "2026-12-18T11:41:33+00:00"
-  },
-  {
    "titulo": "Huge demand for Grand Theft Auto VI drives up shop sales",
    "resumen": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
    "fuente": "BBC Negocios",
@@ -184,32 +205,11 @@
    "fecha": "2026-12-18T08:12:12+00:00"
   },
   {
-   "titulo": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-   "resumen": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-   "fuente": "BBC Negocios",
-   "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-18T07:48:21+00:00"
-  },
-  {
    "titulo": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
    "resumen": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
    "fuente": "CNBC Economía",
    "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
    "fecha": "2026-12-18T03:58:03+00:00"
-  },
-  {
-   "titulo": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
-   "resumen": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
-   "fuente": "NYT Economía",
-   "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
-   "fecha": "2026-12-18T02:34:47+00:00"
-  },
-  {
-   "titulo": "Can the Avengers assemble more job opportunities in the UK's film industry?",
-   "resumen": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
-   "fuente": "BBC Negocios",
-   "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-18T00:42:47+00:00"
   }
  ]
 }
