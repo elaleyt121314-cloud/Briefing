@@ -1,51 +1,56 @@
 {
- "actualizado": "2026-12-20T10:59:13+00:00",
+ "actualizado": "2026-12-21T13:23:17+00:00",
  "generado_con_ia": true,
  "contenido": {
-  "titular": "Jornada de ascensos generalizados en las bolsas globales con notable caída de la volatilidad",
-  "resumen": "Los principales índices bursátiles, como el S&P 500 y el Nasdaq 100, registran subidas moderadas a altas del orden del 1.2% al 1.5%. En paralelo, el indicador de volatilidad VIX sufre un desplome superior al 14%, mientras que las criptomonedas y las materias primas como el oro y el petróleo muestran correcciones bajistas.",
+  "titular": "Optimismo en los mercados bursátiles frente a una jornada de corrección en criptoactivos",
+  "resumen": "Los principales índices bursátiles registran avances sólidos, impulsados por un renovado interés en el sector tecnológico. Mientras tanto, el mercado de criptomonedas atraviesa una jornada de ventas significativas, reflejando un sentimiento de miedo extremo entre sus inversores.",
   "dia_tranquilo": false,
   "claves": [
    {
-    "titulo": "Fuertes ganancias en el sector tecnológico y de grandes acciones",
-    "texto": "Los datos muestran subidas destacadas en acciones de gran capitalización como Tesla (4.6%), Apple (3.06%), Microsoft (2.95%) y NVIDIA (2.5%). Este movimiento impulsa con fuerza al índice Nasdaq 100, que avanza un 1.53% en el día. Esto afecta directamente a los ETFs de tecnología y refleja un apetito renovado por el riesgo en renta variable.",
+    "titulo": "Impulso tecnológico en bolsa",
+    "texto": "Las acciones de gran capitalización como Tesla (+4,6%), Microsoft (+2,95%) y NVIDIA (+2,5%) lideran las subidas del día. Este comportamiento sugiere que los inversores están dejando atrás las preocupaciones sobre la regulación de la inteligencia artificial, impulsando al Nasdaq 100 y al S&P 500.",
     "importancia": 4
    },
    {
-    "titulo": "Desplome de la volatilidad en el mercado",
-    "texto": "El índice de volatilidad VIX registra una caída muy pronunciada del 14.67% situándose en los 17.39 puntos. Los datos objetivos reflejan una marcada reducción del nerviosismo a corto plazo en los mercados financieros tradicionales. Esto suele coincidir con sesiones alcistas generalizadas en los índices de EE. UU. y Europa.",
-    "importancia": 4
+    "titulo": "Corrección en el mercado cripto",
+    "texto": "Bitcoin, Ethereum y Solana registran caídas superiores al 2,9% en la sesión. El índice de 'Fear and Greed' se sitúa en 14, lo que indica un estado de miedo extremo en el sector, a pesar de que la capitalización total del mercado ha mostrado volatilidad en las últimas 24 horas.",
+    "importancia": 5
    },
    {
-    "titulo": "Corrección en criptomonedas bajo un clima de miedo extremo",
-    "texto": "Las principales criptomonedas retroceden en la jornada, con Bitcoin cediendo un 1.48% y Ethereum un 1.07%. El indicador de sentimiento 'Fear and Greed' para cripto se encuentra en 13, dentro de la categoría de 'Extreme Fear'. Los datos muestran además que la capitalización total del mercado cripto disminuye un 5.63% en 24 horas.",
+    "titulo": "Estabilidad en la volatilidad",
+    "texto": "El índice VIX, que mide la volatilidad, cae un 0,46% hoy y acumula un descenso significativo en el último mes. Este dato sugiere una mayor calma en los mercados financieros tradicionales a pesar de los movimientos sectoriales específicos.",
     "importancia": 3
    },
    {
-    "titulo": "Descensos en materias primas energéticas y metales preciosos",
-    "texto": "El oro retrocede un 1.52% hasta los 3,677.9 dólares, mientras que el petróleo Brent cae un 2.07% y el WTI un 1.01%. Estos movimientos en materias primas contrastan con el tono positivo de la renta variable. Los datos reflejan una bajada en los precios del crudo y del metal refugio en la sesión actual.",
-    "importancia": 3
+    "titulo": "Presión en materias primas",
+    "texto": "El petróleo Brent retrocede un 2,01% en la jornada. Este movimiento contrasta con la tendencia positiva que el crudo había mostrado durante la última semana.",
+    "importancia": 2
    }
   ],
   "vigilar": [
-   "Evolución del índice VIX para comprobar si la caída de la volatilidad se sostiene",
-   "Comportamiento del sector tecnológico y su continuidad tras las subidas superiores al 2%",
-   "El mercado de criptomonedas ante el índice de miedo extremo y las caídas recientes"
+   "Evolución del sentimiento en el sector cripto dado el nivel de 'Extreme Fear'.",
+   "Comportamiento de las acciones tecnológicas ante las posibles nuevas regulaciones sobre chips.",
+   "Rendimiento del bono USA a 10 años, que muestra una ligera tendencia al alza."
   ],
   "proximos": [
-   "Efectos económicos derivados del fenómeno El Niño en los mercados globales",
-   "Nuevos movimientos de la administración de EE. UU. tras añadir decenas de empresas a su lista negra comercial",
-   "Evolución de la financiación de la ciencia e investigación tras los cambios de normas en el Instituto Nacional del Cáncer"
+   "Evolución del Euríbor a 12 meses tras su reciente tendencia al alza.",
+   "Desarrollo de las misiones de SpaceX y su impacto en la valoración de la compañía."
   ],
-  "nota_riesgo": "El nivel de riesgo general muestra una dualidad: por un lado, las bolsas celebran subidas con una fuerte caída del VIX que apunta a menor tensión a corto plazo; por otro, persisten focos de miedo extremo en activos como las criptomonedas y la renta fija estadounidense se mantiene vigilante con rendimientos del bono a 10 años cerca del 4.98%."
+  "nota_riesgo": "El riesgo general se percibe como moderado en los mercados bursátiles, pero elevado en el ecosistema cripto debido al sentimiento de miedo extremo. La divergencia entre ambos sectores requiere cautela."
  },
  "posiciones": [
   {
    "symbol": "TKE.F",
    "nombre": "Take-Two Interactive",
-   "pl_pct": -12.89,
-   "resumen": "Tu posición acumula una rentabilidad negativa del 12.89% y recientemente ha registrado descensos mientras el mercado general avanza. Los titulares recogen récords de ventas históricos por el lanzamiento de GTA 6 y la expansión de BioShock, aunque analistas debaten si la previsión de la compañía es demasiado conservadora en medio de discusiones sobre el futuro de los motores de juego.",
+   "pl_pct": -12.44,
+   "resumen": "Tus títulos acumulan una caída del 12,44% desde tu compra. Las noticias señalan que la acción baja un 19% desde sus máximos de julio a pesar del récord de ventas de GTA VI en su lanzamiento, mientras los analistas debaten si la previsión de la compañía es demasiado conservadora y si el valor actual está cerca de su precio justo.",
    "noticias": [
+    {
+     "titulo": "Take-Two Is Down 19% From Its July High Despite GTA VI’s Record Launch. Will $200 Hold?",
+     "fuente": "Yahoo Finanzas",
+     "url": "https://www.tikr.com/blog/take-two-is-down-23-from-its-july-high-despite-gta-vis-record-launch-will-200-hold?ref=yahoofinance&tlnk=yf-261221-9w4648rm&.tsrc=rss",
+     "fecha": "2026-12-21T10:13:29+00:00"
+    },
     {
      "titulo": "“Nobody’s Gonna Need a Game Engine Anymore,” per Emad Mostaque. So Where Does That Leave Roblox?",
      "fuente": "Yahoo Finanzas",
@@ -75,12 +80,6 @@
      "fuente": "Yahoo Finanzas",
      "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-software-ttwo-stock-090914534.html?.tsrc=rss",
      "fecha": "2026-12-17T09:09:14+00:00"
-    },
-    {
-     "titulo": "Take-Two Interactive (TTWO) Stock Dips While Market Gains: Key Facts",
-     "fuente": "Yahoo Finanzas",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-ttwo-stock-dips-214506097.html?.tsrc=rss",
-     "fecha": "2026-12-16T21:45:06+00:00"
     }
    ]
   }
