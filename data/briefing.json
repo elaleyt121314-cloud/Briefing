@@ -1,50 +1,62 @@
 {
- "actualizado": "2026-12-21T13:23:17+00:00",
+ "actualizado": "2026-12-22T12:52:56+00:00",
  "generado_con_ia": true,
  "contenido": {
-  "titular": "Optimismo en los mercados bursátiles frente a una jornada de corrección en criptoactivos",
-  "resumen": "Los principales índices bursátiles registran avances sólidos, impulsados por un renovado interés en el sector tecnológico. Mientras tanto, el mercado de criptomonedas atraviesa una jornada de ventas significativas, reflejando un sentimiento de miedo extremo entre sus inversores.",
+  "titular": "Tensión legislativa en semiconductores y subida moderada de la renta variable global",
+  "resumen": "Los mercados de valores internacionales registran avances moderados mientras los inversores asimilan nuevas restricciones de exportación de chips de IA aprobadas por el Congreso de EE. UU., las cuales han generado críticas en China y Europa. Por su parte, el sector cripto muestra un fuerte sentimiento de miedo extremo, y el bono de EE. UU. a 10 años se sitúa en el 5,01%.",
   "dia_tranquilo": false,
   "claves": [
    {
-    "titulo": "Impulso tecnológico en bolsa",
-    "texto": "Las acciones de gran capitalización como Tesla (+4,6%), Microsoft (+2,95%) y NVIDIA (+2,5%) lideran las subidas del día. Este comportamiento sugiere que los inversores están dejando atrás las preocupaciones sobre la regulación de la inteligencia artificial, impulsando al Nasdaq 100 y al S&P 500.",
-    "importancia": 4
-   },
-   {
-    "titulo": "Corrección en el mercado cripto",
-    "texto": "Bitcoin, Ethereum y Solana registran caídas superiores al 2,9% en la sesión. El índice de 'Fear and Greed' se sitúa en 14, lo que indica un estado de miedo extremo en el sector, a pesar de que la capitalización total del mercado ha mostrado volatilidad en las últimas 24 horas.",
+    "titulo": "Restricciones a los chips de IA y reacción internacional",
+    "texto": "El Congreso estadounidense ha aprobado nuevas restricciones a la exportación de chips de inteligencia artificial, una medida que ha provocado advertencias de contramedidas por parte del Ministerio de Comercio de Pekín y críticas desde la Comisión Europea. Este marco normativo afecta de manera directa a empresas tecnológicas de semiconductores como Nvidia y ASML. Los datos muestran que el sector tecnológico mantiene tono mixto o caídas premarket en algunos valores afectados por esta ley.",
     "importancia": 5
    },
    {
-    "titulo": "Estabilidad en la volatilidad",
-    "texto": "El índice VIX, que mide la volatilidad, cae un 0,46% hoy y acumula un descenso significativo en el último mes. Este dato sugiere una mayor calma en los mercados financieros tradicionales a pesar de los movimientos sectoriales específicos.",
-    "importancia": 3
+    "titulo": "Comportamiento positivo de los índices bursátiles",
+    "texto": "Los principales índices de renta variable presentan ganancias en la jornada. El S&P 500 avanza un 0,66%, el Dow Jones un 0,45% y el DAX alemán un 0,56%, respaldados por subidas en grandes cotizadas como Alphabet (2,72%) y Amazon (1,98%). Estos movimientos reflejan una tendencia compradora generalizada en la sesión, aunque la volatilidad (VIX) también sube un 4% hasta los 17,68 puntos.",
+    "importancia": 4
    },
    {
-    "titulo": "Presión en materias primas",
-    "texto": "El petróleo Brent retrocede un 2,01% en la jornada. Este movimiento contrasta con la tendencia positiva que el crudo había mostrado durante la última semana.",
-    "importancia": 2
+    "titulo": "Situación de máxima cautela en criptomonedas",
+    "texto": "El mercado de criptoactivos continúa bajo presión con el indicador Fear & Greed en un nivel de 12 (Extreme Fear). La capitalización total del mercado cripto registra una variación negativa del 3,26% en 24 horas, con Bitcoin cotizando en 45.216 dólares y descensos notables en activos como Ethereum (-1,39%) y Solana (-1,41%), reflejando la divergencia frente a la estabilidad de la renta variable tradicional.",
+    "importancia": 4
+   },
+   {
+    "titulo": "Evolución de la deuda soberana y tipos de interés",
+    "texto": "El rendimiento del bono estadounidense a 10 años se coloca en el 5,01%, registrando un incremento diario del 0,62%. Por otro lado, en el ámbito europeo, el Euríbor diario baja al 3,352% rompiendo una racha de cinco subidas consecutivas, situando su media provisional de diciembre en el 3,323% según los datos disponibles.",
+    "importancia": 3
    }
   ],
   "vigilar": [
-   "Evolución del sentimiento en el sector cripto dado el nivel de 'Extreme Fear'.",
-   "Comportamiento de las acciones tecnológicas ante las posibles nuevas regulaciones sobre chips.",
-   "Rendimiento del bono USA a 10 años, que muestra una ligera tendencia al alza."
+   "La respuesta oficial o posibles contramedidas comerciales de China tras la ley de restricciones de chips de IA",
+   "El comportamiento del índice de volatilidad (VIX) tras su repunte diario del 4%",
+   "La evolución del sentimiento en criptomonedas ante el índice de miedo extremo en 12"
   ],
   "proximos": [
-   "Evolución del Euríbor a 12 meses tras su reciente tendencia al alza.",
-   "Desarrollo de las misiones de SpaceX y su impacto en la valoración de la compañía."
+   "La ratificación o firma definitiva de la legislación de chips de IA pendiente de la aprobación presidencial",
+   "La publicación de los próximos datos de resultados corporativos y revisiones del cuarto trimestre"
   ],
-  "nota_riesgo": "El riesgo general se percibe como moderado en los mercados bursátiles, pero elevado en el ecosistema cripto debido al sentimiento de miedo extremo. La divergencia entre ambos sectores requiere cautela."
+  "nota_riesgo": "El nivel de riesgo general se mantiene equilibrado en la renta variable pero muestra señales de tensión geopolítica y regulatoria en el sector tecnológico. La extrema cautela en criptomonedas y el rendimiento de los bonos en torno al 5% exigen prudencia y selectividad."
  },
  "posiciones": [
   {
    "symbol": "TKE.F",
    "nombre": "Take-Two Interactive",
-   "pl_pct": -12.44,
-   "resumen": "Tus títulos acumulan una caída del 12,44% desde tu compra. Las noticias señalan que la acción baja un 19% desde sus máximos de julio a pesar del récord de ventas de GTA VI en su lanzamiento, mientras los analistas debaten si la previsión de la compañía es demasiado conservadora y si el valor actual está cerca de su precio justo.",
+   "pl_pct": -11.01,
+   "resumen": "Take-Two acumula una rentabilidad del -11,01%. Los titulares recogen el récord histórico de ventas de GTA 6 en su primer día y previsiones optimistas de copias, aunque la acción sigue un 19% por debajo de sus máximos de julio. Las noticias sobre Roblox sugieren un buen momento general de engagement en el sector, pero no explican por sí solas la caída acumulada de la posición.",
    "noticias": [
+    {
+     "titulo": "Roblox Soars 11% in a Week as Oppenheimer Calls Its Holiday Engagement “The Strongest Since 2019”",
+     "fuente": "Yahoo Finanzas",
+     "url": "https://www.tikr.com/blog/roblox-soars-11-in-a-week-as-oppenheimer-calls-its-holiday-engagement-the-strongest-since-2019?ref=yahoofinance&tlnk=yf-261222-m8j74gv6&.tsrc=rss",
+     "fecha": "2026-12-22T11:49:28+00:00"
+    },
+    {
+     "titulo": "Roblox Soars 9% as Oppenheimer Calls Holiday Engagement Surge “The Strongest Since 2019”",
+     "fuente": "Yahoo Finanzas",
+     "url": "https://www.tikr.com/blog/roblox-soars-9-as-oppenheimer-calls-holiday-engagement-surge-the-strongest-since-2019?ref=yahoofinance&tlnk=yf-261221-f5hjj29j&.tsrc=rss",
+     "fecha": "2026-12-21T19:58:57+00:00"
+    },
     {
      "titulo": "Take-Two Is Down 19% From Its July High Despite GTA VI’s Record Launch. Will $200 Hold?",
      "fuente": "Yahoo Finanzas",
@@ -68,18 +80,6 @@
      "fuente": "Yahoo Finanzas",
      "url": "https://www.tikr.com/blog/take-twos-forecast-implies-something-like-34-million-copies-of-gta-6-nicole-lapin-says-is-the-guide-too-conservative?ref=yahoofinance&tlnk=yf-261218-84vr8hvj&.tsrc=rss",
      "fecha": "2026-12-18T19:08:45+00:00"
-    },
-    {
-     "titulo": "Timothy Plan 2026 Video Game Guide Examines 150 Titles",
-     "fuente": "Yahoo Finanzas",
-     "url": "https://finance.yahoo.com/media-advertising/articles/timothy-plan-2026-video-game-130000793.html?.tsrc=rss",
-     "fecha": "2026-12-17T13:00:00+00:00"
-    },
-    {
-     "titulo": "Take Two Interactive Software (TTWO) Stock May Be Near Fair Value As BioShock Plans Expand",
-     "fuente": "Yahoo Finanzas",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-software-ttwo-stock-090914534.html?.tsrc=rss",
-     "fecha": "2026-12-17T09:09:14+00:00"
     }
    ]
   }
