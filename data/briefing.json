@@ -1,85 +1,85 @@
 {
- "actualizado": "2026-12-22T12:52:56+00:00",
+ "actualizado": "2026-12-23T12:32:51+00:00",
  "generado_con_ia": true,
  "contenido": {
-  "titular": "Tensión legislativa en semiconductores y subida moderada de la renta variable global",
-  "resumen": "Los mercados de valores internacionales registran avances moderados mientras los inversores asimilan nuevas restricciones de exportación de chips de IA aprobadas por el Congreso de EE. UU., las cuales han generado críticas en China y Europa. Por su parte, el sector cripto muestra un fuerte sentimiento de miedo extremo, y el bono de EE. UU. a 10 años se sitúa en el 5,01%.",
+  "titular": "Jornada mixta en los mercados globales con descensos en materias primas y tecnología seleccionada",
+  "resumen": "Los principales índices bursátiles muestran comportamiento dispar con descensos notables en el Nikkei 225 y en valores tecnológicos como NVIDIA, mientras que los selectivos europeos como el DAX y el IBEX 35 registran avances. En materias primas, el petróleo experimenta caídas significativas en sus referencias Brent y WTI. Por su parte, el mercado cripto continúa en niveles de miedo extremo con Bitcoin descendiendo por debajo de los 48.000 dólares.",
   "dia_tranquilo": false,
   "claves": [
    {
-    "titulo": "Restricciones a los chips de IA y reacción internacional",
-    "texto": "El Congreso estadounidense ha aprobado nuevas restricciones a la exportación de chips de inteligencia artificial, una medida que ha provocado advertencias de contramedidas por parte del Ministerio de Comercio de Pekín y críticas desde la Comisión Europea. Este marco normativo afecta de manera directa a empresas tecnológicas de semiconductores como Nvidia y ASML. Los datos muestran que el sector tecnológico mantiene tono mixto o caídas premarket en algunos valores afectados por esta ley.",
-    "importancia": 5
-   },
-   {
-    "titulo": "Comportamiento positivo de los índices bursátiles",
-    "texto": "Los principales índices de renta variable presentan ganancias en la jornada. El S&P 500 avanza un 0,66%, el Dow Jones un 0,45% y el DAX alemán un 0,56%, respaldados por subidas en grandes cotizadas como Alphabet (2,72%) y Amazon (1,98%). Estos movimientos reflejan una tendencia compradora generalizada en la sesión, aunque la volatilidad (VIX) también sube un 4% hasta los 17,68 puntos.",
+    "titulo": "Caída destacada en el petróleo y comportamiento del sector energético",
+    "texto": "Los precios del crudo sufren descensos acusados durante la sesión, con el Petróleo Brent cayendo un 5,36% hasta los 88,87 dólares y el WTI cediendo un 2,87%. Los datos muestran este movimiento bajista en las materias primas energéticas, afectando directamente al sector. Esto podría reflejar ajustes en las expectativas de demanda a corto plazo según la evolución de los mercados globales.",
     "importancia": 4
    },
    {
-    "titulo": "Situación de máxima cautela en criptomonedas",
-    "texto": "El mercado de criptoactivos continúa bajo presión con el indicador Fear & Greed en un nivel de 12 (Extreme Fear). La capitalización total del mercado cripto registra una variación negativa del 3,26% en 24 horas, con Bitcoin cotizando en 45.216 dólares y descensos notables en activos como Ethereum (-1,39%) y Solana (-1,41%), reflejando la divergencia frente a la estabilidad de la renta variable tradicional.",
+    "titulo": "Ajustes en grandes tecnológicas con retroceso relevante en NVIDIA",
+    "texto": "Dentro del sector de acciones, NVIDIA registra una bajada del 4,45% situándose en 134,93 dólares, en contraste con subidas en otras grandes tecnológicas como Amazon (3,20%) y Meta (2,75%). Las noticias recientes señalan movimientos corporativos y de chips en el sector, como los informes sobre SpaceX y las restricciones comerciales. Este comportamiento divergente afecta de forma directa al Nasdaq 100, que retrocede un 1,07%.",
     "importancia": 4
    },
    {
-    "titulo": "Evolución de la deuda soberana y tipos de interés",
-    "texto": "El rendimiento del bono estadounidense a 10 años se coloca en el 5,01%, registrando un incremento diario del 0,62%. Por otro lado, en el ámbito europeo, el Euríbor diario baja al 3,352% rompiendo una racha de cinco subidas consecutivas, situando su media provisional de diciembre en el 3,323% según los datos disponibles.",
+    "titulo": "Fuerte avance en bolsas europeas mientras Japón retrocede",
+    "texto": "Los índices europeos cierran con tono positivo, destacando el DAX alemán con un incremento del 2,11% y el IBEX 35 español con un 1,89%. En contraste, el Nikkei 225 japonés sufre una corrección del 2,02%. Los datos objetivos reflejan esta disparidad geográfica en las rentabilidades diarias de la renta variable internacional.",
+    "importancia": 3
+   },
+   {
+    "titulo": "Criptomonedas bajo presión con Bitcoin por debajo de los 48.000 dólares",
+    "texto": "Bitcoin cotiza en 47.270,64 dólares tras una caída diaria del 1,49%, perdiendo la cota de los 48.000 dólares en un contexto donde el indicador de sentimiento 'Fear and Greed' se sitúa en 10, reflejando 'Extreme Fear'. Los activos digitales como Ethereum y Solana también registran descensos en la jornada. Los datos de capitalización y precios muestran una continuidad en la presión vendedora mensual para este mercado.",
     "importancia": 3
    }
   ],
   "vigilar": [
-   "La respuesta oficial o posibles contramedidas comerciales de China tras la ley de restricciones de chips de IA",
-   "El comportamiento del índice de volatilidad (VIX) tras su repunte diario del 4%",
-   "La evolución del sentimiento en criptomonedas ante el índice de miedo extremo en 12"
+   "Evolución de los precios del petróleo Brent y WTI tras las caídas de la sesión",
+   "Comportamiento de la volatilidad (VIX) y su impacto en la renta variable",
+   "Nivel de soporte de Bitcoin y el índice de miedo extremo en criptomonedas"
   ],
   "proximos": [
-   "La ratificación o firma definitiva de la legislación de chips de IA pendiente de la aprobación presidencial",
-   "La publicación de los próximos datos de resultados corporativos y revisiones del cuarto trimestre"
+   "Decisiones de reguladores estadounidenses sobre la vacuna experimental contra el cáncer de Moderna previstas para junio del próximo año",
+   "Nuevos desarrollos en la legislación sobre exportación de chips de EE. UU. y la respuesta comercial internacional"
   ],
-  "nota_riesgo": "El nivel de riesgo general se mantiene equilibrado en la renta variable pero muestra señales de tensión geopolítica y regulatoria en el sector tecnológico. La extrema cautela en criptomonedas y el rendimiento de los bonos en torno al 5% exigen prudencia y selectividad."
+  "nota_riesgo": "El nivel de riesgo general se mantiene contenido pero condicionado por la alta volatilidad sectorial en tecnología y la fuerte corrección en el petróleo. El indicador de sentimiento en criptomonedas muestra un miedo extremo que aconseja prudencia."
  },
  "posiciones": [
   {
    "symbol": "TKE.F",
    "nombre": "Take-Two Interactive",
-   "pl_pct": -11.01,
-   "resumen": "Take-Two acumula una rentabilidad del -11,01%. Los titulares recogen el récord histórico de ventas de GTA 6 en su primer día y previsiones optimistas de copias, aunque la acción sigue un 19% por debajo de sus máximos de julio. Las noticias sobre Roblox sugieren un buen momento general de engagement en el sector, pero no explican por sí solas la caída acumulada de la posición.",
+   "pl_pct": -12.13,
+   "resumen": "Tu posición acumula una rentabilidad negativa del 12,13% desde la compra. Los titulares de hoy mencionan que la compañía emitió órdenes de retirada ('takedowns') contra una versión no oficial de PC construida con IA y señalan que subió mientras el mercado caía, además de compararla con otros valores del sector.",
    "noticias": [
     {
-     "titulo": "Roblox Soars 11% in a Week as Oppenheimer Calls Its Holiday Engagement “The Strongest Since 2019”",
+     "titulo": "Take Two Interactive Software (TTWO) Issued Takedowns Over An Unofficial AI Built PC Build",
      "fuente": "Yahoo Finanzas",
-     "url": "https://www.tikr.com/blog/roblox-soars-11-in-a-week-as-oppenheimer-calls-its-holiday-engagement-the-strongest-since-2019?ref=yahoofinance&tlnk=yf-261222-m8j74gv6&.tsrc=rss",
-     "fecha": "2026-12-22T11:49:28+00:00"
+     "url": "https://finance.yahoo.com/technology/ai/articles/two-interactive-software-ttwo-issued-231417329.html?.tsrc=rss",
+     "fecha": "2026-12-22T23:14:17+00:00"
     },
     {
-     "titulo": "Roblox Soars 9% as Oppenheimer Calls Holiday Engagement Surge “The Strongest Since 2019”",
+     "titulo": "Take-Two Interactive (TTWO) Rises As Market Takes a Dip: Key Facts",
      "fuente": "Yahoo Finanzas",
-     "url": "https://www.tikr.com/blog/roblox-soars-9-as-oppenheimer-calls-holiday-engagement-surge-the-strongest-since-2019?ref=yahoofinance&tlnk=yf-261221-f5hjj29j&.tsrc=rss",
-     "fecha": "2026-12-21T19:58:57+00:00"
+     "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-ttwo-rises-market-215004117.html?.tsrc=rss",
+     "fecha": "2026-12-22T21:50:04+00:00"
     },
     {
-     "titulo": "Take-Two Is Down 19% From Its July High Despite GTA VI’s Record Launch. Will $200 Hold?",
+     "titulo": "What Next For Unity Stock After The Jump?",
      "fuente": "Yahoo Finanzas",
-     "url": "https://www.tikr.com/blog/take-two-is-down-23-from-its-july-high-despite-gta-vis-record-launch-will-200-hold?ref=yahoofinance&tlnk=yf-261221-9w4648rm&.tsrc=rss",
-     "fecha": "2026-12-21T10:13:29+00:00"
+     "url": "https://www.trefis.com/stock/u/articles/637677/what-next-for-unity-stock-after-the-jump/2026-12-22?.tsrc=rss",
+     "fecha": "2026-12-22T20:49:37+00:00"
     },
     {
-     "titulo": "“Nobody’s Gonna Need a Game Engine Anymore,” per Emad Mostaque. So Where Does That Leave Roblox?",
+     "titulo": "What Explains Monday's Move In Roblox Stock?",
      "fuente": "Yahoo Finanzas",
-     "url": "https://www.tikr.com/blog/emad-mostaque-game-engine-ai-roblox-take-two?ref=yahoofinance&tlnk=yf-261219-4cx93wh9&.tsrc=rss",
-     "fecha": "2026-12-19T11:03:40+00:00"
+     "url": "https://www.trefis.com/stock/rblx/articles/637685/what-explains-monday-s-move-in-roblox-stock/2026-12-22?.tsrc=rss",
+     "fecha": "2026-12-22T20:43:27+00:00"
     },
     {
-     "titulo": "Ramsey: ‘13% of America Took the Day Off to Play a Video Game’ as GTA 6 Sells a Record $3.79 Billion in One Day",
+     "titulo": "MSGM vs. TTWO: Which Stock Is the Better Value Option?",
      "fuente": "Yahoo Finanzas",
-     "url": "https://247wallst.com/personal-finance/2026/12/19/ramsey-13-of-america-took-the-day-off-to-play-a-video-game-as-gta-6-sells-a-record-3-79-billion-in-one-day/?.tsrc=rss",
-     "fecha": "2026-12-19T10:07:44+00:00"
+     "url": "https://finance.yahoo.com/markets/stocks/articles/msgm-vs-ttwo-stock-better-154004606.html?.tsrc=rss",
+     "fecha": "2026-12-22T15:40:04+00:00"
     },
     {
-     "titulo": "Take-Two’s Forecast Implies “Something Like 34 Million Copies” of GTA 6, Nicole Lapin Says. Is the Guide Too Conservative?",
+     "titulo": "Unity vs. Take-Two: Which Gaming Stock Is the Better Buy Right Now?",
      "fuente": "Yahoo Finanzas",
-     "url": "https://www.tikr.com/blog/take-twos-forecast-implies-something-like-34-million-copies-of-gta-6-nicole-lapin-says-is-the-guide-too-conservative?ref=yahoofinance&tlnk=yf-261218-84vr8hvj&.tsrc=rss",
-     "fecha": "2026-12-18T19:08:45+00:00"
+     "url": "https://finance.yahoo.com/markets/stocks/articles/unity-vs-two-gaming-stock-141400812.html?.tsrc=rss",
+     "fecha": "2026-12-22T14:14:00+00:00"
     }
    ]
   }
