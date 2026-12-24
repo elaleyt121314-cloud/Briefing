@@ -1,50 +1,69 @@
 {
- "actualizado": "2026-12-23T12:32:51+00:00",
+ "actualizado": "2026-12-24T12:41:26+00:00",
  "generado_con_ia": true,
  "contenido": {
-  "titular": "Jornada mixta en los mercados globales con descensos en materias primas y tecnología seleccionada",
-  "resumen": "Los principales índices bursátiles muestran comportamiento dispar con descensos notables en el Nikkei 225 y en valores tecnológicos como NVIDIA, mientras que los selectivos europeos como el DAX y el IBEX 35 registran avances. En materias primas, el petróleo experimenta caídas significativas en sus referencias Brent y WTI. Por su parte, el mercado cripto continúa en niveles de miedo extremo con Bitcoin descendiendo por debajo de los 48.000 dólares.",
+  "titular": "Los índices avanzan con tono positivo moderado ante festivos y la extensión de la tregua comercial entre EE. UU. y China",
+  "resumen": "Los principales índices bursátiles registran subidas moderadas en una jornada marcada por el inicio de los movimientos navideños y el cierre anticipado en Estados Unidos. En el plano geopolítico, EE. UU. y China han acordado extender su tregua comercial por seis meses, calmando temporalmente los temores sobre restricciones a los semiconductores. Por su parte, el mercado cripto muestra fuertes subidas diarias a pesar de mantenerse en niveles de miedo extremo.",
   "dia_tranquilo": false,
   "claves": [
    {
-    "titulo": "Caída destacada en el petróleo y comportamiento del sector energético",
-    "texto": "Los precios del crudo sufren descensos acusados durante la sesión, con el Petróleo Brent cayendo un 5,36% hasta los 88,87 dólares y el WTI cediendo un 2,87%. Los datos muestran este movimiento bajista en las materias primas energéticas, afectando directamente al sector. Esto podría reflejar ajustes en las expectativas de demanda a corto plazo según la evolución de los mercados globales.",
+    "titulo": "Extensión de la tregua comercial entre EE. UU. y China",
+    "texto": "Ambas potencias acordaron prolongar su tregua comercial por seis meses adicionales hasta julio. Esta medida busca mitigar el temor a posibles represalias de Pekín ante nuevas restricciones de Estados Unidos sobre el sector de semiconductores. La noticia aporta un respiro temporal al entorno geopolítico y de suministro global, afectando indirectamente a la estabilidad del sector tecnológico y de índices generales como el S&P 500 y el Nasdaq 100.",
     "importancia": 4
    },
    {
-    "titulo": "Ajustes en grandes tecnológicas con retroceso relevante en NVIDIA",
-    "texto": "Dentro del sector de acciones, NVIDIA registra una bajada del 4,45% situándose en 134,93 dólares, en contraste con subidas en otras grandes tecnológicas como Amazon (3,20%) y Meta (2,75%). Las noticias recientes señalan movimientos corporativos y de chips en el sector, como los informes sobre SpaceX y las restricciones comerciales. Este comportamiento divergente afecta de forma directa al Nasdaq 100, que retrocede un 1,07%.",
-    "importancia": 4
-   },
-   {
-    "titulo": "Fuerte avance en bolsas europeas mientras Japón retrocede",
-    "texto": "Los índices europeos cierran con tono positivo, destacando el DAX alemán con un incremento del 2,11% y el IBEX 35 español con un 1,89%. En contraste, el Nikkei 225 japonés sufre una corrección del 2,02%. Los datos objetivos reflejan esta disparidad geográfica en las rentabilidades diarias de la renta variable internacional.",
+    "titulo": "Comportamiento dispar en renta variable con protagonismo de NVIDIA y SpaceX",
+    "texto": "Dentro del sector de acciones, NVIDIA destaca con una subida del 4.36% y SpaceX avanza un 3.03%, superando el umbral de movimiento del 2% diario. En contraste, otras grandes tecnológicas como Alphabet y Meta registran ligeros retrocesos diarios del -0.17% y -0.25% respectivamente. Los índices principales muestran números verdes generalizados, destacando el DAX alemán con un 1.41% y el Nasdaq 100 con un 1.22%.",
     "importancia": 3
    },
    {
-    "titulo": "Criptomonedas bajo presión con Bitcoin por debajo de los 48.000 dólares",
-    "texto": "Bitcoin cotiza en 47.270,64 dólares tras una caída diaria del 1,49%, perdiendo la cota de los 48.000 dólares en un contexto donde el indicador de sentimiento 'Fear and Greed' se sitúa en 10, reflejando 'Extreme Fear'. Los activos digitales como Ethereum y Solana también registran descensos en la jornada. Los datos de capitalización y precios muestran una continuidad en la presión vendedora mensual para este mercado.",
+    "titulo": "Recuperación en criptomonedas bajo un clima de miedo extremo",
+    "texto": "El mercado de criptoactivos registra repuntes significativos en la jornada, con Bitcoin subiendo un 3.02% hasta los 48,416.32 dólares, Ethereum un 2.74% y Solana un 2.34%. Estos movimientos se producen a pesar de que el indicador de sentimiento Fear & Greed Cripto se mantiene en un nivel muy deprimido de 13, lo que refleja un estado de 'Extreme Fear' generalizado entre los inversores del sector.",
+    "importancia": 3
+   },
+   {
+    "titulo": "Corrección en el petróleo Brent y repunte en el rendimiento de los bonos",
+    "texto": "En el mercado de materias primas, el petróleo Brent retrocede un 3.02% situándose en los 87.91 dólares, mientras que el oro avanza un 0.96% hasta los 3,653.50 dólares. Paralelamente, el rendimiento del bono estadounidense a 10 años sube un 0.34% situándose en el 5.028%. Estos datos muestran ajustes en la renta fija y la energía, mientras la volatilidad (VIX) desciende ligeramente un 0.89%.",
     "importancia": 3
    }
   ],
   "vigilar": [
-   "Evolución de los precios del petróleo Brent y WTI tras las caídas de la sesión",
-   "Comportamiento de la volatilidad (VIX) y su impacto en la renta variable",
-   "Nivel de soporte de Bitcoin y el índice de miedo extremo en criptomonedas"
+   "Evolución del sector de semiconductores y las investigaciones en torno a cadenas de suministro de chips en EE. UU. y Asia.",
+   "El comportamiento del mercado de criptomonedas ante la persistencia del indicador de miedo extremo (13).",
+   "Los movimientos en el rendimiento del bono estadounidense a 10 años, que se mantiene en la cota del 5%."
   ],
   "proximos": [
-   "Decisiones de reguladores estadounidenses sobre la vacuna experimental contra el cáncer de Moderna previstas para junio del próximo año",
-   "Nuevos desarrollos en la legislación sobre exportación de chips de EE. UU. y la respuesta comercial internacional"
+   "Cierre anticipado de los mercados bursátiles en Estados Unidos a la 1:00 p.m. ET por festividad navideña.",
+   "Cierre total de los mercados estadounidenses y de diversos servicios el día de Navidad.",
+   "Plazo límite ampliado hasta el próximo 15 de enero para formalizar en firme la OPA sobre Imperial Brands."
   ],
-  "nota_riesgo": "El nivel de riesgo general se mantiene contenido pero condicionado por la alta volatilidad sectorial en tecnología y la fuerte corrección en el petróleo. El indicador de sentimiento en criptomonedas muestra un miedo extremo que aconseja prudencia."
+  "nota_riesgo": "Los indicadores de volatilidad (VIX en 15.54) reflejan calma relativa, pero el mercado cripto continúa en zona de 'Extreme Fear' (13) y los rendimientos de los bonos soberanos a 10 años operan en el entorno del 5%, sugiriendo cautela de fondo."
  },
  "posiciones": [
   {
    "symbol": "TKE.F",
    "nombre": "Take-Two Interactive",
-   "pl_pct": -12.13,
-   "resumen": "Tu posición acumula una rentabilidad negativa del 12,13% desde la compra. Los titulares de hoy mencionan que la compañía emitió órdenes de retirada ('takedowns') contra una versión no oficial de PC construida con IA y señalan que subió mientras el mercado caía, además de compararla con otros valores del sector.",
+   "pl_pct": -10.43,
+   "resumen": "Tu posición acumula una rentabilidad del -10,43% desde la compra. Las noticias de hoy abordan cuestiones variadas como sus márgenes de beneficio, opiniones de analistas sobre si es momento de comprar, advertencias por uso de IA en un PC no oficial y un reciente repunte a contracorriente del mercado, aunque ninguna de estas informaciones explica por sí sola la caída acumulada de la inversión.",
    "noticias": [
+    {
+     "titulo": "How Would You Fix Take-Two's Profit Margin?",
+     "fuente": "Yahoo Finanzas",
+     "url": "https://www.trefis.com/stock/ttwo/articles/638018/take-two-loses-money-how-would-you-fix-it/2026-12-23?.tsrc=rss",
+     "fecha": "2026-12-23T19:48:39+00:00"
+    },
+    {
+     "titulo": "Jim Cramer on 4 Stocks to Buy and 1 to Avoid After the Fed Hike",
+     "fuente": "Yahoo Finanzas",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-4-stocks-buy-151458186.html?.tsrc=rss",
+     "fecha": "2026-12-23T15:14:58+00:00"
+    },
+    {
+     "titulo": "Wall Street Bulls Look Optimistic About Take-Two (TTWO): Should You Buy?",
+     "fuente": "Yahoo Finanzas",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-bulls-look-optimistic-133002808.html?.tsrc=rss",
+     "fecha": "2026-12-23T13:30:02+00:00"
+    },
     {
      "titulo": "Take Two Interactive Software (TTWO) Issued Takedowns Over An Unofficial AI Built PC Build",
      "fuente": "Yahoo Finanzas",
@@ -62,24 +81,6 @@
      "fuente": "Yahoo Finanzas",
      "url": "https://www.trefis.com/stock/u/articles/637677/what-next-for-unity-stock-after-the-jump/2026-12-22?.tsrc=rss",
      "fecha": "2026-12-22T20:49:37+00:00"
-    },
-    {
-     "titulo": "What Explains Monday's Move In Roblox Stock?",
-     "fuente": "Yahoo Finanzas",
-     "url": "https://www.trefis.com/stock/rblx/articles/637685/what-explains-monday-s-move-in-roblox-stock/2026-12-22?.tsrc=rss",
-     "fecha": "2026-12-22T20:43:27+00:00"
-    },
-    {
-     "titulo": "MSGM vs. TTWO: Which Stock Is the Better Value Option?",
-     "fuente": "Yahoo Finanzas",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/msgm-vs-ttwo-stock-better-154004606.html?.tsrc=rss",
-     "fecha": "2026-12-22T15:40:04+00:00"
-    },
-    {
-     "titulo": "Unity vs. Take-Two: Which Gaming Stock Is the Better Buy Right Now?",
-     "fuente": "Yahoo Finanzas",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/unity-vs-two-gaming-stock-141400812.html?.tsrc=rss",
-     "fecha": "2026-12-22T14:14:00+00:00"
     }
    ]
   }
