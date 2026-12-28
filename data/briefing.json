@@ -1,50 +1,57 @@
 {
- "actualizado": "2026-12-27T11:56:51+00:00",
+ "actualizado": "2026-12-28T14:40:56+00:00",
  "generado_con_ia": true,
  "contenido": {
-  "titular": "Jornada de tono positivo general en los índices bursátiles con descenso de la volatilidad",
-  "resumen": "Los principales índices de renta variable muestran avances moderados en la sesión, liderados por el DAX alemán y el Dow Jones. Por su parte, el índice de volatilidad VIX registra una caída significativa superior al 5% y el petróleo Brent retrocede cerca de un 3%.",
+  "titular": "Jornada de corrección bursátil y repunte de la volatilidad tras tensiones geopolíticas y restricciones en chips",
+  "resumen": "Los principales índices de EE. UU. y Asia registran descensos en una sesión marcada por el ataque de EE. UU. a Cuba y la presión regulatoria sobre los semiconductores de NVIDIA. La volatilidad (VIX) sube con fuerza y los mercados de criptomonedas y materias primas muestran caídas generalizadas.",
   "dia_tranquilo": false,
   "claves": [
    {
-    "titulo": "Avances moderados en los índices bursátiles globales",
-    "texto": "Los mercados de renta variable registran ganancias generalizadas en la sesión. El DAX alemán destaca con una subida del 1,41%, seguido por el Dow Jones con un 0,86% y el S&P 500 con un 0,71%. Estos movimientos consolidan las ganancias semanales acumuladas en la mayoría de plazas internacionales.",
-    "importancia": 3
-   },
-   {
-    "titulo": "Notable descenso de la volatilidad en los mercados",
-    "texto": "El índice VIX de volatilidad experimenta un retroceso del 5,48% en la jornada, situándose en los 14,82 puntos. Este indicador acumula caídas pronunciadas tanto en la perspectiva semanal (-27,28%) como mensual (-47,61%), lo que refleja un contexto de menor tensión percibida en los mercados financieros a corto plazo.",
+    "titulo": "Ataque de EE. UU. a Cuba y contexto geopolítico",
+    "texto": "Los datos muestran que la última semana del año arranca con un sobresalto geopolítico debido a los ataques de EE. UU. contra Cuba, un acontecimiento que sitúa a las compañías y al mercado bursátil bajo la atención de los analistas por su posible impacto. Aunque los informes señalan que la presencia de empresas internacionales en el mercado cubano es escasa, este evento coincide con descensos en los principales índices como el S&P 500 y el Nasdaq 100.",
     "importancia": 4
    },
    {
-    "titulo": "Corrección en el mercado de materias primas energéticas",
-    "texto": "El petróleo Brent destaca entre los movimientos superiores al 2% con una caída del 2,99%, situándose en los 87,94 dólares por barril. En contraste, el oro registra una subida diaria del 0,91%, alcanzando los 3.651,50 dólares por onza dentro de un comportamiento semanal mixto.",
+    "titulo": "Aumento de la volatilidad y caídas en tecnológicas",
+    "texto": "El índice de volatilidad VIX registra un notable incremento del 13.9% en la sesión, situándose en 16.88. Paralelamente, activos tecnológicos clave sufren correcciones notables, destacando NVIDIA con un descenso del 2.07% en el día. Esto ocurre en un entorno donde Singapur ha presentado cargos contra Megaspeed en un caso de desvío de chips de NVIDIA y persisten las discusiones sobre las restricciones a las exportaciones de semiconductores.",
+    "importancia": 4
+   },
+   {
+    "titulo": "Descensos en criptomonedas con miedo extremo",
+    "texto": "El mercado de activos digitales experimenta retrocesos, con Bitcoin cotizando por debajo de los 48.000 dólares (concretamente a 48.418,46 dólares, un -1.66% en el día) y Ethereum cayendo un 2.67%. La capitalización total de criptomonedas disminuye un 3.06% y el indicador Fear & Greed se mantiene en niveles de 13, reflejando una lectura de miedo extremo.",
     "importancia": 3
    },
    {
-    "titulo": "Cautela en el segmento cripto con niveles de miedo extremo",
-    "texto": "Las criptomonedas muestran ligeros repuntes diarios, con Bitcoin avanzando un 1,54% hasta los 50.057,84 dólares y Ethereum un 1,28%. A pesar de estos movimientos positivos en el día, el indicador Fear & Greed de criptomonedas se mantiene en un nivel de 16, catalogado como 'Extreme Fear'.",
-    "importancia": 2
+    "titulo": "Corrección en materias primas y comportamiento de bonos",
+    "texto": "Dentro de las materias primas, el petróleo Brent sufre una bajada del 2.68% hasta los 88.37 dólares por barril, y el oro retrocede un 1.26%. En el mercado de renta fija, el rendimiento del bono estadounidense a 10 años se sitúa en el 5.021%, registrando una ligera variación bajista diaria del 0.14%.",
+    "importancia": 3
    }
   ],
   "vigilar": [
-   "La evolución del índice de volatilidad VIX tras su fuerte caída reciente",
-   "El comportamiento de los precios del petróleo Brent ante la corrección de la sesión",
-   "El indicador Fear & Greed en el mercado de criptomonedas en niveles de miedo extremo"
+   "Evolución del índice de volatilidad VIX y su tendencia tras el repunte diario",
+   "Reacciones geopolíticas y económicas al ataque de EE. UU. a Cuba",
+   "Niveles de cotización del Bitcoin en torno a la franja de los 48.000 dólares",
+   "Desarrollos regulatorios y legales en torno a la exportación y desvío de chips de NVIDIA"
   ],
   "proximos": [
-   "Actualizaciones sobre la evolución de los tipos de interés y la curva de tipos de EE. UU.",
-   "Nuevos datos macroeconómicos sobre el mercado de deuda y rendimiento de bonos"
+   "Evolución de las políticas sobre préstamos estudiantiles y su impacto previsto para 2027",
+   "Nuevos movimientos y operaciones corporativas o salidas a bolsa de cara al ejercicio 2027"
   ],
-  "nota_riesgo": "Los indicadores de volatilidad muestran una reducción notable de la tensión a corto plazo, situando al VIX por debajo de los 15 puntos. Sin embargo, persisten contrastes significativos como el sentimiento de miedo extremo en el mercado de criptomonedas, por lo que se mantiene la necesidad de prudencia."
+  "nota_riesgo": "Los indicadores reflejan un incremento puntual del riesgo derivado de tensiones geopolíticas y correcciones en activos tecnológicos y criptoactivos. El fuerte repunte del VIX y el índice de miedo extremo en criptomonedas aconsejan mantener la cautela."
  },
  "posiciones": [
   {
    "symbol": "TKE.F",
    "nombre": "Take-Two Interactive",
-   "pl_pct": -10.43,
-   "resumen": "Tu posición acumula una rentabilidad negativa del 10,43%. Las noticias señalan que sus acciones cotizan por debajo del nivel previo al lanzamiento de GTA 6 a pesar de sus altas ventas iniciales, y mencionan retos sobre sus márgenes de beneficio y cuestiones relacionadas con la piratería y la inteligencia artificial.",
+   "pl_pct": -13.02,
+   "resumen": "Tu posición acumula una rentabilidad negativa del 13.02%. Aunque los titulares señalan que las acciones cotizan por debajo del nivel previo al lanzamiento de GTA 6 a pesar de sus millonarios ingresos iniciales, y debaten sobre sus márgenes de beneficio y el optimismo de Wall Street, las noticias no explican con claridad el origen exacto de esta caída reciente.",
    "noticias": [
+    {
+     "titulo": "The 4 Best Entertainment Stocks to Own for 2027 After a Season of Record-Breaking Hits",
+     "fuente": "Yahoo Finanzas",
+     "url": "https://www.fool.com/investing/2026/12/28/the-4-best-entertainment-stocks-to-own-for-2027-after-a-season-of-record-breaking-hits/?.tsrc=rss",
+     "fecha": "2026-12-28T11:43:02+00:00"
+    },
     {
      "titulo": "AI has created a golden age of piracy",
      "fuente": "Yahoo Finanzas",
@@ -74,12 +81,6 @@
      "fuente": "Yahoo Finanzas",
      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-bulls-look-optimistic-133002808.html?.tsrc=rss",
      "fecha": "2026-12-23T13:30:02+00:00"
-    },
-    {
-     "titulo": "Take Two Interactive Software (TTWO) Issued Takedowns Over An Unofficial AI Built PC Build",
-     "fuente": "Yahoo Finanzas",
-     "url": "https://finance.yahoo.com/technology/ai/articles/two-interactive-software-ttwo-issued-231417329.html?.tsrc=rss",
-     "fecha": "2026-12-22T23:14:17+00:00"
     }
    ]
   }

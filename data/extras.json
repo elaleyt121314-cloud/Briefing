@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-27T11:56:51+00:00",
+ "actualizado": "2026-12-28T14:40:56+00:00",
  "cripto_global": {
-  "dominancia_btc": 55.5,
-  "cap_total_usd": 1806102156463,
-  "variacion_cap_24h": -2.13
+  "dominancia_btc": 54.4,
+  "cap_total_usd": 1797379666549,
+  "variacion_cap_24h": -3.06
  },
  "fear_and_greed": {
-  "valor": 16,
+  "valor": 13,
   "texto": "Extreme Fear"
  },
  "macro": [
