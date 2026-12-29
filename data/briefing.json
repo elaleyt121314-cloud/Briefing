@@ -1,51 +1,62 @@
 {
- "actualizado": "2026-12-28T14:40:56+00:00",
+ "actualizado": "2026-12-29T13:48:53+00:00",
  "generado_con_ia": true,
  "contenido": {
-  "titular": "Jornada de corrección bursátil y repunte de la volatilidad tras tensiones geopolíticas y restricciones en chips",
-  "resumen": "Los principales índices de EE. UU. y Asia registran descensos en una sesión marcada por el ataque de EE. UU. a Cuba y la presión regulatoria sobre los semiconductores de NVIDIA. La volatilidad (VIX) sube con fuerza y los mercados de criptomonedas y materias primas muestran caídas generalizadas.",
+  "titular": "Jornada de suaves descensos bursátiles y tensión en el petróleo y los bonos",
+  "resumen": "Los principales índices de Wall Street cerraron ligeramente en negativo, mientras que el petróleo Brent experimentó un retroceso destacado superior al 2%. La rentabilidad del bono estadounidense a 10 años superó la cota del 5% y el VIX reflejó un repunte de la volatilidad, en un contexto marcado por la cautela ante los retos macroeconómicos de cara a 2027.",
   "dia_tranquilo": false,
   "claves": [
    {
-    "titulo": "Ataque de EE. UU. a Cuba y contexto geopolítico",
-    "texto": "Los datos muestran que la última semana del año arranca con un sobresalto geopolítico debido a los ataques de EE. UU. contra Cuba, un acontecimiento que sitúa a las compañías y al mercado bursátil bajo la atención de los analistas por su posible impacto. Aunque los informes señalan que la presencia de empresas internacionales en el mercado cubano es escasa, este evento coincide con descensos en los principales índices como el S&P 500 y el Nasdaq 100.",
+    "titulo": "El bono a 10 años en EE. UU. supera el 5%",
+    "texto": "El rendimiento del bono estadounidense a 10 años se sitúa en el 5,06% tras registrar una subida del 0,48% en la jornada. Este movimiento se produce en un escenario donde las subastas de deuda débil y el peso de los déficits públicos presionan a los mercados globales de renta fija. Esta rentabilidad elevada plantea interrogantes sobre el coste de financiación y su impacto económico general.",
     "importancia": 4
    },
    {
-    "titulo": "Aumento de la volatilidad y caídas en tecnológicas",
-    "texto": "El índice de volatilidad VIX registra un notable incremento del 13.9% en la sesión, situándose en 16.88. Paralelamente, activos tecnológicos clave sufren correcciones notables, destacando NVIDIA con un descenso del 2.07% en el día. Esto ocurre en un entorno donde Singapur ha presentado cargos contra Megaspeed en un caso de desvío de chips de NVIDIA y persisten las discusiones sobre las restricciones a las exportaciones de semiconductores.",
-    "importancia": 4
-   },
-   {
-    "titulo": "Descensos en criptomonedas con miedo extremo",
-    "texto": "El mercado de activos digitales experimenta retrocesos, con Bitcoin cotizando por debajo de los 48.000 dólares (concretamente a 48.418,46 dólares, un -1.66% en el día) y Ethereum cayendo un 2.67%. La capitalización total de criptomonedas disminuye un 3.06% y el indicador Fear & Greed se mantiene en niveles de 13, reflejando una lectura de miedo extremo.",
+    "titulo": "Caída destacada en el precio del petróleo Brent",
+    "texto": "El petróleo Brent ha registrado un descenso del 2,35% en el día, situándose en los 88,03 dólares por barril, arrastrando un descenso mensual cercano al 7,76%. Este movimiento bajista en la materia prima contrasta con la estabilidad relativa del WTI y podría reflejar dinámicas de menor demanda o ajustes de inventarios según los datos de la sesión.",
     "importancia": 3
    },
    {
-    "titulo": "Corrección en materias primas y comportamiento de bonos",
-    "texto": "Dentro de las materias primas, el petróleo Brent sufre una bajada del 2.68% hasta los 88.37 dólares por barril, y el oro retrocede un 1.26%. En el mercado de renta fija, el rendimiento del bono estadounidense a 10 años se sitúa en el 5.021%, registrando una ligera variación bajista diaria del 0.14%.",
+    "titulo": "Descenso moderado en los índices bursátiles principales",
+    "texto": "Los principales índices de EE. UU. cerraron en negativo con ligeros retrocesos: el S&P 500 cedió un 0,16%, el Nasdaq 100 un 0,28% y el Dow Jones un 0,11%. Por el contrario, los selectivos europeos como el DAX y el IBEX 35 mostraron una variación casi plana con un sesgo ligeramente positivo, reflejando comportamientos divergentes entre regiones.",
+    "importancia": 3
+   },
+   {
+    "titulo": "Aumento de la volatilidad y mercado cripto a la baja",
+    "texto": "El índice de volatilidad VIX subió un 2,40% hasta los 15,8 puntos. Paralelamente, el mercado de criptomonedas registró descensos generalizados, con el Bitcoin retrocediendo hasta los 48.181,74 dólares (-1,60%) y el indicador Fear and Greed de cripto manteniéndose en una situación de 'Extreme Fear' con un valor de 12.",
     "importancia": 3
    }
   ],
   "vigilar": [
-   "Evolución del índice de volatilidad VIX y su tendencia tras el repunte diario",
-   "Reacciones geopolíticas y económicas al ataque de EE. UU. a Cuba",
-   "Niveles de cotización del Bitcoin en torno a la franja de los 48.000 dólares",
-   "Desarrollos regulatorios y legales en torno a la exportación y desvío de chips de NVIDIA"
+   "La evolución del rendimiento del bono estadounidense a 10 años por encima del umbral del 5%.",
+   "El comportamiento del petróleo Brent tras la caída superior al 2% de la sesión.",
+   "El nivel del índice VIX y su impacto en la volatilidad general de las bolsas."
   ],
   "proximos": [
-   "Evolución de las políticas sobre préstamos estudiantiles y su impacto previsto para 2027",
-   "Nuevos movimientos y operaciones corporativas o salidas a bolsa de cara al ejercicio 2027"
+   "Perspectivas y previsiones de mercado para el año 2027 de cara al cierre de ejercicio.",
+   "Posibles nuevas salidas a bolsa (IPOs) tecnológicas de cara al próximo año."
   ],
-  "nota_riesgo": "Los indicadores reflejan un incremento puntual del riesgo derivado de tensiones geopolíticas y correcciones en activos tecnológicos y criptoactivos. El fuerte repunte del VIX y el índice de miedo extremo en criptomonedas aconsejan mantener la cautela."
+  "nota_riesgo": "El nivel de riesgo moderado-alto se ve reflejado en unos rendimientos de deuda a largo plazo por encima del 5% y un sentimiento de 'Extreme Fear' en el sector cripto, lo que contrasta con una volatilidad bursátil (VIX) contenida pero en ligero ascenso."
  },
  "posiciones": [
   {
    "symbol": "TKE.F",
    "nombre": "Take-Two Interactive",
-   "pl_pct": -13.02,
-   "resumen": "Tu posición acumula una rentabilidad negativa del 13.02%. Aunque los titulares señalan que las acciones cotizan por debajo del nivel previo al lanzamiento de GTA 6 a pesar de sus millonarios ingresos iniciales, y debaten sobre sus márgenes de beneficio y el optimismo de Wall Street, las noticias no explican con claridad el origen exacto de esta caída reciente.",
+   "pl_pct": -12.8,
+   "resumen": "Tu posición acumula una rentabilidad del -12,8%. Los titulares de hoy analizan su potencial de subida, sus márgenes de beneficio y destacan un dato curioso: la acción cotiza por debajo del nivel previo al lanzamiento de GTA 6, a pesar de haber ingresado 3.790 millones de dólares en su primer día.",
    "noticias": [
+    {
+     "titulo": "Roblox Stock's Run Was Hiding In Plain Sight",
+     "fuente": "Yahoo Finanzas",
+     "url": "https://www.trefis.com/stock/rblx/articles/639135/roblox-stock-s-run-was-hiding-in-plain-sight/2026-12-28?.tsrc=rss",
+     "fecha": "2026-12-28T19:22:09+00:00"
+    },
+    {
+     "titulo": "Can Take-Two (TTWO) Stock Jump 30%?",
+     "fuente": "Yahoo Finanzas",
+     "url": "https://www.trefis.com/stock/ttwo/articles/638924/can-take-two-ttwo-stock-jump-30/2026-12-28?.tsrc=rss",
+     "fecha": "2026-12-28T16:55:47+00:00"
+    },
     {
      "titulo": "The 4 Best Entertainment Stocks to Own for 2027 After a Season of Record-Breaking Hits",
      "fuente": "Yahoo Finanzas",
@@ -69,18 +80,6 @@
      "fuente": "Yahoo Finanzas",
      "url": "https://www.trefis.com/stock/ttwo/articles/638018/take-two-loses-money-how-would-you-fix-it/2026-12-23?.tsrc=rss",
      "fecha": "2026-12-23T19:48:39+00:00"
-    },
-    {
-     "titulo": "Jim Cramer on 4 Stocks to Buy and 1 to Avoid After the Fed Hike",
-     "fuente": "Yahoo Finanzas",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-4-stocks-buy-151458186.html?.tsrc=rss",
-     "fecha": "2026-12-23T15:14:58+00:00"
-    },
-    {
-     "titulo": "Wall Street Bulls Look Optimistic About Take-Two (TTWO): Should You Buy?",
-     "fuente": "Yahoo Finanzas",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-bulls-look-optimistic-133002808.html?.tsrc=rss",
-     "fecha": "2026-12-23T13:30:02+00:00"
     }
    ]
   }
