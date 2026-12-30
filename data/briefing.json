@@ -1,50 +1,69 @@
 {
- "actualizado": "2026-12-29T13:48:53+00:00",
+ "actualizado": "2026-12-30T13:00:22+00:00",
  "generado_con_ia": true,
  "contenido": {
-  "titular": "Jornada de suaves descensos bursátiles y tensión en el petróleo y los bonos",
-  "resumen": "Los principales índices de Wall Street cerraron ligeramente en negativo, mientras que el petróleo Brent experimentó un retroceso destacado superior al 2%. La rentabilidad del bono estadounidense a 10 años superó la cota del 5% y el VIX reflejó un repunte de la volatilidad, en un contexto marcado por la cautela ante los retos macroeconómicos de cara a 2027.",
+  "titular": "Correcciones moderadas en la renta variable y fuerte descenso en el petróleo",
+  "resumen": "Los principales índices bursátiles cerraron la sesión con ligeros descensos, destacando la caída del Nasdaq 100 y descensos más acusados en las materias primas energéticas. El petróleo Brent y el WTI sufrieron caídas notables superiores al 2% y 4% respectivamente. Por su parte, el mercado cripto muestra un sentimiento de miedo extremo según el índice Fear and Greed.",
   "dia_tranquilo": false,
   "claves": [
    {
-    "titulo": "El bono a 10 años en EE. UU. supera el 5%",
-    "texto": "El rendimiento del bono estadounidense a 10 años se sitúa en el 5,06% tras registrar una subida del 0,48% en la jornada. Este movimiento se produce en un escenario donde las subastas de deuda débil y el peso de los déficits públicos presionan a los mercados globales de renta fija. Esta rentabilidad elevada plantea interrogantes sobre el coste de financiación y su impacto económico general.",
+    "titulo": "Fuerte retroceso en el petróleo Brent y WTI",
+    "texto": "Los precios del petróleo sufrieron caídas destacadas en la sesión, con el Petróleo Brent cediendo un 4.71% hasta los 85.16 dólares y el WTI bajando un 2.69% hasta los 76.81 dólares. Este movimiento representa una de las variaciones más acusadas de la jornada dentro de las materias primas. Los datos objetivos muestran este fuerte repliegue, aunque no se detallan causas macroeconómicas adicionales en la fuente.",
     "importancia": 4
    },
    {
-    "titulo": "Caída destacada en el precio del petróleo Brent",
-    "texto": "El petróleo Brent ha registrado un descenso del 2,35% en el día, situándose en los 88,03 dólares por barril, arrastrando un descenso mensual cercano al 7,76%. Este movimiento bajista en la materia prima contrasta con la estabilidad relativa del WTI y podría reflejar dinámicas de menor demanda o ajustes de inventarios según los datos de la sesión.",
+    "titulo": "Tono mixto a la baja en los índices de EE. UU.",
+    "texto": "Los principales selectivos norteamericanos registraron números rojos moderados. El Nasdaq 100 retrocedió un 0.60%, el S&P 500 bajó un 0.34% y el Dow Jones se mantuvo prácticamente plano con una variación del -0.05%. Estos movimientos se producen en un contexto donde los titulares recientes de Wall Street discuten la aparición de 'death crosses' en el S&P 500 y el Dow Jones.",
     "importancia": 3
    },
    {
-    "titulo": "Descenso moderado en los índices bursátiles principales",
-    "texto": "Los principales índices de EE. UU. cerraron en negativo con ligeros retrocesos: el S&P 500 cedió un 0,16%, el Nasdaq 100 un 0,28% y el Dow Jones un 0,11%. Por el contrario, los selectivos europeos como el DAX y el IBEX 35 mostraron una variación casi plana con un sesgo ligeramente positivo, reflejando comportamientos divergentes entre regiones.",
-    "importancia": 3
-   },
-   {
-    "titulo": "Aumento de la volatilidad y mercado cripto a la baja",
-    "texto": "El índice de volatilidad VIX subió un 2,40% hasta los 15,8 puntos. Paralelamente, el mercado de criptomonedas registró descensos generalizados, con el Bitcoin retrocediendo hasta los 48.181,74 dólares (-1,60%) y el indicador Fear and Greed de cripto manteniéndose en una situación de 'Extreme Fear' con un valor de 12.",
+    "titulo": "Sentimiento de miedo extremo en criptomonedas a pesar de rebotes puntuales",
+    "texto": "El indicador Fear and Greed de criptomonedas se sitúa en 10, reflejando una situación de 'Extreme Fear'. A pesar de este contexto de cautela extrema, activos como Ethereum registraron un incremento diario del 2.57% (hasta 1,575.72 dólares) y Bitcoin avanzó un 1.18% (hasta 48,600.40 dólares). La capitalización total del mercado cripto se sitúa en 1.77 billones de dólares.",
     "importancia": 3
    }
   ],
   "vigilar": [
-   "La evolución del rendimiento del bono estadounidense a 10 años por encima del umbral del 5%.",
-   "El comportamiento del petróleo Brent tras la caída superior al 2% de la sesión.",
-   "El nivel del índice VIX y su impacto en la volatilidad general de las bolsas."
+   "Evolución de los precios del petróleo Brent y WTI tras las caídas recientes",
+   "Comportamiento de los índices S&P 500 y Dow Jones ante los avisos técnicos de 'death crosses'",
+   "Indicador de miedo extremo (Fear and Greed) en el mercado de criptomonedas"
   ],
   "proximos": [
-   "Perspectivas y previsiones de mercado para el año 2027 de cara al cierre de ejercicio.",
-   "Posibles nuevas salidas a bolsa (IPOs) tecnológicas de cara al próximo año."
+   "Decisiones y perspectivas de la Reserva Federal (Fed) sobre tipos de interés para 2027",
+   "Nuevas regulaciones y audiencias sobre seguridad en inteligencia artificial con el Congreso de EE. UU."
   ],
-  "nota_riesgo": "El nivel de riesgo moderado-alto se ve reflejado en unos rendimientos de deuda a largo plazo por encima del 5% y un sentimiento de 'Extreme Fear' en el sector cripto, lo que contrasta con una volatilidad bursátil (VIX) contenida pero en ligero ascenso."
+  "nota_riesgo": "El nivel de riesgo general se mantiene contenido pero con señales de atención, reflejado en un índice de volatilidad VIX en 15.56 y un marcado pesimismo en el sentimiento cripto, combinado con descensos en la renta variable."
  },
  "posiciones": [
   {
    "symbol": "TKE.F",
    "nombre": "Take-Two Interactive",
-   "pl_pct": -12.8,
-   "resumen": "Tu posición acumula una rentabilidad del -12,8%. Los titulares de hoy analizan su potencial de subida, sus márgenes de beneficio y destacan un dato curioso: la acción cotiza por debajo del nivel previo al lanzamiento de GTA 6, a pesar de haber ingresado 3.790 millones de dólares en su primer día.",
+   "pl_pct": -13.29,
+   "resumen": "Tu posición acumula una rentabilidad del -13,29%. Las noticias actuales debaten sobre si la gran expectación en torno a GTA VI se traducirá en un flujo de caja real y un crecimiento sostenible de los ingresos, mientras analizan la preocupación en torno a su último trimestre y si la acción tiene potencial de repunte.",
    "noticias": [
+    {
+     "titulo": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
+     "fuente": "Yahoo Finanzas",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html?.tsrc=rss",
+     "fecha": "2026-12-29T21:39:00+00:00"
+    },
+    {
+     "titulo": "Should Take-Two Stock Investors Worry About Its Latest Quarter?",
+     "fuente": "Yahoo Finanzas",
+     "url": "https://www.trefis.com/stock/ttwo/articles/639774/should-take-two-stock-investors-worry-about-its-latest-quarter/2026-12-29?.tsrc=rss",
+     "fecha": "2026-12-29T17:11:52+00:00"
+    },
+    {
+     "titulo": "GTA VI Hype vs. Real Cash Flow: Own Take-Two Interactive or Hide in Visa’s Tollbooth?",
+     "fuente": "Yahoo Finanzas",
+     "url": "https://247wallst.com/investing/2026/12/29/gta-vi-hype-vs-real-cash-flow-own-take-two-interactive-or-hide-in-visas-tollbooth/?.tsrc=rss",
+     "fecha": "2026-12-29T13:43:42+00:00"
+    },
+    {
+     "titulo": "Take-Two's GTA VI Bet: Can It Drive Sustainable Revenue Growth?",
+     "fuente": "Yahoo Finanzas",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/twos-gta-vi-bet-drive-132400973.html?.tsrc=rss",
+     "fecha": "2026-12-29T13:24:00+00:00"
+    },
     {
      "titulo": "Roblox Stock's Run Was Hiding In Plain Sight",
      "fuente": "Yahoo Finanzas",
@@ -56,30 +75,6 @@
      "fuente": "Yahoo Finanzas",
      "url": "https://www.trefis.com/stock/ttwo/articles/638924/can-take-two-ttwo-stock-jump-30/2026-12-28?.tsrc=rss",
      "fecha": "2026-12-28T16:55:47+00:00"
-    },
-    {
-     "titulo": "The 4 Best Entertainment Stocks to Own for 2027 After a Season of Record-Breaking Hits",
-     "fuente": "Yahoo Finanzas",
-     "url": "https://www.fool.com/investing/2026/12/28/the-4-best-entertainment-stocks-to-own-for-2027-after-a-season-of-record-breaking-hits/?.tsrc=rss",
-     "fecha": "2026-12-28T11:43:02+00:00"
-    },
-    {
-     "titulo": "AI has created a golden age of piracy",
-     "fuente": "Yahoo Finanzas",
-     "url": "https://uk.finance.yahoo.com/news/ai-created-golden-age-piracy-100000181.html?.tsrc=rss",
-     "fecha": "2026-12-26T10:00:00+00:00"
-    },
-    {
-     "titulo": "Take-Two Stock Is Lower Than the Day Before GTA 6 Launch Despite It Making $3.79 Billion on Day One",
-     "fuente": "Yahoo Finanzas",
-     "url": "https://247wallst.com/investing/2026/12/25/take-two-stock-is-lower-than-the-day-before-gta-6-launch-despite-it-making-3-79-billion-on-day-one/?.tsrc=rss",
-     "fecha": "2026-12-25T16:57:44+00:00"
-    },
-    {
-     "titulo": "How Would You Fix Take-Two's Profit Margin?",
-     "fuente": "Yahoo Finanzas",
-     "url": "https://www.trefis.com/stock/ttwo/articles/638018/take-two-loses-money-how-would-you-fix-it/2026-12-23?.tsrc=rss",
-     "fecha": "2026-12-23T19:48:39+00:00"
     }
    ]
   }
