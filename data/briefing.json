@@ -1,51 +1,68 @@
 {
- "actualizado": "2026-12-31T13:20:28+00:00",
+ "actualizado": "2027-01-01T13:51:15+00:00",
  "generado_con_ia": true,
  "contenido": {
-  "titular": "Cierre de año bursátil a la baja en EE.UU. con repunte del petróleo y presión en la volatilidad",
-  "resumen": "Los principales índices norteamericanos despiden el año con descensos moderados, encabezados por caídas en tecnológicas pesadas. Paralelamente, los precios del crudo registran fuertes subidas debido a noticias geopolíticas, y el índice de volatilidad VIX experimenta un repunte notable.",
+  "titular": "Arranca 2027 con caídas bursátiles en EE.UU., repunte del petróleo por tensiones con Irán y alza en la volatilidad",
+  "resumen": "Los principales índices de EE.UU. como el S&P 500 y el Nasdaq 100 han registrado descensos en la primera sesión del año, acompañados por un marcado incremento en la volatilidad (VIX) y en el rendimiento del bono a 10 años. Por su parte, el petróleo Brent y WTI han repuntado con fuerza debido a las noticias sobre posibles ataques relacionados con Irán, mientras que las criptomonedas muestran un sentimiento de miedo extremo a pesar de subidas puntuales.",
   "dia_tranquilo": false,
   "claves": [
    {
-    "titulo": "Caídas en los índices de EE.UU. y presión en tecnológicas",
-    "texto": "El S&P 500 retrocede un 0,84% y el Dow Jones cede un 0,98% en la última jornada del año. Acciones destacadas como NVIDIA (-2,46%) y Meta (-2,34%) sufren recortes notables, afectando al sentimiento general de los inversores en renta variable estadounidense.",
-    "importancia": 4
-   },
-   {
-    "titulo": "Fuerte repunte en los precios del petróleo",
-    "texto": "Los precios del crudo experimentan un acelerón importante, con el Petróleo WTI disparándose un 5,70% y el Brent subiendo un 2,30%. Según los titulares recientes, este movimiento responde al temor de los inversores ante una posible escalada y ataques de EE.UU. a Irán.",
+    "titulo": "Repunte notable del petróleo por la situación en Irán",
+    "texto": "Los precios del petróleo Brent (subiendo un 3.71%) y WTI (un 5.61%) han registrado incrementos muy significativos en la jornada. Según los datos y titulares recientes, este movimiento responde al impacto de las informaciones sobre que el presidente Trump está considerando una reanudación de los ataques, recordando el peaje económico de la guerra con Irán. Este repunte afecta directamente a los costes energéticos globales y al sector de materias primas.",
     "importancia": 5
    },
    {
-    "titulo": "Aumento de la volatilidad y rendimiento de los bonos",
-    "texto": "El índice de volatilidad VIX sube un 7,31% hasta situarse en los 18,05 puntos, reflejando un incremento de la cautela en el mercado. En el mercado de deuda, el rendimiento del bono estadounidense a 10 años se mantiene elevado en torno al 5,056%.",
+    "titulo": "Corrección en las bolsas de EE.UU. y repunte de la volatilidad",
+    "texto": "Los índices estadounidenses han iniciado el año en negativo, con el S&P 500 cayendo un 0.90% y el Nasdaq 100 un 1.06%, lastrados también por valores tecnológicos como NVIDIA. En paralelo, el indicador de volatilidad VIX ha repuntado un 5.17% hasta los 17.69 puntos, y el rendimiento del bono estadounidense a 10 años ha avanzado un 2.85% situándose en el 5.2%. Esto refleja una mayor cautela en los mercados de renta variable y de deuda soberana.",
     "importancia": 4
    },
    {
-    "titulo": "Comportamiento mixto en criptomonedas y máxima cautela",
-    "texto": "Mientras el mercado tradicional corrige, activos criptográficos como Ethereum (+2,44%) y Solana (+3,22%) registran avances diarios, aunque el indicador 'Fear and Greed' de criptomonedas permanece en 'Extreme Fear' con un valor de 19.",
+    "titulo": "Escalada comercial tras el aumento de aranceles de EE.UU. a Canadá",
+    "texto": "Los titulares económicos señalan que el presidente Trump ha elevado los aranceles a los automóviles estadounidenses procedentes de Canadá, avivando una guerra comercial y provocando una respuesta desafiante por parte canadiense. Los datos muestran que esto podría alterar el sector de automoción en Norteamérica, afectando a la estabilidad transfronteriza y a los activos industriales vinculados a la región.",
+    "importancia": 4
+   },
+   {
+    "titulo": "Miedo extremo en el mercado cripto pese a leves rebotes",
+    "texto": "El índice de miedo y codicia (Fear and Greed) para las criptomonedas se sitúa en 19 puntos, lo que denota una situación de 'Extreme Fear' (miedo extremo). Aunque activos como Ethereum (1.5%) o Solana (2.06%) muestran subidas en el día, la capitalización total de mercado ha registrado una variación negativa del 4.59% en 24 horas, evidenciando que la prudencia domina entre los inversores de activos digitales.",
     "importancia": 3
    }
   ],
   "vigilar": [
-   "Evolución de los precios del petróleo ante la tensión geopolítica entre EE.UU. e Irán",
-   "Niveles de volatilidad en el índice VIX tras el repunte de cierre de año",
-   "Rendimiento de los bonos soberanos estadounidenses y su impacto en las valoraciones de mercado"
+   "La evolución de los precios del petróleo Brent y WTI ante posibles novedades geopolíticas sobre Irán.",
+   "El comportamiento del índice de volatilidad VIX y el rendimiento del bono estadounidense a 10 años (en el 5.2%).",
+   "Los desarrollos en torno a la escalada de aranceles comerciales entre Estados Unidos y Canadá."
   ],
   "proximos": [
-   "Evolución de los valores tecnológicos y estrategias de inversión para el año 2027",
-   "Impacto de la legislación sobre la prohibición de vehículos chinos en EE.UU. durante los próximos 15 años",
-   "Actualizaciones sobre la política arancelaria y comercial de EE.UU., incluyendo los posibles gravámenes a jets de Brasil"
+   "Nuevos datos o declaraciones oficiales sobre la política arancelaria de EE.UU. hacia Canadá.",
+   "Actualizaciones sobre la situación geopolítica en Oriente Medio y su repercusión en el suministro energético."
   ],
-  "nota_riesgo": "El nivel de riesgo general se eleva ligeramente al cierre de año, reflejado en el aumento del 7,31% del VIX y el temor geopolítico que impulsa al petróleo. Conviene mantener la calma y observar cómo se reabren los mercados en el próximo periodo."
+  "nota_riesgo": "El nivel de riesgo general se eleva debido al repunte de la volatilidad (VIX en 17.69), la tensión geopolítica que impulsa el crudo y el aumento en las rentabilidades de los bonos. Conviene mantener la calma y observar la persistencia de estos movimientos sin ceder a reacciones precipitadas."
  },
  "posiciones": [
   {
    "symbol": "TKE.F",
    "nombre": "Take-Two Interactive",
    "pl_pct": -13.29,
-   "resumen": "Tu posición acumula una rentabilidad negativa del 13,29%. Las noticias de hoy debaten sobre si la valoración ya descuenta el lanzamiento de GTA VI, si su guía es demasiado prudente y si hay motivos para preocuparse tras su último trimestre.",
+   "resumen": "Tu posición acumula una caída del 13,29% y hoy se menciona que el valor retrocede más que el mercado general mientras se espera la publicación de resultados. Los titulares debaten sobre la valoración actual tras el lanzamiento de GTA VI y si la previsión de la compañía es demasiado cauta, aunque señalan que las ventas del juego no decidirán por sí solas el rumbo de la acción.",
    "noticias": [
+    {
+     "titulo": "Grand Theft Auto VI Sales Won't Decide Take-Two Stock",
+     "fuente": "Yahoo Finanzas",
+     "url": "https://www.trefis.com/stock/ttwo/articles/640261/grand-theft-auto-vi-sales-won-t-decide-take-two-stock/2026-12-31?.tsrc=rss",
+     "fecha": "2027-01-01T13:00:28+00:00"
+    },
+    {
+     "titulo": "How Much Further Could Take-Two Stock Fall?",
+     "fuente": "Yahoo Finanzas",
+     "url": "https://www.trefis.com/stock/ttwo/articles/640645/how-much-further-could-take-two-stock-fall/2026-12-31?.tsrc=rss",
+     "fecha": "2027-01-01T12:32:43+00:00"
+    },
+    {
+     "titulo": "What You Need To Know Ahead of Take-Two Interactive’s Earnings Release",
+     "fuente": "Yahoo Finanzas",
+     "url": "https://www.barchart.com/story/news/9491485/what-you-need-to-know-ahead-of-take-two-interactives-earnings-release?.tsrc=rss",
+     "fecha": "2026-12-31T11:52:58+00:00"
+    },
     {
      "titulo": "Take-Two Interactive (TTWO) Dips More Than Broader Market: What You Should Know",
      "fuente": "Yahoo Finanzas",
@@ -63,24 +80,6 @@
      "fuente": "Yahoo Finanzas",
      "url": "https://www.tikr.com/blog/gta-6-take-two-stock-guidance?ref=yahoofinance&tlnk=yf-261230-f36fjfv6&.tsrc=rss",
      "fecha": "2026-12-30T10:04:53+00:00"
-    },
-    {
-     "titulo": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
-     "fuente": "Yahoo Finanzas",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html?.tsrc=rss",
-     "fecha": "2026-12-29T21:39:00+00:00"
-    },
-    {
-     "titulo": "Should Take-Two Stock Investors Worry About Its Latest Quarter?",
-     "fuente": "Yahoo Finanzas",
-     "url": "https://www.trefis.com/stock/ttwo/articles/639774/should-take-two-stock-investors-worry-about-its-latest-quarter/2026-12-29?.tsrc=rss",
-     "fecha": "2026-12-29T17:11:52+00:00"
-    },
-    {
-     "titulo": "GTA VI Hype vs. Real Cash Flow: Own Take-Two Interactive or Hide in Visa’s Tollbooth?",
-     "fuente": "Yahoo Finanzas",
-     "url": "https://247wallst.com/investing/2026/12/29/gta-vi-hype-vs-real-cash-flow-own-take-two-interactive-or-hide-in-visas-tollbooth/?.tsrc=rss",
-     "fecha": "2026-12-29T13:43:42+00:00"
     }
    ]
   }

@@ -1,19 +1,159 @@
 {
- "actualizado": "2026-12-31T13:20:28+00:00",
+ "actualizado": "2027-01-01T13:51:15+00:00",
  "items": [
+  {
+   "titulo": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
+   "resumen": "“I don’t like the idea of him being retired while I’m still working.”",
+   "fuente": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+   "fecha": "2027-01-01T13:15:00+00:00"
+  },
+  {
+   "titulo": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+   "resumen": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
+   "fuente": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+   "fecha": "2027-01-01T12:16:00+00:00"
+  },
   {
    "titulo": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
    "resumen": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
    "fuente": "MarketWatch",
    "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "fecha": "2026-12-31T13:15:00+00:00"
+   "fecha": "2027-01-01T12:15:00+00:00"
   },
   {
-   "titulo": "My financial planner is targeting a 12% return in my 60s. Is that realistic?",
-   "resumen": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
+   "titulo": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+   "resumen": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
    "fuente": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-   "fecha": "2026-12-31T13:15:00+00:00"
+   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+   "fecha": "2027-01-01T11:30:00+00:00"
+  },
+  {
+   "titulo": "2027 arranca con los bancos en soportes",
+   "resumen": "Los movimientos en los mercados son sectoriales, para lo bueno y para lo malo, suben y bajan a la vez.&nbsp;<a href=\"https://www.expansion.com/mercados/2027/01/01/2027-arranca-bancos-soportes.html\">Leer</a><img alt=\"\" src=\"http://secure-uk.imrworldwide.com/cgi-bin/m?cid=es-widgetueditorial&amp;cg=rss-expansion&amp;ci=es-widgetueditorial&amp;si=https://www.expansion.com/rss/mercados.xml\" />",
+   "fuente": "Expansión Mercados",
+   "url": "https://www.expansion.com/mercados/2027/01/01/2027-arranca-bancos-soportes.html",
+   "fecha": "2027-01-01T11:03:01+00:00"
+  },
+  {
+   "titulo": "Energy bills rise for millions as price cap jumps by 26%",
+   "resumen": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+   "fuente": "BBC Negocios",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2027-01-01T10:43:50+00:00"
+  },
+  {
+   "titulo": "Trump’s Ban on Payments to Somalia May Backfire",
+   "resumen": "Squelching legal channels only drives money transfers underground, potentially strengthening terrorist groups rather than weakening them, aid experts say.",
+   "fuente": "NYT Economía",
+   "url": "https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html",
+   "fecha": "2027-01-01T10:02:01+00:00"
+  },
+  {
+   "titulo": "Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.",
+   "resumen": "Superhero sequels, breakout originals and demand for premium screenings lifted North American ticket sales 20 percent in 2026, to $10.6 billion.",
+   "fuente": "NYT Negocios",
+   "url": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
+   "fecha": "2027-01-01T10:01:46+00:00"
+  },
+  {
+   "titulo": "The Coming Collision Between Congress’s Wish List and Social Security",
+   "resumen": "Incoming Democrats have lots of ambitious ideas for expanding health care. Enacting them will be tough without squeezing the elderly.",
+   "fuente": "NYT Negocios",
+   "url": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html",
+   "fecha": "2027-01-01T10:00:45+00:00"
+  },
+  {
+   "titulo": "Australia’s Economy Is Faltering and Fears of Recession Are Growing",
+   "resumen": "Persistent inflation, high interest rates and falling property prices are straining Australian businesses and households, with more pain expected.",
+   "fuente": "NYT Negocios",
+   "url": "https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html",
+   "fecha": "2027-01-01T05:00:25+00:00"
+  },
+  {
+   "titulo": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "resumen": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+   "fuente": "BBC Negocios",
+   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2027-01-01T04:10:27+00:00"
+  },
+  {
+   "titulo": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+   "resumen": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
+   "fuente": "NYT Negocios",
+   "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+   "fecha": "2027-01-01T02:39:54+00:00"
+  },
+  {
+   "titulo": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+   "resumen": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
+   "fuente": "NYT Negocios",
+   "url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
+   "fecha": "2027-01-01T01:39:05+00:00"
+  },
+  {
+   "titulo": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+   "resumen": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
+   "fuente": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+   "fecha": "2026-12-31T23:07:00+00:00"
+  },
+  {
+   "titulo": "Stock Investors Survived 2026, but Few of Their Early Assumptions Did",
+   "resumen": "The S&amp;P 500 closed the year up 6.1 percent after nearly ending in the red two weeks ago as doubts about the A.I. trade intensified.",
+   "fuente": "NYT Negocios",
+   "url": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
+   "fecha": "2026-12-31T21:08:20+00:00"
+  },
+  {
+   "titulo": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
+   "resumen": "Reports that President Trump is considering a resumption of attacks have jolted oil traders.",
+   "fuente": "NYT Negocios",
+   "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
+   "fecha": "2026-12-31T21:06:10+00:00"
+  },
+  {
+   "titulo": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
+   "resumen": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
+   "fuente": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
+   "fecha": "2026-12-31T20:59:00+00:00"
+  },
+  {
+   "titulo": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+   "resumen": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.",
+   "fuente": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+   "fecha": "2026-12-31T20:35:00+00:00"
+  },
+  {
+   "titulo": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+   "resumen": "2026 was supposed to be a reset for the housing market. It wasn’t.",
+   "fuente": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+   "fecha": "2026-12-31T19:21:00+00:00"
+  },
+  {
+   "titulo": "A Boom in Weight Loss Drugs Has U.S. Factories Humming",
+   "resumen": "Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.",
+   "fuente": "NYT Economía",
+   "url": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html",
+   "fecha": "2026-12-31T16:06:22+00:00"
+  },
+  {
+   "titulo": "Las mejores y peores inversiones de 2026",
+   "resumen": "Los mercados despiden un 2026 positivo para la Bolsa, a pesar de todas las turbulencias desatadas por las subidas de tipos, la geopolítica y la volatilidad extrema en las inversiones ligadas a la IA. El dólar y el petróleo han brillado en un año aciago para las criptomonedas y los metales preciosos.&nbsp;<a href=\"https://www.expansion.com/mercados/2026/12/31/mejores-peores-inversiones-2026.html\">L",
+   "fuente": "Expansión Mercados",
+   "url": "https://www.expansion.com/mercados/2026/12/31/mejores-peores-inversiones-2026.html",
+   "fecha": "2026-12-31T15:45:35+00:00"
+  },
+  {
+   "titulo": "Why has the US banned Chinese cars?",
+   "resumen": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+   "fuente": "BBC Negocios",
+   "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-31T15:16:36+00:00"
   },
   {
    "titulo": "El Euríbor despide el año en el 3,335%, su nivel más alto desde julio de 2024",
@@ -21,48 +161,6 @@
    "fuente": "Expansión Mercados",
    "url": "https://www.expansion.com/mercados/euribor/2026/12/31/euribor-despide-ano-3-335-nivel-alto-julio-2024.html",
    "fecha": "2026-12-31T13:11:38+00:00"
-  },
-  {
-   "titulo": "The unlikely driver of value stocks’ dramatic outperformance this year",
-   "resumen": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000.",
-   "fuente": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
-   "fecha": "2026-12-31T12:48:00+00:00"
-  },
-  {
-   "titulo": "Forget the ‘death cross.’ The stock market just flashed a buy signal.",
-   "resumen": "Why I’m buying overlooked companies that benefit from AI-powered trading",
-   "fuente": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/forget-the-death-cross-the-stock-market-just-flashed-a-buy-signal-dc52bb7e?mod=mw_rss_topstories",
-   "fecha": "2026-12-31T12:31:00+00:00"
-  },
-  {
-   "titulo": "Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish.",
-   "resumen": "Two questions to take into the new year: How did stocks get cheaper without falling? And what do you make of a 10-year Treasury yielding 5% at the end of year?",
-   "fuente": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/wall-streets-21-favorite-stocks-for-2027-include-one-down-47-this-year-plus-a-warren-buffett-moment-well-cherish-bbbaaa14?mod=mw_rss_topstories",
-   "fecha": "2026-12-31T12:31:00+00:00"
-  },
-  {
-   "titulo": "After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027",
-   "resumen": "Even after a brutal second half of 2026, Micron’s stock has still more than doubled this year as AI-driven demand for memory has outstripped supply. But can that supply shortage last?",
-   "fuente": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories",
-   "fecha": "2026-12-31T12:30:00+00:00"
-  },
-  {
-   "titulo": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-   "resumen": "“Both of my brothers have struggled with mental illness throughout their lives.”",
-   "fuente": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-   "fecha": "2026-12-31T12:15:00+00:00"
-  },
-  {
-   "titulo": "Oil Prices Jump on Prospect of U.S. Strikes on Iran",
-   "resumen": "Reports that President Trump is considering a resumption of attacks have jolted oil traders.",
-   "fuente": "NYT Negocios",
-   "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
-   "fecha": "2026-12-31T12:08:49+00:00"
   },
   {
    "titulo": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
@@ -77,34 +175,6 @@
    "fuente": "NYT Economía",
    "url": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
    "fecha": "2026-12-31T12:00:50+00:00"
-  },
-  {
-   "titulo": "Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it sounds",
-   "resumen": "Wall Street sees SpaceX as more an AI infrastructure company than a rocket-launch company — and that’s a good thing for the stock.",
-   "fuente": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1?mod=mw_rss_topstories",
-   "fecha": "2026-12-31T12:00:00+00:00"
-  },
-  {
-   "titulo": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
-   "resumen": "The measure locks China, the world’s largest auto exporter, out of the U.S. market until at least 2042.",
-   "fuente": "NYT Negocios",
-   "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
-   "fecha": "2026-12-31T10:33:41+00:00"
-  },
-  {
-   "titulo": "Stock Investors Survived 2026, but Few of Their Early Assumptions Did",
-   "resumen": "Entering the final trading day, the S&amp;P 500 is up 7 percent for the year, after nearly ending in the red two weeks ago as doubts about the A.I. trade intensified.",
-   "fuente": "NYT Negocios",
-   "url": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
-   "fecha": "2026-12-31T10:01:26+00:00"
-  },
-  {
-   "titulo": "Ferrari’s Latest Testarossa: A Dream Car for the High-Octane Set",
-   "resumen": "Forty years after the Testarossa made its TV debut, on “Miami Vice,” the car is back with a turbocharged reboot (just like “Miami Vice ’85” next year).",
-   "fuente": "NYT Negocios",
-   "url": "https://www.nytimes.com/2026/12/31/business/ferraris-testarossa-miami-vice.html",
-   "fecha": "2026-12-31T10:00:54+00:00"
   },
   {
    "titulo": "Household energy bills forecast to fall in spring - but by just 1%",
@@ -140,76 +210,6 @@
    "fuente": "Expansión Mercados",
    "url": "https://www.expansion.com/mercados/2026/12/31/valores-estrella-sector-llega-2027-lanzado.html",
    "fecha": "2026-12-31T06:41:16+00:00"
-  },
-  {
-   "titulo": "Luca de Meo, Kering CEO, Apologizes for Saying Clients Were Milked ‘Like Cows’",
-   "resumen": "Luca de Meo, the head of Kering, the parent company of Gucci, said his comments “went too far,” and a spokeswoman said they had been taken out of context.",
-   "fuente": "NYT Negocios",
-   "url": "https://www.nytimes.com/2026/12/30/style/luca-de-meo-kering-gucci-customers.html",
-   "fecha": "2026-12-31T04:53:33+00:00"
-  },
-  {
-   "titulo": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
-   "resumen": "Minutes from the Federal Reserve’s December meeting showed that some policymakers supported a half-point rate increase to help bring inflation closer to the central bank’s 2 percent target.",
-   "fuente": "NYT Economía",
-   "url": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
-   "fecha": "2026-12-31T03:30:48+00:00"
-  },
-  {
-   "titulo": "China's factory activity contracts for a third straight month",
-   "resumen": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
-   "fuente": "CNBC Economía",
-   "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-   "fecha": "2026-12-31T02:42:53+00:00"
-  },
-  {
-   "titulo": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-   "resumen": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-   "fuente": "BBC Negocios",
-   "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-31T01:52:39+00:00"
-  },
-  {
-   "titulo": "Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines",
-   "resumen": "A 50-state investigation found that the companies knew of defects, but that they waited for several years before recalling 2.5 million vehicles.",
-   "fuente": "NYT Negocios",
-   "url": "https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html",
-   "fecha": "2026-12-31T01:42:44+00:00"
-  },
-  {
-   "titulo": "El mayor goleador del Ibex este 2026 tiene fuerza para subir más del 10%",
-   "resumen": "El Ibex titubea en los últimos minutos de cotización de 2026. Pero hay una compañía que sobresale sobre el resto, con un alza superior al 91% desde el inicio del ejercicio. Cuenta con el apoyo de la mayoría de los expertos que esperan que siga brillando en Bolsa el año que viene.&nbsp;<a href=\"https://www.expansion.com/inversion/2026/12/31/mayor-goleador-ibex-2026-fuerza-subir-10.html\">Leer</a><im",
-   "fuente": "Expansión Mercados",
-   "url": "https://www.expansion.com/inversion/2026/12/31/mayor-goleador-ibex-2026-fuerza-subir-10.html",
-   "fecha": "2026-12-31T00:12:07+00:00"
-  },
-  {
-   "titulo": "El año de la institucionalización de las criptomonedas",
-   "resumen": "La normativa MiCA en Europa ha ayudado a una mayor adopción de los activos digitales por parte de las grandes entidades. En Estados Unidos, los obstáculos a la legislación cripto no han frenado la adopción.&nbsp;<a href=\"https://www.expansion.com/mercados/criptomonedas/2026/12/31/ano-institucionalizacion-criptomonedas.html\">Leer</a><img alt=\"\" src=\"http://secure-uk.imrworldwide.com/cgi-bin/m?cid=e",
-   "fuente": "Expansión Mercados",
-   "url": "https://www.expansion.com/mercados/criptomonedas/2026/12/31/ano-institucionalizacion-criptomonedas.html",
-   "fecha": "2026-12-31T00:11:48+00:00"
-  },
-  {
-   "titulo": "Diez valores españoles que viven su rally navideño",
-   "resumen": "La Bolsa española avanza tímidamente en diciembre, lejos del ansiado rally navideño. Sin embargo, hay valores que sí están viviendo una escalada que ha elevado sus cotizaciones entre un 11% y un 29,71%.&nbsp;<a href=\"https://www.expansion.com/inversion/2026/12/31/diez-valores-espanoles-viven-rally-navideno.html\">Leer</a><img alt=\"\" src=\"http://secure-uk.imrworldwide.com/cgi-bin/m?cid=es-widgetuedi",
-   "fuente": "Expansión Mercados",
-   "url": "https://www.expansion.com/inversion/2026/12/31/diez-valores-espanoles-viven-rally-navideno.html",
-   "fecha": "2026-12-31T00:10:47+00:00"
-  },
-  {
-   "titulo": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-   "resumen": "Questions are being raised about Britain's energy security and the system's increasing cost.",
-   "fuente": "BBC Negocios",
-   "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-31T00:07:05+00:00"
-  },
-  {
-   "titulo": "A Boom in Weight Loss Drugs Has U.S. Factories Humming",
-   "resumen": "Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.",
-   "fuente": "NYT Economía",
-   "url": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html",
-   "fecha": "2026-12-30T18:29:29+00:00"
   }
  ]
 }
