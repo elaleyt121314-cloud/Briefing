@@ -1,49 +1,44 @@
 {
- "actualizado": "2027-01-01T13:51:15+00:00",
+ "actualizado": "2027-01-02T12:30:00+00:00",
  "generado_con_ia": true,
  "contenido": {
-  "titular": "Arranca 2027 con caídas bursátiles en EE.UU., repunte del petróleo por tensiones con Irán y alza en la volatilidad",
-  "resumen": "Los principales índices de EE.UU. como el S&P 500 y el Nasdaq 100 han registrado descensos en la primera sesión del año, acompañados por un marcado incremento en la volatilidad (VIX) y en el rendimiento del bono a 10 años. Por su parte, el petróleo Brent y WTI han repuntado con fuerza debido a las noticias sobre posibles ataques relacionados con Irán, mientras que las criptomonedas muestran un sentimiento de miedo extremo a pesar de subidas puntuales.",
+  "titular": "Repunte del petróleo y caída en índices tras ataques a Irán",
+  "resumen": "Los mercados de materias primas experimentan fuertes alzas tras los nuevos ataques de Estados Unidos e Israel a Irán, impulsando el petróleo Brent y WTI por encima del 3% y 5% respectivamente. En paralelo, los principales índices bursátiles estadounidenses como el S&P 500 y el Nasdaq 100 cierran con descensos generalizados. La volatilidad (VIX) y los rendimientos de los bonos estadounidenses a 10 años también registran incrementos destacados.",
   "dia_tranquilo": false,
   "claves": [
    {
-    "titulo": "Repunte notable del petróleo por la situación en Irán",
-    "texto": "Los precios del petróleo Brent (subiendo un 3.71%) y WTI (un 5.61%) han registrado incrementos muy significativos en la jornada. Según los datos y titulares recientes, este movimiento responde al impacto de las informaciones sobre que el presidente Trump está considerando una reanudación de los ataques, recordando el peaje económico de la guerra con Irán. Este repunte afecta directamente a los costes energéticos globales y al sector de materias primas.",
+    "titulo": "Fuerte subida del petróleo por tensiones geopolíticas",
+    "texto": "Los datos muestran un incremento del 3.71% para el Petróleo Brent (hasta los 90.26) y del 5.61% para el WTI (hasta los 80.64). Esto ocurre en un contexto donde las noticias recientes señalan que EE. UU. e Israel lanzaron nuevos ataques contra Irán, alterando el transporte de crudo y generando disrupciones en el Golfo Pérsico. Este movimiento afecta directamente a los activos energéticos y aumenta la presión inflacionaria global.",
     "importancia": 5
    },
    {
-    "titulo": "Corrección en las bolsas de EE.UU. y repunte de la volatilidad",
-    "texto": "Los índices estadounidenses han iniciado el año en negativo, con el S&P 500 cayendo un 0.90% y el Nasdaq 100 un 1.06%, lastrados también por valores tecnológicos como NVIDIA. En paralelo, el indicador de volatilidad VIX ha repuntado un 5.17% hasta los 17.69 puntos, y el rendimiento del bono estadounidense a 10 años ha avanzado un 2.85% situándose en el 5.2%. Esto refleja una mayor cautela en los mercados de renta variable y de deuda soberana.",
+    "titulo": "Corrección en los índices bursátiles de EE. UU.",
+    "texto": "Los índices estadounidenses registran descensos en la sesión, con el S&P 500 cayendo un 0.9% y el Nasdaq 100 cediendo un 1.06%. Los datos objetivos reflejan que grandes tecnológicas como NVIDIA caen un 1.33% y Microsoft un 1.05%. Estos retrocesos sugieren cautela entre los inversores ante el recrudecimiento de los conflictos internacionales y su posible impacto económico.",
     "importancia": 4
    },
    {
-    "titulo": "Escalada comercial tras el aumento de aranceles de EE.UU. a Canadá",
-    "texto": "Los titulares económicos señalan que el presidente Trump ha elevado los aranceles a los automóviles estadounidenses procedentes de Canadá, avivando una guerra comercial y provocando una respuesta desafiante por parte canadiense. Los datos muestran que esto podría alterar el sector de automoción en Norteamérica, afectando a la estabilidad transfronteriza y a los activos industriales vinculados a la región.",
+    "titulo": "Aumento de la volatilidad y del rendimiento de los bonos",
+    "texto": "El índice de volatilidad VIX sube un 5.17% situándose en 17.69, mientras que el rendimiento del bono estadounidense a 10 años asciende un 2.85% hasta el 5.2%. Esto indica una mayor repulsa al riesgo en el mercado de renta fija y opciones. Estos datos reflejan que los inversores están exigiendo mayor retribución y protegiéndose ante un escenario macroeconómico más tenso.",
     "importancia": 4
-   },
-   {
-    "titulo": "Miedo extremo en el mercado cripto pese a leves rebotes",
-    "texto": "El índice de miedo y codicia (Fear and Greed) para las criptomonedas se sitúa en 19 puntos, lo que denota una situación de 'Extreme Fear' (miedo extremo). Aunque activos como Ethereum (1.5%) o Solana (2.06%) muestran subidas en el día, la capitalización total de mercado ha registrado una variación negativa del 4.59% en 24 horas, evidenciando que la prudencia domina entre los inversores de activos digitales.",
-    "importancia": 3
    }
   ],
   "vigilar": [
-   "La evolución de los precios del petróleo Brent y WTI ante posibles novedades geopolíticas sobre Irán.",
-   "El comportamiento del índice de volatilidad VIX y el rendimiento del bono estadounidense a 10 años (en el 5.2%).",
-   "Los desarrollos en torno a la escalada de aranceles comerciales entre Estados Unidos y Canadá."
+   "Evolución de los precios del petróleo Brent y WTI ante posibles nuevas disrupciones en el Golfo Pérsico",
+   "Comportamiento del índice de volatilidad VIX y del rendimiento del bono estadounidense a 10 años",
+   "Reacción de los mercados de criptomonedas, donde Bitcoin cotiza con un nivel de 'Extreme Fear' (12)"
   ],
   "proximos": [
-   "Nuevos datos o declaraciones oficiales sobre la política arancelaria de EE.UU. hacia Canadá.",
-   "Actualizaciones sobre la situación geopolítica en Oriente Medio y su repercusión en el suministro energético."
+   "Nuevos acontecimientos derivados de los ataques de EE. UU. e Israel a Irán y su repercusión en las rutas de aviación y comercio energético",
+   "Reacciones institucionales y sectoriales a los cambios en los precios de la energía"
   ],
-  "nota_riesgo": "El nivel de riesgo general se eleva debido al repunte de la volatilidad (VIX en 17.69), la tensión geopolítica que impulsa el crudo y el aumento en las rentabilidades de los bonos. Conviene mantener la calma y observar la persistencia de estos movimientos sin ceder a reacciones precipitadas."
+  "nota_riesgo": "El nivel de riesgo general se eleva de forma moderada-alta debido a la tensión geopolítica en Oriente Medio. Los datos muestran un claro refugio hacia materias primas energéticas y oro, acompañados de un repunte de la volatilidad y ventas en renta variable."
  },
  "posiciones": [
   {
    "symbol": "TKE.F",
    "nombre": "Take-Two Interactive",
    "pl_pct": -13.29,
-   "resumen": "Tu posición acumula una caída del 13,29% y hoy se menciona que el valor retrocede más que el mercado general mientras se espera la publicación de resultados. Los titulares debaten sobre la valoración actual tras el lanzamiento de GTA VI y si la previsión de la compañía es demasiado cauta, aunque señalan que las ventas del juego no decidirán por sí solas el rumbo de la acción.",
+   "resumen": "Tu posición acumula una caída del 13,29% y hoy se menciona que el valor retrocede más que el mercado general mientras se espera la publicación de resultados. Las noticias debaten si el éxito de Grand Theft Auto VI ya está descontado en la valoración actual y si las previsiones de la compañía son demasiado cautelosas, aunque los titulares no explican por sí solos el motivo exacto de la bajada reciente.",
    "noticias": [
     {
      "titulo": "Grand Theft Auto VI Sales Won't Decide Take-Two Stock",

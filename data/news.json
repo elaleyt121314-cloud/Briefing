@@ -1,33 +1,131 @@
 {
- "actualizado": "2027-01-01T13:51:15+00:00",
+ "actualizado": "2027-01-02T12:30:00+00:00",
  "items": [
-  {
-   "titulo": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
-   "resumen": "“I don’t like the idea of him being retired while I’m still working.”",
-   "fuente": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
-   "fecha": "2027-01-01T13:15:00+00:00"
-  },
   {
    "titulo": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
    "resumen": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
    "fuente": "MarketWatch",
    "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-   "fecha": "2027-01-01T12:16:00+00:00"
+   "fecha": "2027-01-02T12:15:00+00:00"
   },
   {
-   "titulo": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-   "resumen": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-   "fuente": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "fecha": "2027-01-01T12:15:00+00:00"
+   "titulo": "Why Some Seoul Nightclubs Won’t Let You in if You’re Over 29",
+   "resumen": "Unofficial restrictions at clubs in Seoul cater to Gen Z revelers by keeping millennials out. They reflect gentrification and South Korean social norms.",
+   "fuente": "NYT Negocios",
+   "url": "https://www.nytimes.com/2027/01/02/world/asia/seoul-korea-hongdae-nightclubs-age-limit.html",
+   "fecha": "2027-01-02T11:15:15+00:00"
   },
   {
-   "titulo": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-   "resumen": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+   "titulo": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+   "resumen": "“After we married, we both started saving for retirement.”",
    "fuente": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-   "fecha": "2027-01-01T11:30:00+00:00"
+   "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+   "fecha": "2027-01-02T11:15:00+00:00"
+  },
+  {
+   "titulo": "Turkish Investment Funds Collapse Creates a Headache for Erdogan",
+   "resumen": "Investors lost $18 billion in the collapse of what officials have called a vast stock manipulation scheme. Suspected conspirators include financial regulators and governing party members.",
+   "fuente": "NYT Negocios",
+   "url": "https://www.nytimes.com/2027/01/02/world/europe/16int-turkey-invest-tera-erdogan.html",
+   "fecha": "2027-01-02T10:00:50+00:00"
+  },
+  {
+   "titulo": "Canada Pushes a Pacific Oil Pipeline. Coastal Communities Push Back.",
+   "resumen": "Many Canadians back the prime minister’s plan to sell more oil to Asia via a pipeline to the Pacific coast. Environmental and Indigenous groups warn it courts disaster.",
+   "fuente": "NYT Negocios",
+   "url": "https://www.nytimes.com/2027/01/02/world/canada/carney-oil-pipeline-indigenous-opposition.html",
+   "fecha": "2027-01-02T10:00:18+00:00"
+  },
+  {
+   "titulo": "After New Strikes on Iran, Flights in the Persian Gulf Face Disruptions",
+   "resumen": "The resumption of fighting in the region, home to some of the world’s busiest airports, threatened to set back aviation and tourism businesses starting to recover.",
+   "fuente": "NYT Negocios",
+   "url": "https://www.nytimes.com/2027/01/02/business/iran-war-flights-grounded-qatar-uae.html",
+   "fecha": "2027-01-02T07:55:13+00:00"
+  },
+  {
+   "titulo": "Iran Has Upended How Oil Is Shipped With Attacks on Tankers",
+   "resumen": "The war initially stopped exports through the Strait of Hormuz. While crude is flowing again, the region’s energy trade has changed drastically.",
+   "fuente": "NYT Negocios",
+   "url": "https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html",
+   "fecha": "2027-01-02T06:35:55+00:00"
+  },
+  {
+   "titulo": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "resumen": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+   "fuente": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+   "fecha": "2027-01-02T02:26:00+00:00"
+  },
+  {
+   "titulo": "Diez valores duplican la subida del 12,8% del Ibex en 2026",
+   "resumen": "Repsol lidera las ganancias del último año, con una revalorización histórica cercana al 85% por precio y superior al 91% con dividendos. Inditex cierra el año líder en capitalización bursátil, con más de 185.000 millones de euros, seguida por Iberdrola, que ronda los 158.500 puntos.&nbsp;<a href=\"https://www.expansion.com/mercados/2027/01/02/diez-valores-duplican-subida-12-8-ibex-2026.html\">Leer</",
+   "fuente": "Expansión Mercados",
+   "url": "https://www.expansion.com/mercados/2027/01/02/diez-valores-duplican-subida-12-8-ibex-2026.html",
+   "fecha": "2027-01-01T23:01:16+00:00"
+  },
+  {
+   "titulo": "Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.",
+   "resumen": "Superhero sequels, breakout originals and demand for premium screenings lifted North American ticket sales 20 percent in 2026, to $10.6 billion.",
+   "fuente": "NYT Negocios",
+   "url": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
+   "fecha": "2027-01-01T21:45:26+00:00"
+  },
+  {
+   "titulo": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+   "resumen": "January can be a good time for investors to get healthy discounts on quality stocks",
+   "fuente": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+   "fecha": "2027-01-01T18:04:00+00:00"
+  },
+  {
+   "titulo": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "resumen": "“She had unmonitored access to their entire estate but denied taking anything.”",
+   "fuente": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+   "fecha": "2027-01-01T18:00:00+00:00"
+  },
+  {
+   "titulo": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "resumen": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "fuente": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "fecha": "2027-01-01T17:45:00+00:00"
+  },
+  {
+   "titulo": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
+   "resumen": "“This is a luxury problem, I know.”",
+   "fuente": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "fecha": "2027-01-01T17:22:00+00:00"
+  },
+  {
+   "titulo": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+   "resumen": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+   "fuente": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+   "fecha": "2027-01-01T17:15:00+00:00"
+  },
+  {
+   "titulo": "Fallece el expresidente de la CNMV Julio Segura",
+   "resumen": "&nbsp;<a href=\"https://www.expansion.com/mercados/2027/01/01/fallece-expresidente-cnmv-julio-segura.html\">Leer</a><img alt=\"\" src=\"http://secure-uk.imrworldwide.com/cgi-bin/m?cid=es-widgetueditorial&amp;cg=rss-expansion&amp;ci=es-widgetueditorial&amp;si=https://www.expansion.com/rss/mercados.xml\" />",
+   "fuente": "Expansión Mercados",
+   "url": "https://www.expansion.com/mercados/2027/01/01/fallece-expresidente-cnmv-julio-segura.html",
+   "fecha": "2027-01-01T16:44:49+00:00"
+  },
+  {
+   "titulo": "Fallece Julio Segura, expresidente de la CNMV",
+   "resumen": "El que fuera consejero y presidente de la Comisión Nacional del Mercado de Valores (CNMV) entre 2006 y 2012, Julio Segura, ha fallecido, según ha publicado hoy el organismo en un mensaje difundido a través de su perfil oficial de LinkedIn.&nbsp;<a href=\"https://www.expansion.com/mercados/2027/01/01/fallece-julio-segura-expresidente-cnmv.html\">Leer</a><img alt=\"\" src=\"http://secure-uk.imrworldwide.",
+   "fuente": "Expansión Mercados",
+   "url": "https://www.expansion.com/mercados/2027/01/01/fallece-julio-segura-expresidente-cnmv.html",
+   "fecha": "2027-01-01T16:38:28+00:00"
+  },
+  {
+   "titulo": "Want a Federal Tax Credit? You Can Donate to a New Scholarship Group.",
+   "resumen": "The groups are to distribute money to families to help pay for expenses like tuition and tutoring. But a lawsuit claims that private schools will benefit at the expense of public schools.",
+   "fuente": "NYT Negocios",
+   "url": "https://www.nytimes.com/2027/01/01/your-money/want-a-federal-tax-credit-you-can-donate-to-a-new-scholarship-group.html",
+   "fecha": "2027-01-01T14:00:05+00:00"
   },
   {
    "titulo": "2027 arranca con los bancos en soportes",
@@ -48,28 +146,7 @@
    "resumen": "Squelching legal channels only drives money transfers underground, potentially strengthening terrorist groups rather than weakening them, aid experts say.",
    "fuente": "NYT Economía",
    "url": "https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html",
-   "fecha": "2027-01-01T10:02:01+00:00"
-  },
-  {
-   "titulo": "Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.",
-   "resumen": "Superhero sequels, breakout originals and demand for premium screenings lifted North American ticket sales 20 percent in 2026, to $10.6 billion.",
-   "fuente": "NYT Negocios",
-   "url": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
-   "fecha": "2027-01-01T10:01:46+00:00"
-  },
-  {
-   "titulo": "The Coming Collision Between Congress’s Wish List and Social Security",
-   "resumen": "Incoming Democrats have lots of ambitious ideas for expanding health care. Enacting them will be tough without squeezing the elderly.",
-   "fuente": "NYT Negocios",
-   "url": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html",
-   "fecha": "2027-01-01T10:00:45+00:00"
-  },
-  {
-   "titulo": "Australia’s Economy Is Faltering and Fears of Recession Are Growing",
-   "resumen": "Persistent inflation, high interest rates and falling property prices are straining Australian businesses and households, with more pain expected.",
-   "fuente": "NYT Negocios",
-   "url": "https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html",
-   "fecha": "2027-01-01T05:00:25+00:00"
+   "fecha": "2027-01-01T10:02:02+00:00"
   },
   {
    "titulo": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -77,62 +154,6 @@
    "fuente": "BBC Negocios",
    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
    "fecha": "2027-01-01T04:10:27+00:00"
-  },
-  {
-   "titulo": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
-   "resumen": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
-   "fuente": "NYT Negocios",
-   "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
-   "fecha": "2027-01-01T02:39:54+00:00"
-  },
-  {
-   "titulo": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
-   "resumen": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
-   "fuente": "NYT Negocios",
-   "url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
-   "fecha": "2027-01-01T01:39:05+00:00"
-  },
-  {
-   "titulo": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-   "resumen": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
-   "fuente": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-   "fecha": "2026-12-31T23:07:00+00:00"
-  },
-  {
-   "titulo": "Stock Investors Survived 2026, but Few of Their Early Assumptions Did",
-   "resumen": "The S&amp;P 500 closed the year up 6.1 percent after nearly ending in the red two weeks ago as doubts about the A.I. trade intensified.",
-   "fuente": "NYT Negocios",
-   "url": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
-   "fecha": "2026-12-31T21:08:20+00:00"
-  },
-  {
-   "titulo": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
-   "resumen": "Reports that President Trump is considering a resumption of attacks have jolted oil traders.",
-   "fuente": "NYT Negocios",
-   "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
-   "fecha": "2026-12-31T21:06:10+00:00"
-  },
-  {
-   "titulo": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
-   "resumen": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
-   "fuente": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
-   "fecha": "2026-12-31T20:59:00+00:00"
-  },
-  {
-   "titulo": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
-   "resumen": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.",
-   "fuente": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
-   "fecha": "2026-12-31T20:35:00+00:00"
-  },
-  {
-   "titulo": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-   "resumen": "2026 was supposed to be a reset for the housing market. It wasn’t.",
-   "fuente": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
-   "fecha": "2026-12-31T19:21:00+00:00"
   },
   {
    "titulo": "A Boom in Weight Loss Drugs Has U.S. Factories Humming",
@@ -184,32 +205,11 @@
    "fecha": "2026-12-31T09:21:59+00:00"
   },
   {
-   "titulo": "El petróleo se dispara ante una posible escalada entre EEUU e Irán",
-   "resumen": "La última jornada del año depara otro acelerón en los precios del petróleo. Las subidas alcanzan por momentos el 5%. Los inversores elevan la prima de riesgo incorporada al barril de Brent al resurgir el temor de nuevos ataques de EEUU sobre Irán.&nbsp;<a href=\"https://www.expansion.com/mercados/2026/12/31/petroleo-dispara-posible-escalada-eeuu-e-iran.html\">Leer</a><img alt=\"\" src=\"http://secure-u",
-   "fuente": "Expansión Mercados",
-   "url": "https://www.expansion.com/mercados/2026/12/31/petroleo-dispara-posible-escalada-eeuu-e-iran.html",
-   "fecha": "2026-12-31T09:02:12+00:00"
-  },
-  {
    "titulo": "Bet365 boss gets £276m payout but profits fall",
    "resumen": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
    "fuente": "BBC Negocios",
    "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-31T08:11:04+00:00"
-  },
-  {
-   "titulo": "Trump signs legislation to ban Chinese cars from US market",
-   "resumen": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-   "fuente": "BBC Negocios",
-   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-31T07:20:23+00:00"
-  },
-  {
-   "titulo": "Valores estrella del sector que llega a 2027 más lanzado",
-   "resumen": "En estas fechas se mira mucho a los rezagados del año. Pero con vistas al inminente inicio de 2027, otra alternativa de inversión son los valores más en forma, los más disparados en las últimas semanas de 2026.&nbsp;<a href=\"https://www.expansion.com/mercados/2026/12/31/valores-estrella-sector-llega-2027-lanzado.html\">Leer</a><img alt=\"\" src=\"http://secure-uk.imrworldwide.com/cgi-bin/m?cid=es-widg",
-   "fuente": "Expansión Mercados",
-   "url": "https://www.expansion.com/mercados/2026/12/31/valores-estrella-sector-llega-2027-lanzado.html",
-   "fecha": "2026-12-31T06:41:16+00:00"
   }
  ]
 }
